@@ -1,0 +1,561 @@
+<mxfile host="Electron" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) draw.io/24.7.5 Chrome/126.0.6478.183 Electron/31.3.0 Safari/537.36" compressed="false" version="24.7.5" pages="6">
+  <diagram id="58d3b0c2-b2f4-4b33-963e-c1b3eb846644" name="1-总体系统架构">
+    <mxGraphModel dx="2302" dy="2397" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1050" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="pc" value="&lt;b&gt;上位机&lt;/b&gt;&lt;br&gt;参数配置与测试控制" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="965" y="-320" width="230" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="main" value="&lt;b&gt;主基站&lt;/b&gt;&lt;br&gt;系统控制器 + 标签接收端" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#bbdefb;strokeColor=#0d47a1;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" parent="1" vertex="1">
+          <mxGeometry x="930" y="-180" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="clock" value="&lt;b&gt;外置48 MHz同源TCXO&lt;/b&gt;&lt;br&gt;频率同步基准" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ede7f6;strokeColor=#5e35b1;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="955" y="565" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="buf" value="&lt;b&gt;CLOCK BUFFER&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d1c4e9;strokeColor=#512da8;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="985" y="395" width="190" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="aux1" value="&lt;b&gt;辅助端机1 MCU&lt;/b&gt;&lt;br&gt;参考发射节点" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="680" y="120" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="fm1" value="&lt;b&gt;FM13RD1616-1&lt;/b&gt;&lt;br&gt;PLL + OOK调制" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#1b5e20;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="680" y="310" width="250" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="rf1" value="&lt;b&gt;射频发射链路1&lt;/b&gt;&lt;br&gt;固定相位参考路径" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="680" y="520" width="250" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="aux2" value="&lt;b&gt;辅助端机2 MCU&lt;/b&gt;&lt;br&gt;可调发射节点" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="120" width="250" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="fm2" value="&lt;b&gt;FM13RD1616-2&lt;/b&gt;&lt;br&gt;PLL + OOK调制" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#1b5e20;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="300" width="250" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="phase" value="&lt;b&gt;数控移相器/衰减器&lt;/b&gt;&lt;br&gt;相位与幅度校准" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#ef6c00;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="430" width="250" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="rf2" value="&lt;b&gt;射频发射链路2&lt;/b&gt;&lt;br&gt;可调相位路径" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="1240" y="560" width="250" height="95" as="geometry" />
+        </mxCell>
+        <mxCell id="tag" value="&lt;b&gt;无源RFID标签&lt;/b&gt;&lt;br&gt;目标相干增强位置" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#f9a825;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" parent="1" vertex="1">
+          <mxGeometry x="940" y="780" width="270" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="e1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="pc" target="main" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" value="RS-485配置总线&#xa;广播配置 + 独立地址查询" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;exitX=-0.002;exitY=0.823;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="main" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="920" y="-80" as="sourcePoint" />
+            <mxPoint x="775" y="120" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="890" y="-90" />
+              <mxPoint x="775" y="-90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e3" value="RS-485配置总线" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="main" target="aux2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1390" y="-90" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e4" value="48 MHz参考" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#7e57c2;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="clock" target="buf" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" value="REF_48M_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#7e57c2;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="buf" target="fm1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" value="REF_48M_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#7e57c2;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="buf" target="fm2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1208" y="435" />
+              <mxPoint x="1208" y="360" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e7" value="&amp;nbsp;TX_SYNC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="main" target="fm1" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1000" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e8" value="TX_SYNC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="main" target="fm2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1150" y="330" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e9" value="READY1 / PLL_LOCK1&amp;nbsp;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2e7d32;dashed=1;dashPattern=6 4;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="aux1" target="main" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="805" y="25" />
+              <mxPoint x="970" y="25" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e10" value="READY2 / PLL_LOCK2&amp;nbsp;" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2e7d32;dashed=1;dashPattern=6 4;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="aux2" target="main" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1370" y="30" />
+              <mxPoint x="1180" y="30" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e11" value="SPI配置" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4a4a4a;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="aux1" target="fm1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="SPI配置" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4a4a4a;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="aux2" target="fm2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e13" value="RF输出" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#c62828;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="fm1" target="rf1" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e14" value="RF输出" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#c62828;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="fm2" target="phase" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e15" value="校准后RF" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#c62828;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="phase" target="rf2" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e16" value="同频同数据发射" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#c62828;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="rf1" target="tag" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="805" y="720" />
+              <mxPoint x="1020" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e17" value="同频同数据发射" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#c62828;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;exitX=0.528;exitY=0.991;exitDx=0;exitDy=0;exitPerimeter=0;" parent="1" source="rf2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1374" y="652.4350000000001" as="sourcePoint" />
+            <mxPoint x="1100" y="779.9999999999998" as="targetPoint" />
+            <Array as="points">
+              <mxPoint x="1372" y="720" />
+              <mxPoint x="1100" y="720" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="note1" value="&lt;b&gt;核心原则&lt;/b&gt;&lt;br&gt;RS-485负责“做什么”；公共硬件TX_SYNC负责“同时开始”；&lt;br&gt;同源48 MHz + PLL锁定 + 数控移相器负责“载波相位一致”。" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#616161;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=6;shadow=0;fontSize=15;;" parent="1" vertex="1">
+          <mxGeometry x="80" y="890" width="1410" height="90" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="7c47bf84-bb4a-4381-9329-67e7f66a8fc1" name="2-软件启动时序">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1700" pageHeight="1150" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="主基站控制两台辅助端机的软件启动时序" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;fontSize=22;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="80" y="30" width="1540" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="pc" value="&lt;b&gt;上位机&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="100" y="110" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="life_pc" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 4;strokeColor=#9e9e9e;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="170" as="sourcePoint" />
+            <mxPoint x="210" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m" value="&lt;b&gt;主基站&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="450" y="110" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="life_m" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 4;strokeColor=#9e9e9e;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="170" as="sourcePoint" />
+            <mxPoint x="560" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a1" value="&lt;b&gt;辅助端机1&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="850" y="110" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="life_a1" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 4;strokeColor=#9e9e9e;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="960" y="170" as="sourcePoint" />
+            <mxPoint x="960" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="a2" value="&lt;b&gt;辅助端机2&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1250" y="110" width="220" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="life_a2" value="" style="endArrow=none;startArrow=none;dashed=1;dashPattern=6 4;strokeColor=#9e9e9e;strokeWidth=1.5;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1360" y="170" as="sourcePoint" />
+            <mxPoint x="1360" y="1040" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s1" value="下发频点、功率、工作模式" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="210" y="220" as="sourcePoint" />
+            <mxPoint x="560" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s2" value="广播：STOP_TX" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="290" as="sourcePoint" />
+            <mxPoint x="960" y="290" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s3" value="广播：STOP_TX" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="318" as="sourcePoint" />
+            <mxPoint x="1360" y="318" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s4" value="公共RESET_SYNC" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="360" as="sourcePoint" />
+            <mxPoint x="960" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s5" value="公共RESET_SYNC" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="388" as="sourcePoint" />
+            <mxPoint x="1360" y="388" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="waitclk" value="等待外置48 MHz TCXO稳定" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ede7f6;strokeColor=#7e57c2;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="650" y="408" width="620" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="s6" value="广播：写入频点、PLL、RF配置" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="500" as="sourcePoint" />
+            <mxPoint x="960" y="500" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s7" value="广播：写入频点、PLL、RF配置" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="528" as="sourcePoint" />
+            <mxPoint x="1360" y="528" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s8" value="READY1 + PLL_LOCK1" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#2e7d32;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="960" y="570" as="sourcePoint" />
+            <mxPoint x="560" y="570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s9" value="READY2 + PLL_LOCK2" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#2e7d32;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="1360" y="598" as="sourcePoint" />
+            <mxPoint x="560" y="598" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s10" value="广播：ARM + 数据预装载" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="640" as="sourcePoint" />
+            <mxPoint x="960" y="640" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s11" value="广播：ARM + 数据预装载" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="668" as="sourcePoint" />
+            <mxPoint x="1360" y="668" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="armed" value="两台辅助端机均进入 ARMED / WAIT_TX_SYNC 状态" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#ef6c00;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="650" y="688" width="620" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="s12" value="公共TX_SYNC上升沿" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#c62828;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="780" as="sourcePoint" />
+            <mxPoint x="960" y="780" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s13" value="公共TX_SYNC上升沿" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#c62828;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="808" as="sourcePoint" />
+            <mxPoint x="1360" y="808" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="txboth" value="辅助端机1、2同时开启RF输出并发送相同OOK数据" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="650" y="828" width="620" height="45" as="geometry" />
+        </mxCell>
+        <mxCell id="s14" value="设置参考支路固定相位" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="920" as="sourcePoint" />
+            <mxPoint x="960" y="920" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s15" value="逐码扫描移相器/衰减器" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="948" as="sourcePoint" />
+            <mxPoint x="1360" y="948" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="s16" value="返回接收功率、相位差、标签结果" style="endArrow=block;endFill=1;strokeWidth=2;html=1;strokeColor=#2e7d32;fontFamily=Microsoft YaHei;fontSize=13;labelBackgroundColor=#ffffff;dashed=1;dashPattern=6 4;" edge="1" parent="1">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="560" y="990" as="sourcePoint" />
+            <mxPoint x="210" y="990" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="seqnote" value="&lt;b&gt;说明：&lt;/b&gt;广播命令只保证两台端机收到相同配置；真正的同时执行由公共TX_SYNC完成。&lt;br&gt;即使公共复位和公共触发同步，两片独立PLL的输出相位仍需实测并通过移相器校准。" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#616161;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="150" y="1060" width="1400" height="65" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="84f799b9-6634-4be9-bde8-1e106e92f802" name="3-辅助端机状态机">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="1200" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="辅助端机软件状态机" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;fontSize=22;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="80" y="30" width="1240" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="st1" value="&lt;b&gt;POWER_ON&lt;/b&gt;&lt;br&gt;系统上电" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="470" y="120" width="360" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="st2" value="&lt;b&gt;WAIT_TCXO&lt;/b&gt;&lt;br&gt;等待48 MHz参考稳定" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="470" y="230" width="360" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="st3" value="&lt;b&gt;COMMON_RESET&lt;/b&gt;&lt;br&gt;接收公共复位" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="470" y="340" width="360" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="st4" value="&lt;b&gt;CONFIG_FM13&lt;/b&gt;&lt;br&gt;写入频点、PLL和RF配置" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="470" y="450" width="360" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="st5" value="&lt;b&gt;WAIT_PLL_LOCK&lt;/b&gt;&lt;br&gt;检查PLL锁定" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;shape=rhombus;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="515" y="560" width="270" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="st6" value="&lt;b&gt;READY&lt;/b&gt;&lt;br&gt;向主基站返回准备完成" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="470" y="700" width="360" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="st7" value="&lt;b&gt;ARMED&lt;/b&gt;&lt;br&gt;数据预装载，禁止自动发射" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#ef6c00;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="470" y="810" width="360" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="st8" value="&lt;b&gt;WAIT_TX_SYNC&lt;/b&gt;&lt;br&gt;等待公共硬件触发" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#ef6c00;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="470" y="920" width="360" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="st9" value="&lt;b&gt;TRANSMITTING&lt;/b&gt;&lt;br&gt;同步开启RF输出" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="470" y="1030" width="360" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="se0" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4a4a4a;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="st1" target="st2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="se1" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4a4a4a;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="st2" target="st3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="se2" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4a4a4a;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="st3" target="st4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="se3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4a4a4a;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="st4" target="st5">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="se5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4a4a4a;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="st6" target="st7">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="se6" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4a4a4a;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="st7" target="st8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="se7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4a4a4a;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="st8" target="st9">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="se_lock_yes" value="已锁定" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#4a4a4a;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="st5" target="st6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="fault" value="&lt;b&gt;FAULT / TIMEOUT&lt;/b&gt;&lt;br&gt;停止发射并上报主基站" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="960" y="585" width="300" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="se_lock_no" value="未锁定 / 超时" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#c62828;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="st5" target="fault">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="stop" value="&lt;b&gt;STOP&lt;/b&gt;&lt;br&gt;关闭RF输出，返回READY或重新配置" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eceff1;strokeColor=#455a64;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="960" y="1030" width="300" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="se_stop" value="STOP_TX / TX_EN拉低" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#6a6a6a;dashed=1;dashPattern=6 4;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="st9" target="stop">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="se_rearm" value="再次ARM" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="stop" target="st7">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1110" y="930" />
+              <mxPoint x="920" y="930" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="stnote" value="&lt;b&gt;关键约束&lt;/b&gt;&lt;br&gt;1. CONFIG_FM13阶段只进行配置，不允许发射。&lt;br&gt;2. 两台辅助端机均进入ARMED后，主基站才输出TX_SYNC。&lt;br&gt;3. TX_SYNC中断服务必须尽量短，优先使用硬件TX_EN或定时器同步输出。" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#616161;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=0;align=left;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="90" y="260" width="310" height="270" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="994f3494-d505-4492-a885-4c4a40b9ad1b" name="4-公共同步信号分配">
+    <mxGraphModel dx="1727" dy="1010" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1400" pageHeight="850" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="公共RESET_SYNC与TX_SYNC硬件分配" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;fontSize=22;strokeWidth=2;;" parent="1" vertex="1">
+          <mxGeometry x="80" y="30" width="1240" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="mcu" value="&lt;b&gt;主基站MCU&lt;/b&gt;&lt;br&gt;RESET_SYNC / TX_SYNC输出" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#bbdefb;strokeColor=#0d47a1;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" parent="1" vertex="1">
+          <mxGeometry x="100" y="280" width="270" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="fanout" value="&lt;b&gt;低偏斜一分二缓冲器&lt;/b&gt;&lt;br&gt;或双路差分驱动器" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#ef6c00;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" parent="1" vertex="1">
+          <mxGeometry x="520" y="280" width="300" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="rst1" value="&lt;b&gt;辅助端机1&lt;/b&gt;&lt;br&gt;FM13 RESET / TX_EN" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="1010" y="180" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="rst2" value="&lt;b&gt;辅助端机2&lt;/b&gt;&lt;br&gt;FM13 RESET / TX_EN" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="1010" y="420" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="r1" value="单路同步控制信号" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="mcu" target="fanout" edge="1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="r2" value="等长输出1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="fanout" target="rst1" edge="1">
+          <mxGeometry x="0.1527" y="-5" relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="920" y="335" />
+              <mxPoint x="920" y="230" />
+            </Array>
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="r3" value="等长输出2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" parent="1" source="fanout" target="rst2" edge="1">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="920" y="340" />
+              <mxPoint x="920" y="470" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="hwshort" value="&lt;b&gt;同机箱/短距离&lt;/b&gt;&lt;br&gt;3.3 V GPIO + 低偏斜扇出缓冲器" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="120" y="550" width="350" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="hwlong" value="&lt;b&gt;外部线缆/较长距离&lt;/b&gt;&lt;br&gt;LVDS或RS-422差分触发 + 终端匹配" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ede7f6;strokeColor=#5e35b1;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="520" y="550" width="390" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="rules" value="&lt;b&gt;布线要求&lt;/b&gt;&lt;br&gt;同型号、同长度、相同连接器、相同终端、固定走向" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#616161;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="960" y="550" width="330" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="hw_note" value="公共触发解决OOK包络同步，不等同于922.5 MHz载波同相。载波相位仍需同源时钟、PLL锁定和数控移相校准。" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" parent="1" vertex="1">
+          <mxGeometry x="170" y="710" width="1060" height="65" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="a528dfc5-bd2a-4a13-b89c-c1ee61cd9da4" name="5-三点式逻辑架构">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="930" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="三点式架构的逻辑定义" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;fontSize=22;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="80" y="30" width="1340" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="mainrx" value="&lt;b&gt;主基站&lt;/b&gt;&lt;br&gt;连接上位机&lt;br&gt;系统配置、同步调度、标签接收" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#bbdefb;strokeColor=#0d47a1;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="120" y="250" width="310" height="150" as="geometry" />
+        </mxCell>
+        <mxCell id="group" value="&lt;b&gt;辅助发射基站组&lt;/b&gt;&lt;br&gt;由两台辅助端机共同构成" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="650" y="120" width="690" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="tx1" value="&lt;b&gt;辅助发射端机1&lt;/b&gt;&lt;br&gt;固定相位参考支路&lt;br&gt;FM13 + PA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#1b5e20;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="650" y="250" width="280" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="tx2" value="&lt;b&gt;辅助发射端机2&lt;/b&gt;&lt;br&gt;可调相位支路&lt;br&gt;FM13 + 移相器 + 衰减器 + PA" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#c8e6c9;strokeColor=#1b5e20;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1060" y="250" width="280" height="140" as="geometry" />
+        </mxCell>
+        <mxCell id="tag" value="&lt;b&gt;无源RFID标签&lt;/b&gt;&lt;br&gt;目标增强位置" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff9c4;strokeColor=#f9a825;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="730" y="600" width="300" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="l1" value="配置、RESET_SYNC、TX_SYNC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="mainrx" target="tx1">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l2" value="配置、RESET_SYNC、TX_SYNC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="mainrx" target="tx2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l3" value="协同发射：同频同数据" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#c62828;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="tx1" target="tag">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l4" value="协同发射：相位/幅度可调" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#c62828;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="tx2" target="tag">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l5" value="标签反向散射" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#c62828;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="tag" target="mainrx">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="l6" value="PHASE_SET / ATT_SET" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="mainrx" target="tx2">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="500" />
+              <mxPoint x="1200" y="500" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="logicnote" value="&lt;b&gt;系统定义：&lt;/b&gt;两台辅助端机在逻辑上作为一个辅助发射基站组，共同向标签发射；主基站作为独立接收点并承担集中控制功能，因此构成三点式架构。" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#616161;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=left;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="180" y="780" width="1140" height="75" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="15f96796-ffc0-4296-ac11-d1f1dc439721" name="6-控制信号关系">
+    <mxGraphModel dx="1200" dy="800" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1500" pageHeight="980" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="title" value="主基站—辅助基站组控制信号关系" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e3f2fd;strokeColor=#1565c0;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;fontSize=22;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="80" y="30" width="1340" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="mainc" value="&lt;b&gt;主基站&lt;/b&gt;&lt;br&gt;统一控制与接收" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#bbdefb;strokeColor=#0d47a1;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;strokeWidth=2;;" vertex="1" parent="1">
+          <mxGeometry x="100" y="390" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="a1c" value="&lt;b&gt;辅助端机1&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="220" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="a2c" value="&lt;b&gt;辅助端机2&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="1070" y="610" width="260" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="cfg" value="&lt;b&gt;配置通信层&lt;/b&gt;&lt;br&gt;RS-485 A/B&#xa;频点、功率、数据、模式、移相码" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff3e0;strokeColor=#ef6c00;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="470" y="130" width="360" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="clk" value="&lt;b&gt;频率同步层&lt;/b&gt;&lt;br&gt;外置48 MHz同源参考&#xa;REF_48M_1 / REF_48M_2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ede7f6;strokeColor=#5e35b1;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="470" y="310" width="360" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="sync" value="&lt;b&gt;执行同步层&lt;/b&gt;&lt;br&gt;RESET_SYNC / TX_SYNC / TX_EN&#xa;硬件公共边沿" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffebee;strokeColor=#c62828;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="470" y="490" width="360" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="fb" value="&lt;b&gt;状态反馈层&lt;/b&gt;&lt;br&gt;READY1/2、PLL_LOCK1/2、FAULT1/2" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e8f5e9;strokeColor=#2e7d32;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=center;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="470" y="670" width="360" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="c1" value="配置命令" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="mainc" target="cfg">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c2" value="广播/独立地址" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="cfg" target="a1c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c3" value="广播/独立地址" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#ef6c00;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="cfg" target="a2c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c4" value="REF_48M_1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#7e57c2;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="clk" target="a1c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c5" value="REF_48M_2" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#7e57c2;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="clk" target="a2c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c6" value="公共硬件触发" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#c62828;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="mainc" target="sync">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c7" value="RESET/TX同步" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#c62828;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sync" target="a1c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c8" value="RESET/TX同步" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=3;strokeColor=#c62828;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="sync" target="a2c">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c9" value="状态返回" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2e7d32;dashed=1;dashPattern=6 4;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="a1c" target="fb">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c10" value="状态返回" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2e7d32;dashed=1;dashPattern=6 4;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="a2c" target="fb">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c11" value="允许/禁止TX_SYNC" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;endArrow=block;endFill=1;strokeWidth=2;strokeColor=#2e7d32;dashed=1;dashPattern=6 4;fontFamily=Microsoft YaHei;fontSize=12;labelBackgroundColor=#ffffff;" edge="1" parent="1" source="fb" target="mainc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="c_note" value="&lt;b&gt;执行条件：&lt;/b&gt;只有当 READY1=READY2=1 且 PLL_LOCK1=PLL_LOCK2=1 时，主基站才允许输出TX_SYNC。&lt;br&gt;移相和衰减参数可单独寻址辅助端机2，其余公共配置通过广播地址统一下发。" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f5f5f5;strokeColor=#616161;fontColor=#000000;fontFamily=Microsoft YaHei;fontSize=14;fontStyle=1;align=left;verticalAlign=middle;spacing=6;shadow=0;" vertex="1" parent="1">
+          <mxGeometry x="180" y="850" width="1140" height="80" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

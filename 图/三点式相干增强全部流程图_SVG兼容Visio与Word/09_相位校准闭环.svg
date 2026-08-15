@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="900px" version="1.1" viewBox="0 0 1600 900" width="1600px">
+  <defs>
+    <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    <path d="M0,0 L10,5 L0,10 z" fill="#2F75B5"/>
+    <path d="M0,0 L10,5 L0,10 z" fill="#548235"/>
+  </defs>
+  <rect fill="white" height="900" width="1600" x="0" y="0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="start" x="50" y="55">
+    <tspan x="50" y="55.0">09 数控移相器相位校准闭环</tspan>
+  </text>
+  <text fill="#444444" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="start" x="50" y="91">
+    <tspan x="50" y="91.0">同源参考抑制相对频漂，实际相位仍需通过测量与移相码搜索完成校准</tspan>
+  </text>
+  <line stroke="#1F4E79" stroke-width="3" x1="45" x2="1555" y1="110" y2="110"/>
+  <rect fill="#E2F0D9" height="110" rx="16" ry="16" stroke="#548235" stroke-width="2.5" width="250" x="90" y="170"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="215.0" y="226.8">
+    <tspan x="215.0" y="214.65">两路完成统一配置</tspan>
+    <tspan x="215.0" y="238.95000000000002">并同步发射</tspan>
+  </text>
+  <rect fill="#DCEAF7" height="110" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="250" x="400" y="170"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="525.0" y="226.8">
+    <tspan x="525.0" y="214.65">分别测量P1、P2</tspan>
+    <tspan x="525.0" y="238.95000000000002">检查幅度差</tspan>
+  </text>
+  <rect fill="#FFF2CC" height="110" rx="16" ry="16" stroke="#BF9000" stroke-width="2.5" width="250" x="710" y="170"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="835.0" y="226.8">
+    <tspan x="835.0" y="226.8">|P1-P2|≤0.5dB？</tspan>
+  </text>
+  <rect fill="#FCE4D6" height="110" rx="16" ry="16" stroke="#C65911" stroke-width="2.5" width="250" x="1020" y="170"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="1145.0" y="226.8">
+    <tspan x="1145.0" y="214.65">通过功率配置/衰减器</tspan>
+    <tspan x="1145.0" y="238.95000000000002">调整幅度</tspan>
+  </text>
+  <rect fill="#E4DFEC" height="110" rx="16" ry="16" stroke="#7030A0" stroke-width="2.5" width="250" x="1020" y="430"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="1145.0" y="486.8">
+    <tspan x="1145.0" y="474.65000000000003">扫描辅助端机2</tspan>
+    <tspan x="1145.0" y="498.95000000000005">移相码0~63</tspan>
+  </text>
+  <rect fill="#DCEAF7" height="110" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="250" x="710" y="430"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="835.0" y="486.8">
+    <tspan x="835.0" y="474.65000000000003">每个码值测量P12</tspan>
+    <tspan x="835.0" y="498.95000000000005">计算G=P12-Pinc</tspan>
+  </text>
+  <rect fill="#E2F0D9" height="110" rx="16" ry="16" stroke="#548235" stroke-width="2.5" width="250" x="400" y="430"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="525.0" y="486.8">
+    <tspan x="525.0" y="474.65000000000003">选择最大功率码值</tspan>
+    <tspan x="525.0" y="498.95000000000005">写入最优相位</tspan>
+  </text>
+  <rect fill="#FFF2CC" height="110" rx="16" ry="16" stroke="#BF9000" stroke-width="2.5" width="250" x="90" y="430"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="215.0" y="486.8">
+    <tspan x="215.0" y="474.65000000000003">重复验证</tspan>
+    <tspan x="215.0" y="498.95000000000005">G≥2dB？</tspan>
+  </text>
+  <rect fill="#E2F0D9" height="110" rx="16" ry="16" stroke="#548235" stroke-width="2.5" width="250" x="650" y="680"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="775.0" y="736.8">
+    <tspan x="775.0" y="736.8">保存校准参数</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="340" x2="400" y1="225" y2="225"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="650" x2="710" y1="225" y2="225"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="960" x2="1020" y1="225" y2="225"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="1145" x2="1145" y1="280" y2="430"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="1020" x2="960" y1="485" y2="485"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="710" x2="650" y1="485" y2="485"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="400" x2="340" y1="485" y2="485"/>
+  <polyline fill="none" marker-end="url(#arrow)" points="215,540 215,620 650,620 650,680" stroke="#548235" stroke-width="3"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="middle" x="430" y="605">
+    <tspan x="430" y="605.0">是</tspan>
+  </text>
+  <polyline fill="none" marker-end="url(#arrow)" points="215,430 215,350 1145,350 1145,280" stroke="#A61C00" stroke-width="3"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="middle" x="650" y="335">
+    <tspan x="650" y="335.0">否：继续调整</tspan>
+  </text>
+  <polyline fill="none" marker-end="url(#arrow)" points="90,485 55,485 55,760 1145,760 1145,540" stroke="#A61C00" stroke-width="3"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="middle" x="650" y="790">
+    <tspan x="650" y="790.0">否：重新扫描/检查环境</tspan>
+  </text>
+  <rect fill="#FFFBE6" height="115" rx="12" stroke="#BF9000" stroke-dasharray="7,5" stroke-width="2" width="480" x="980" y="670"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="1220.0" y="727.5">
+    <tspan x="1220.0" y="715.35">非相干基准：</tspan>
+    <tspan x="1220.0" y="739.65">Pinc=10log10(10^(P1/10)+10^(P2/10))</tspan>
+  </text>
+</svg>

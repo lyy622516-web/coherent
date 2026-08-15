@@ -1,0 +1,20 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: BASESTATION.PcbDoc   2026/3/6  17:22:44
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom GND Layer
+ASCII RoundHoles File : BASESTATION-RoundHoles.TXT
+ASCII SlotHoles File : BASESTATION-SlotHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      8mil (0.2mm)                                              Round             288       PTH        0.00inch (0.00mm)
+T2      10mil (0.25mm)                                            Round             14        PTH        0.00inch (0.00mm)
+T3      12mil (0.3mm)                                             Round             3592      PTH        0.00inch (0.00mm)
+T4      16mil (0.4mm)                                             Round             31        PTH        0.00inch (0.00mm)
+T5      32mil (0.8mm)                                             Slot              3         PTH        0.00inch (0.00mm)
+T6      79mil (2mm)                                               Round             55        PTH        0.00inch (0.00mm)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              3983
+
+Total Processing Time (hh:mm:ss) : 00:00:00

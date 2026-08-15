@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="900px" version="1.1" viewBox="0 0 1600 900" width="1600px">
+  <defs>
+    <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    <path d="M0,0 L10,5 L0,10 z" fill="#2F75B5"/>
+    <path d="M0,0 L10,5 L0,10 z" fill="#548235"/>
+  </defs>
+  <rect fill="white" height="900" width="1600" x="0" y="0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="start" x="50" y="55">
+    <tspan x="50" y="55.0">11 TTL UART与RS485兼容调试接口</tspan>
+  </text>
+  <text fill="#444444" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="start" x="50" y="91">
+    <tspan x="50" y="91.0">通过0Ω选择实现短距离实验与最终RS485组网兼容</tspan>
+  </text>
+  <line stroke="#1F4E79" stroke-width="3" x1="45" x2="1555" y1="110" y2="110"/>
+  <rect fill="#DCEAF7" height="300" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="300" x="80" y="220"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" x="230.0" y="372.4">
+    <tspan x="230.0" y="323.79999999999995">主MCU</tspan>
+    <tspan x="230.0" y="356.19999999999993">PF0/TX0</tspan>
+    <tspan x="230.0" y="388.59999999999997">PF1/RX0</tspan>
+    <tspan x="230.0" y="421.0">PC9</tspan>
+  </text>
+  <rect fill="#FFF2CC" height="120" rx="16" ry="16" stroke="#BF9000" stroke-width="2.5" width="260" x="520" y="170"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="650.0" y="232.0">
+    <tspan x="650.0" y="218.5">0Ω选择网络</tspan>
+    <tspan x="650.0" y="245.5">TX通道</tspan>
+  </text>
+  <rect fill="#FFF2CC" height="120" rx="16" ry="16" stroke="#BF9000" stroke-width="2.5" width="260" x="520" y="430"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="650.0" y="492.0">
+    <tspan x="650.0" y="478.5">0Ω选择网络</tspan>
+    <tspan x="650.0" y="505.5">RX通道</tspan>
+  </text>
+  <rect fill="#E2F0D9" height="180" rx="16" ry="16" stroke="#548235" stroke-width="2.5" width="260" x="940" y="160"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" x="1070.0" y="252.2">
+    <tspan x="1070.0" y="237.35">RS485收发器</tspan>
+    <tspan x="1070.0" y="267.05">DI/RO/DE/RE</tspan>
+  </text>
+  <rect fill="#F2F2F2" height="150" rx="16" ry="16" stroke="#666666" stroke-width="2.5" width="260" x="940" y="460"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" x="1070.0" y="537.2">
+    <tspan x="1070.0" y="522.35">TTL UART排针</tspan>
+    <tspan x="1070.0" y="552.0500000000001">TX/RX/GND</tspan>
+  </text>
+  <rect fill="#DCEAF7" height="130" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="220" x="1320" y="240"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" x="1430.0" y="307.2">
+    <tspan x="1430.0" y="292.34999999999997">A/B/GND</tspan>
+    <tspan x="1430.0" y="322.04999999999995">外接接口</tspan>
+  </text>
+  <rect fill="#F2F2F2" height="100" rx="16" ry="16" stroke="#666666" stroke-width="2.5" width="220" x="1320" y="500"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="1430.0" y="552.0">
+    <tspan x="1430.0" y="538.5">近距离排线</tspan>
+    <tspan x="1430.0" y="565.5">≤20~30cm</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="380" x2="520" y1="300" y2="230"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="108" x="396.0" y="247.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="450.0" y="268.0">
+    <tspan x="450.0" y="268.0">PF0 TX</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="780" x2="940" y1="230" y2="230"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="126" x="797.0" y="212.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="860.0" y="233.0">
+    <tspan x="860.0" y="233.0">RS485模式</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#777" stroke-dasharray="8,6" stroke-width="3" x1="780" x2="940" y1="260" y2="530"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="90" x="815.0" y="377.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="860.0" y="398.0">
+    <tspan x="860.0" y="398.0">TTL模式</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#777" stroke-dasharray="8,6" stroke-width="3" x1="940" x2="780" y1="500" y2="500"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="108" x="806.0" y="482.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="860.0" y="503.0">
+    <tspan x="860.0" y="503.0">TTL RX</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="940" x2="780" y1="300" y2="470"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="90" x="815.0" y="367.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="860.0" y="388.0">
+    <tspan x="860.0" y="388.0">RO</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="520" x2="380" y1="500" y2="420"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="108" x="396.0" y="442.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="450.0" y="463.0">
+    <tspan x="450.0" y="463.0">PF1 RX</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="1200" x2="1320" y1="250" y2="300"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="126" x="1197.0" y="257.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="1260.0" y="278.0">
+    <tspan x="1260.0" y="278.0">A/B/GND</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#777" stroke-dasharray="8,6" stroke-width="3" x1="1200" x2="1320" y1="535" y2="550"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="162" x="1179.0" y="524.5"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="1260.0" y="545.5">
+    <tspan x="1260.0" y="545.5">TX/RX/GND</tspan>
+  </text>
+  <rect fill="#FFFBE6" height="100" rx="12" stroke="#BF9000" stroke-dasharray="7,5" stroke-width="2" width="620" x="100" y="680"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="middle" x="410.0" y="730.0">
+    <tspan x="410.0" y="730.0">调试阶段可不焊RS485收发器，使用3.3V TTL UART；三块板必须共地，输出端串22~47Ω。</tspan>
+  </text>
+  <rect fill="#FFFBE6" height="100" rx="12" stroke="#BF9000" stroke-dasharray="7,5" stroke-width="2" width="620" x="850" y="680"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="middle" x="1160.0" y="730.0">
+    <tspan x="1160.0" y="730.0">最终工程使用RS485；TTL与RS485不能同时通过0Ω网络接通，避免总线和UART驱动冲突。</tspan>
+  </text>
+</svg>

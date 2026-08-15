@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: D:\project\RF_three\FDM BASESTATION_MJ_20260306\BASESTATION.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=basestation-roundholes.txt|DrillLayers=gtl,gp1,g1,g2,g3,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=basestation-slotholes.txt|DrillLayers=gtl,gp1,g1,g2,g3,gbl

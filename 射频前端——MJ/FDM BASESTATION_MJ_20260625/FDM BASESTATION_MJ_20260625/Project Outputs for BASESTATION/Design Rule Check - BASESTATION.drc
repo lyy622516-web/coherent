@@ -1,0 +1,60 @@
+Protel Design System Design Rule Check
+PCB File : C:\Users\ASUS\Desktop\相干增强\射频前端——MJ\FDM BASESTATION_MJ_20260625\FDM BASESTATION_MJ_20260625\BASESTATION.PcbDoc
+Date     : 2026/7/4
+Time     : 20:29:08
+
+Processing Rule : Un-Routed Net Constraint ( (All) )
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('RX_LPFIN_2'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('RX_LPFIN_3'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('RX_LPFIN_4'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('RX_LPFIN_1'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('RX_AGC_OUT'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('RX_BB'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('RX_LO'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('RX_LPFOUT_1'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('SJC_BULUN'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('RX_OPA_OUT'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('TX_OPA'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('SJC_PHASE'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('RX_LPFOUT_3'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('RX_LPFOUT_2'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('RX_OPA_IN'))
+Rule Violations :0
+
+Processing Rule : Matched Lengths(Tolerance=1.27mm) (InNetClass('RX_LPFOUT_4'))
+Rule Violations :0
+
+
+Violations Detected : 0
+Waived Violations : 0
+Time Elapsed        : 00:00:01

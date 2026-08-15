@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="900px" version="1.1" viewBox="0 0 1600 900" width="1600px">
+  <defs>
+    <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    <path d="M0,0 L10,5 L0,10 z" fill="#2F75B5"/>
+    <path d="M0,0 L10,5 L0,10 z" fill="#548235"/>
+  </defs>
+  <rect fill="white" height="900" width="1600" x="0" y="0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="start" x="50" y="55">
+    <tspan x="50" y="55.0">06 主基站统一控制流程</tspan>
+  </text>
+  <text fill="#444444" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="start" x="50" y="91">
+    <tspan x="50" y="91.0">主基站通过RS485完成准备，通过TX_SYNC完成同步启动</tspan>
+  </text>
+  <line stroke="#1F4E79" stroke-width="3" x1="45" x2="1555" y1="110" y2="110"/>
+  <rect fill="#F2F2F2" height="115" rx="16" ry="16" stroke="#666666" stroke-width="2.5" width="240" x="80" y="160"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="200.0" y="219.3">
+    <tspan x="200.0" y="207.15">系统上电</tspan>
+    <tspan x="200.0" y="231.45000000000002">USB连接上位机</tspan>
+  </text>
+  <rect fill="#E4DFEC" height="115" rx="16" ry="16" stroke="#7030A0" stroke-width="2.5" width="240" x="360" y="160"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="480.0" y="219.3">
+    <tspan x="480.0" y="219.3">等待48MHz TCXO稳定</tspan>
+  </text>
+  <rect fill="#DCEAF7" height="115" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="240" x="640" y="160"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="760.0" y="219.3">
+    <tspan x="760.0" y="219.3">广播SOFT_RESET</tspan>
+  </text>
+  <rect fill="#DCEAF7" height="115" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="240" x="970" y="160"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="1090.0" y="219.3">
+    <tspan x="1090.0" y="219.3">广播相同频点/PLL/射频配置</tspan>
+  </text>
+  <rect fill="#DCEAF7" height="115" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="240" x="1240" y="160"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="1360.0" y="219.3">
+    <tspan x="1360.0" y="219.3">分别查询AUX1与AUX2状态</tspan>
+  </text>
+  <rect fill="#FFF2CC" height="115" rx="16" ry="16" stroke="#BF9000" stroke-width="2.5" width="240" x="1240" y="370"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="1360.0" y="429.3">
+    <tspan x="1360.0" y="405.0">两路均PLL_LOCK=1</tspan>
+    <tspan x="1360.0" y="429.3">DATA_READY=1</tspan>
+    <tspan x="1360.0" y="453.6">FAULT=0？</tspan>
+  </text>
+  <rect fill="#DCEAF7" height="115" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="240" x="970" y="370"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="1090.0" y="429.3">
+    <tspan x="1090.0" y="429.3">广播ARM命令</tspan>
+  </text>
+  <rect fill="#DCEAF7" height="115" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="240" x="640" y="370"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="760.0" y="429.3">
+    <tspan x="760.0" y="429.3">分别确认两路ARMED=1</tspan>
+  </text>
+  <rect fill="#FCE4D6" height="115" rx="16" ry="16" stroke="#C65911" stroke-width="2.5" width="240" x="360" y="370"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="480.0" y="429.3">
+    <tspan x="480.0" y="429.3">输出公共TX_SYNC边沿</tspan>
+  </text>
+  <rect fill="#E2F0D9" height="115" rx="16" ry="16" stroke="#548235" stroke-width="2.5" width="240" x="80" y="370"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="200.0" y="429.3">
+    <tspan x="200.0" y="417.15000000000003">两路同步发射</tspan>
+    <tspan x="200.0" y="441.45000000000005">主基站进入接收/测量</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="320" x2="360" y1="217" y2="217"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="600" x2="640" y1="217" y2="217"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="880" x2="970" y1="217" y2="217"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="1210" x2="1240" y1="217" y2="217"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="1360" x2="1360" y1="275" y2="370"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="1240" x2="1210" y1="427" y2="427"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="970" x2="880" y1="427" y2="427"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="640" x2="600" y1="427" y2="427"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="360" x2="320" y1="427" y2="427"/>
+  <polyline fill="none" marker-end="url(#arrow)" points="1240,427 1180,427 1180,620 640,620 640,485" stroke="#A61C00" stroke-width="3"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="middle" x="930" y="645">
+    <tspan x="930" y="645.0">否：重试/故障处理</tspan>
+  </text>
+  <text fill="#548235" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="1210" y="345">
+    <tspan x="1210" y="345.0">是</tspan>
+  </text>
+  <rect fill="#FFFBE6" height="100" rx="12" stroke="#BF9000" stroke-dasharray="7,5" stroke-width="2" width="1270" x="165" y="675"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="middle" x="800.0" y="725.0">
+    <tspan x="800.0" y="725.0">广播命令不要求从机回复；GET_STATUS采用独立地址轮询。TX_SYNC到来前，两台辅助端机只做等待，不再执行大批量SPI配置。</tspan>
+  </text>
+</svg>

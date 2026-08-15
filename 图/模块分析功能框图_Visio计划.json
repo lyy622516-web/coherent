@@ -1,0 +1,2215 @@
+{
+  "page": {
+    "name": "模块分析与功能框图",
+    "widthPx": 1600,
+    "heightPx": 1020,
+    "scalePxPerInch": 100
+  },
+  "referenceImage": "C:\\Users\\ASUS\\Desktop\\相干增强\\模块分析功能框图_参考图.png",
+  "shapes": [
+    {
+      "type": "text",
+      "x1": 12,
+      "y1": 12,
+      "x2": 380,
+      "y2": 42,
+      "text": "3.1  各功能模块分析",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 16,
+        "bold": true,
+        "align": 0,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 18,
+      "y1": 52,
+      "x2": 312,
+      "y2": 372,
+      "text": "",
+      "style": {
+        "fill": "RGB(245,252,241)",
+        "line": "RGB(55,135,45)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 30,
+      "y1": 62,
+      "x2": 300,
+      "y2": 88,
+      "text": "1. 主 MCU 模块（U_MCU）",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 10,
+        "bold": true,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 32,
+      "y1": 98,
+      "x2": 298,
+      "y2": 358,
+      "text": "1. 核心控制：系统主控，负责整机工作模式管理、协议处理、全局调度与状态管理\n2. 接口通信：与上位机通过 UART 交互；与读写器芯片通过 SPI 通信\n3. 外设控制：管理 GPIO、UART、SPI、I2C、PWM、ADC 等外设\n4. 功能：收发模式切换、功率控制、射频保护配置、故障检测与反馈等",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8.2,
+        "bold": false,
+        "align": 0,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 328,
+      "y1": 52,
+      "x2": 622,
+      "y2": 372,
+      "text": "",
+      "style": {
+        "fill": "RGB(242,247,255)",
+        "line": "RGB(28,100,220)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 340,
+      "y1": 62,
+      "x2": 610,
+      "y2": 88,
+      "text": "2. 副 MCU 模块（U_MCU_SLAVE）",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 10,
+        "bold": true,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 342,
+      "y1": 98,
+      "x2": 608,
+      "y2": 358,
+      "text": "1. 协同控制：作为从 MCU，配合主 MCU 完成功率控制、射频链路保护与切换等实时任务\n2. 接口扩展：提供额外 UART、GPIO、ADC 等接口，便于调试与扩展\n3. 监测采样：采集射频链路状态、功率、电压、电流、温度等信号\n4. 状态上报：通过 SPI 向主 MCU 上报状态与告警信息",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8.2,
+        "bold": false,
+        "align": 0,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 638,
+      "y1": 52,
+      "x2": 932,
+      "y2": 372,
+      "text": "",
+      "style": {
+        "fill": "RGB(255,250,240)",
+        "line": "RGB(230,135,20)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 650,
+      "y1": 62,
+      "x2": 920,
+      "y2": 88,
+      "text": "3. FM13RD1616E 读写器芯片模块",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 10,
+        "bold": true,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 652,
+      "y1": 98,
+      "x2": 918,
+      "y2": 358,
+      "text": "1. 核心功能：符合 EPC global UHF C1G2 / ISO18000-6C 协议的超高频 RFID 读写器芯片\n2. 架构特点：零中频架构，集成射频/模拟前端与数字基带\n3. 射频收发：完成 UHF 信号调制、解调、编解码、滤波、AGC 等\n4. 接口通信：通过 SPI/QSPI 与 MCU 通信，收发标签数据与控制命令\n5. 性能：支持 840~960MHz 频段，内置 PA，最大发射功率可配置",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8.2,
+        "bold": false,
+        "align": 0,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 948,
+      "y1": 52,
+      "x2": 1242,
+      "y2": 372,
+      "text": "",
+      "style": {
+        "fill": "RGB(249,246,255)",
+        "line": "RGB(110,70,155)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 960,
+      "y1": 62,
+      "x2": 1230,
+      "y2": 88,
+      "text": "4. 射频前端模块（U_RF_chain）",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 10,
+        "bold": true,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 962,
+      "y1": 98,
+      "x2": 1228,
+      "y2": 358,
+      "text": "1. 射频发射链路：功率放大（PA）、滤波、阻抗匹配、定向耦合检测\n2. 射频接收链路：低噪放（LNA）、滤波、混频、AGC 等\n3. 天线通道：收发共用一根天线，通过射频开关/限幅/保护电路实现收发分离与自发自收切换\n4. 功能：提升射频信号功率与灵敏度，抑制自干扰，保护芯片免受大功率损坏",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8.2,
+        "bold": false,
+        "align": 0,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 1258,
+      "y1": 52,
+      "x2": 1552,
+      "y2": 372,
+      "text": "",
+      "style": {
+        "fill": "RGB(255,248,246)",
+        "line": "RGB(230,135,20)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 1270,
+      "y1": 62,
+      "x2": 1540,
+      "y2": 88,
+      "text": "5. 电源管理模块（U_PWR_Sch）",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 10,
+        "bold": true,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 1272,
+      "y1": 98,
+      "x2": 1538,
+      "y2": 358,
+      "text": "1. 电源输入：外部 DC 供电输入\n2. 供电输出：产生并管理多路电源：3.3V、1.8V、LDMOS_VCC12V、PA_2V2 等辅助电源\n3. 控制与保护：电源使能、时序控制、过压/欠压/过流保护、故障提示\n4. 监测反馈：向 MCU 提供电源状态与告警信号",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8.2,
+        "bold": false,
+        "align": 0,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 12,
+      "y1": 398,
+      "x2": 640,
+      "y2": 430,
+      "text": "3.2  可重构超高频蜂窝物联网端机功能框图",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 16,
+        "bold": true,
+        "align": 0,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 20,
+      "y1": 452,
+      "x2": 192,
+      "y2": 805,
+      "text": "",
+      "style": {
+        "fill": "RGB(252,255,250)",
+        "line": "RGB(55,135,45)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": true,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 35,
+      "y1": 462,
+      "x2": 175,
+      "y2": 486,
+      "text": "外部接口（整机/对外）",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8.5,
+        "bold": true,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 48,
+      "y1": 492,
+      "x2": 82,
+      "y2": 528,
+      "text": "",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 102,
+      "y1": 498,
+      "x2": 170,
+      "y2": 522,
+      "text": "上位机",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": false,
+        "align": 0,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 48,
+      "y1": 557,
+      "x2": 82,
+      "y2": 593,
+      "text": "",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 102,
+      "y1": 563,
+      "x2": 170,
+      "y2": 587,
+      "text": "FTTR 模块",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": false,
+        "align": 0,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 48,
+      "y1": 622,
+      "x2": 82,
+      "y2": 658,
+      "text": "",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 102,
+      "y1": 628,
+      "x2": 170,
+      "y2": 652,
+      "text": "调试接口",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": false,
+        "align": 0,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 48,
+      "y1": 687,
+      "x2": 82,
+      "y2": 723,
+      "text": "",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 102,
+      "y1": 693,
+      "x2": 170,
+      "y2": 717,
+      "text": "GPIO 扩展",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": false,
+        "align": 0,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 48,
+      "y1": 752,
+      "x2": 82,
+      "y2": 788,
+      "text": "",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 102,
+      "y1": 758,
+      "x2": 170,
+      "y2": 782,
+      "text": "电源输入",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": false,
+        "align": 0,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 260,
+      "y1": 452,
+      "x2": 475,
+      "y2": 720,
+      "text": "",
+      "style": {
+        "fill": "RGB(245,252,241)",
+        "line": "RGB(55,135,45)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 270,
+      "y1": 470,
+      "x2": 465,
+      "y2": 514,
+      "text": "主 MCU 模块\n(U_MCU)",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 11,
+        "bold": true,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 545,
+      "y1": 452,
+      "x2": 755,
+      "y2": 720,
+      "text": "",
+      "style": {
+        "fill": "RGB(242,247,255)",
+        "line": "RGB(28,100,220)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 555,
+      "y1": 470,
+      "x2": 745,
+      "y2": 514,
+      "text": "副 MCU 模块\n(U_MCU_SLAVE)",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 11,
+        "bold": true,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 805,
+      "y1": 452,
+      "x2": 1035,
+      "y2": 720,
+      "text": "",
+      "style": {
+        "fill": "RGB(255,250,240)",
+        "line": "RGB(230,135,20)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 815,
+      "y1": 470,
+      "x2": 1025,
+      "y2": 514,
+      "text": "FM13RD1616E\n读写器芯片模块",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 11,
+        "bold": true,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 1130,
+      "y1": 452,
+      "x2": 1340,
+      "y2": 720,
+      "text": "",
+      "style": {
+        "fill": "RGB(249,246,255)",
+        "line": "RGB(110,70,155)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 1140,
+      "y1": 470,
+      "x2": 1330,
+      "y2": 514,
+      "text": "射频前端模块\n(U_RF_chain)",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 11,
+        "bold": true,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 278,
+      "y1": 815,
+      "x2": 1262,
+      "y2": 892,
+      "text": "",
+      "style": {
+        "fill": "RGB(255,248,246)",
+        "line": "RGB(230,135,20)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 278,
+      "y1": 818,
+      "x2": 1262,
+      "y2": 842,
+      "text": "电源管理模块（U_PWR_Sch）",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 10,
+        "bold": true,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 278,
+      "y1": 520,
+      "x2": 458,
+      "y2": 550,
+      "text": "系统主控与调度",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(55,135,45)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 278,
+      "y1": 558,
+      "x2": 458,
+      "y2": 588,
+      "text": "协议处理与数据解析",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(55,135,45)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 278,
+      "y1": 596,
+      "x2": 458,
+      "y2": 626,
+      "text": "工作模式管理",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(55,135,45)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 278,
+      "y1": 634,
+      "x2": 458,
+      "y2": 664,
+      "text": "功率与状态控制",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(55,135,45)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 278,
+      "y1": 672,
+      "x2": 458,
+      "y2": 702,
+      "text": "外设接口管理",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(55,135,45)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 560,
+      "y1": 520,
+      "x2": 740,
+      "y2": 550,
+      "text": "从 MCU 协同控制",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(28,100,220)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 560,
+      "y1": 558,
+      "x2": 740,
+      "y2": 588,
+      "text": "射频链路保护与切换",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(28,100,220)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 560,
+      "y1": 596,
+      "x2": 740,
+      "y2": 626,
+      "text": "状态监测与采样",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(28,100,220)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 560,
+      "y1": 634,
+      "x2": 740,
+      "y2": 664,
+      "text": "UART/GPIO/ADC 扩展",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(28,100,220)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 560,
+      "y1": 672,
+      "x2": 740,
+      "y2": 702,
+      "text": "状态上报与告警",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(28,100,220)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 820,
+      "y1": 520,
+      "x2": 1020,
+      "y2": 550,
+      "text": "UHF 射频收发（0中频）",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,135,20)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 820,
+      "y1": 558,
+      "x2": 1020,
+      "y2": 588,
+      "text": "基带调制/解调/滤波",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,135,20)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 820,
+      "y1": 596,
+      "x2": 1020,
+      "y2": 626,
+      "text": "协议处理（EPC C1G2）",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,135,20)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 820,
+      "y1": 634,
+      "x2": 1020,
+      "y2": 664,
+      "text": "RSSI/AGC/数字校准",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,135,20)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 820,
+      "y1": 672,
+      "x2": 1020,
+      "y2": 702,
+      "text": "SPI/QSPI 接口",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,135,20)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 1148,
+      "y1": 520,
+      "x2": 1322,
+      "y2": 544,
+      "text": "功率放大（PA）",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(110,70,155)",
+        "weight": 1.0,
+        "fontSize": 7.5,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 1148,
+      "y1": 550,
+      "x2": 1322,
+      "y2": 574,
+      "text": "谐波滤波/匹配网络",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(110,70,155)",
+        "weight": 1.0,
+        "fontSize": 7.5,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 1148,
+      "y1": 580,
+      "x2": 1322,
+      "y2": 604,
+      "text": "收发开关/限幅保护",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(110,70,155)",
+        "weight": 1.0,
+        "fontSize": 7.5,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 1148,
+      "y1": 610,
+      "x2": 1322,
+      "y2": 634,
+      "text": "低噪放大（LNA）",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(110,70,155)",
+        "weight": 1.0,
+        "fontSize": 7.5,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 1148,
+      "y1": 640,
+      "x2": 1322,
+      "y2": 664,
+      "text": "混频/滤波/AGC",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(110,70,155)",
+        "weight": 1.0,
+        "fontSize": 7.5,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 1148,
+      "y1": 670,
+      "x2": 1322,
+      "y2": 694,
+      "text": "定向耦合检测",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(110,70,155)",
+        "weight": 1.0,
+        "fontSize": 7.5,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 1148,
+      "y1": 700,
+      "x2": 1322,
+      "y2": 724,
+      "text": "天线接口（共用）",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(110,70,155)",
+        "weight": 1.0,
+        "fontSize": 7.5,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 292,
+      "y1": 852,
+      "x2": 462,
+      "y2": 880,
+      "text": "DC 输入与保护",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,135,20)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 486,
+      "y1": 852,
+      "x2": 656,
+      "y2": 880,
+      "text": "电源转换与稳压",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,135,20)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 680,
+      "y1": 852,
+      "x2": 850,
+      "y2": 880,
+      "text": "电源时序与使能",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,135,20)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 874,
+      "y1": 852,
+      "x2": 1044,
+      "y2": 880,
+      "text": "电源监测与反馈",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,135,20)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 1068,
+      "y1": 852,
+      "x2": 1238,
+      "y2": 880,
+      "text": "故障保护与提示",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,135,20)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 1340,
+      "y1": 610,
+      "x2": 1430,
+      "y2": 610,
+      "arrow": "both",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.2,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 1430,
+      "y1": 610,
+      "x2": 1430,
+      "y2": 500,
+      "arrow": "",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.2,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 1430,
+      "y1": 500,
+      "x2": 1462,
+      "y2": 500,
+      "arrow": "",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.2,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 1462,
+      "y1": 500,
+      "x2": 1432,
+      "y2": 548,
+      "arrow": "",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 1462,
+      "y1": 500,
+      "x2": 1492,
+      "y2": 548,
+      "arrow": "",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 1432,
+      "y1": 548,
+      "x2": 1492,
+      "y2": 548,
+      "arrow": "",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 1412,
+      "y1": 590,
+      "x2": 1510,
+      "y2": 640,
+      "text": "共用天线\n（收发共用）",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 10,
+        "bold": true,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 1348,
+      "y1": 742,
+      "x2": 1535,
+      "y2": 888,
+      "text": "",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": true,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 1370,
+      "y1": 758,
+      "x2": 1518,
+      "y2": 875,
+      "text": "图例：\n黑色：射频信号路径\n蓝色：控制/数据路径\n红色：电源路径\n灰色虚线：外部接口",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8.5,
+        "bold": false,
+        "align": 0,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 192,
+      "y1": 525,
+      "x2": 260,
+      "y2": 525,
+      "arrow": "both",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 206,
+      "y1": 532,
+      "x2": 250,
+      "y2": 550,
+      "text": "UART",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 192,
+      "y1": 590,
+      "x2": 260,
+      "y2": 590,
+      "arrow": "both",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 206,
+      "y1": 598,
+      "x2": 250,
+      "y2": 616,
+      "text": "SPI",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 192,
+      "y1": 655,
+      "x2": 260,
+      "y2": 655,
+      "arrow": "both",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 206,
+      "y1": 662,
+      "x2": 250,
+      "y2": 680,
+      "text": "SWD",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 192,
+      "y1": 720,
+      "x2": 260,
+      "y2": 720,
+      "arrow": "both",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 192,
+      "y1": 780,
+      "x2": 278,
+      "y2": 852,
+      "arrow": "end",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,0,0)",
+        "weight": 1.2,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 202,
+      "y1": 792,
+      "x2": 255,
+      "y2": 815,
+      "text": "DC_IN",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 475,
+      "y1": 590,
+      "x2": 545,
+      "y2": 590,
+      "arrow": "both",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 500,
+      "y1": 568,
+      "x2": 530,
+      "y2": 586,
+      "text": "SPI",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 755,
+      "y1": 590,
+      "x2": 805,
+      "y2": 590,
+      "arrow": "both",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 770,
+      "y1": 568,
+      "x2": 798,
+      "y2": 586,
+      "text": "SPI",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 1035,
+      "y1": 545,
+      "x2": 1130,
+      "y2": 545,
+      "arrow": "end",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 1054,
+      "y1": 505,
+      "x2": 1112,
+      "y2": 540,
+      "text": "TX路径\n（发射）",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "line",
+      "x1": 1130,
+      "y1": 630,
+      "x2": 1035,
+      "y2": 630,
+      "arrow": "end",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 1054,
+      "y1": 633,
+      "x2": 1112,
+      "y2": 668,
+      "text": "RX路径\n（接收）",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          290,
+          724
+        ],
+        [
+          290,
+          770
+        ],
+        [
+          1188,
+          770
+        ],
+        [
+          1188,
+          724
+        ]
+      ],
+      "arrow": "end",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(28,100,220)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 520,
+      "y1": 752,
+      "x2": 640,
+      "y2": 770,
+      "text": "控态/数据反馈",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 7.5,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 1035,
+      "y1": 752,
+      "x2": 1148,
+      "y2": 770,
+      "text": "电源状态/告警",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 7.5,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          278,
+          815
+        ],
+        [
+          410,
+          790
+        ],
+        [
+          410,
+          724
+        ]
+      ],
+      "arrow": "end",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 405,
+      "y1": 790,
+      "x2": 470,
+      "y2": 812,
+      "text": "3.3V/1.8V",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(230,0,0)"
+      }
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          630,
+          815
+        ],
+        [
+          660,
+          790
+        ],
+        [
+          660,
+          724
+        ]
+      ],
+      "arrow": "end",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 655,
+      "y1": 790,
+      "x2": 720,
+      "y2": 812,
+      "text": "3.3V/1.8V",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(230,0,0)"
+      }
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          880,
+          815
+        ],
+        [
+          895,
+          790
+        ],
+        [
+          895,
+          724
+        ]
+      ],
+      "arrow": "end",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 900,
+      "y1": 790,
+      "x2": 965,
+      "y2": 812,
+      "text": "3.3V/1.8V",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(230,0,0)"
+      }
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          1075,
+          815
+        ],
+        [
+          1075,
+          790
+        ],
+        [
+          1160,
+          790
+        ],
+        [
+          1160,
+          724
+        ]
+      ],
+      "arrow": "end",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 1090,
+      "y1": 790,
+      "x2": 1185,
+      "y2": 812,
+      "text": "LDMOS_VCC12V",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(230,0,0)"
+      }
+    },
+    {
+      "type": "polyline",
+      "points": [
+        [
+          1215,
+          815
+        ],
+        [
+          1215,
+          724
+        ]
+      ],
+      "arrow": "end",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(230,0,0)",
+        "weight": 1.1,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 1225,
+      "y1": 790,
+      "x2": 1300,
+      "y2": 812,
+      "text": "PA_2V2 等",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 8,
+        "bold": false,
+        "align": 1,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(230,0,0)"
+      }
+    },
+    {
+      "type": "rect",
+      "x1": 70,
+      "y1": 910,
+      "x2": 1490,
+      "y2": 1000,
+      "text": "",
+      "style": {
+        "fill": "RGB(250,253,255)",
+        "line": "RGB(28,100,220)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": false,
+        "align": 1,
+        "dash": true,
+        "noFill": false,
+        "noLine": false,
+        "textColor": "RGB(0,0,0)"
+      }
+    },
+    {
+      "type": "text",
+      "x1": 92,
+      "y1": 925,
+      "x2": 1465,
+      "y2": 985,
+      "text": "主要工作流程：\n① 上位机通过 UART 向主 MCU 发送指令  →  ② 主 MCU 配置读写器与射频前端工作模式  →  ③ FM13RD1616E 与标签进行射频通信  →  ④ 数据通过 SPI 回传主 MCU\n⑤ 主 MCU 与副 MCU 协同完成功率控制、链路切换与保护  →  ⑥ 电源模块提供稳定电源并反馈状态。",
+      "style": {
+        "fill": "RGB(255,255,255)",
+        "line": "RGB(0,0,0)",
+        "weight": 1.0,
+        "fontSize": 9,
+        "bold": true,
+        "align": 0,
+        "dash": false,
+        "noFill": true,
+        "noLine": true,
+        "textColor": "RGB(28,100,220)"
+      }
+    }
+  ]
+}

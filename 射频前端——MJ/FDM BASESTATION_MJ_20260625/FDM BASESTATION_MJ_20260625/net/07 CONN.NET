@@ -1,0 +1,264 @@
+PARTS LIST
+
+FPC_80Pin         FPC-SMD_THD0518-80CL-GFJ1
+0R                0402_Z          R106
+0R                0402_Z          R107
+0R                0402_Z          R108
+0R                0402_Z          R109
+0R                0402_Z          R110
+0R                0402_Z          R111
+0R                0402_Z          R112
+0R                0402_Z          R113
+0R                0402_Z          R114
+0R                0402_Z          R115
+0R                0402_Z          R116
+0R                0402_Z          R117
+0R                0402_Z          R118
+0R                0402_Z          R119
+0R                0402_Z          R120
+0R                0402_Z          R121
+0R                0402_Z          R122
+0R                0402_Z          R123
+0R                0402_Z          R124
+0R                0402_Z          R125
+0R                0402_Z          R126
+0R                0402_Z          R127
+0R                0402_Z          R128
+0R                0402_Z          R129
+0R                0402_Z          R130
+0R                0402_Z          R131
+0R                0402_Z          R132
+0R                0402_Z          R133
+0R                0402_Z          R134
+0R                0402_Z          R135
+0R                0402_Z          R136
+0R                0402_Z          R137
+0R                0402_Z          R138
+0R                0402_Z          R139
+0R                0402_Z          R140
+0R                0402_Z          R141
+0R                0402_Z          R142
+0R                0402_Z          R143
+0R                0402_Z          R144
+0R                0402_Z          R145
+0R                0402_Z          R146
+0R                0402_Z          R147
+0R                0402_Z          R148
+0R                0402_Z          R149
+0R                0402_Z          R150
+0R                0402_Z          R151
+0R                0402_Z          R152
+0R                0402_Z          R153
+0R                0402_Z          R154
+0R                0402_Z          R155
+0R                0402_Z          R156
+0R                0402_Z          R157
+0R                0402_Z          R158
+0R                0402_Z          R159
+0R                0402_Z          R160
+0R                0402_Z          R161
+0R                0402_Z          R162
+0R                0402_Z          R163
+0R                0402_Z          R164
+0R                0402_Z          R165
+TP                TEST            TP2
+TP                TEST            TP5
+TP                TEST            TP6
+TP                TEST            TP7
+TP                TEST            TP8
+TP                TEST            TP9
+TP                TEST            TP10
+TP                TEST            TP29
+TP                TEST            TP30
+TP                TEST            TP31
+TP                TEST            TP32
+TP                TEST            TP33
+TP                TEST            TP34
+EOS
+NET LIST
+
+NODENAME GND              $
+    J1         1  J1         6  J1        14  J1        22  J1        28  J1        33  J1        38  J1        44  J1        46  J1        52  J1        55  J1        56  J1        57  J1        58  J1        63  J1        64  J1        65  J1        66  J1        71  J1        72  J1        81  J1        82
+NODENAME NetJ1-2          $
+    J1         2  R165       2
+NODENAME NetJ1-3          $
+    J1         3  R164       2
+NODENAME NetJ1-4          $
+    J1         4  R163       2
+NODENAME NetJ1-5          $
+    J1         5  R162       2
+NODENAME NetJ1-7          $
+    J1         7  R161       2
+NODENAME NetJ1-8          $
+    J1         8  R160       2
+NODENAME NetJ1-9          $
+    J1         9  R159       2
+NODENAME NetJ1-10         $
+    J1        10  R158       2
+NODENAME NetJ1-11         $
+    J1        11  R157       2
+NODENAME NetJ1-12         $
+    J1        12  R156       2
+NODENAME NetJ1-13         $
+    J1        13  R155       2
+NODENAME NetJ1-15         $
+    J1        15  R154       2
+NODENAME NetJ1-16         $
+    J1        16  R153       2
+NODENAME NetJ1-17         $
+    J1        17  R152       2
+NODENAME NetJ1-18         $
+    J1        18  R151       2
+NODENAME NetJ1-19         $
+    J1        19  R150       2
+NODENAME NetJ1-20         $
+    J1        20  R149       2
+NODENAME NetJ1-21         $
+    J1        21  R148       2
+NODENAME NetJ1-23         $
+    J1        23  R147       2
+NODENAME NetJ1-24         $
+    J1        24  R146       2
+NODENAME NetJ1-25         $
+    J1        25  R145       2
+NODENAME NetJ1-26         $
+    J1        26  R144       2
+NODENAME NetJ1-27         $
+    J1        27  R143       2
+NODENAME NetJ1-29         $
+    J1        29  R142       2
+NODENAME NetJ1-30         $
+    J1        30  R141       2
+NODENAME NetJ1-31         $
+    J1        31  R140       2
+NODENAME NetJ1-32         $
+    J1        32  R139       2
+NODENAME NetJ1-34         $
+    J1        34  R138       2
+NODENAME NetJ1-35         $
+    J1        35  R137       2
+NODENAME NetJ1-36         $
+    J1        36  R136       2
+NODENAME NetJ1-37         $
+    J1        37  R135       2
+NODENAME NetJ1-39         $
+    J1        39  R134       2
+NODENAME NetJ1-40         $
+    J1        40  R133       2
+NODENAME NetJ1-41         $
+    J1        41  R132       2
+NODENAME NetJ1-42         $
+    J1        42  R131       2
+NODENAME NetJ1-43         $
+    J1        43  R130       2
+NODENAME NetJ1-45         $
+    J1        45  R129       2
+NODENAME NetJ1-47         $
+    J1        47  R128       2
+NODENAME NetJ1-48         $
+    J1        48  R127       2
+NODENAME NetJ1-49         $
+    J1        49  R126       2
+NODENAME NetJ1-50         $
+    J1        50  R125       2
+NODENAME NetJ1-51         $
+    J1        51  R124       2
+NODENAME NetJ1-53         $
+    J1        53  R123       2
+NODENAME NetJ1-54         $
+    J1        54  R122       2
+NODENAME NetJ1-59         $
+    J1        59  R121       2
+NODENAME NetJ1-60         $
+    J1        60  R120       2
+NODENAME NetJ1-61         $
+    J1        61  R119       2
+NODENAME NetJ1-62         $
+    J1        62  R118       2
+NODENAME NetJ1-67         $
+    J1        67  R117       2
+NODENAME NetJ1-68         $
+    J1        68  R116       2
+NODENAME NetJ1-69         $
+    J1        69  R115       2
+NODENAME NetJ1-70         $
+    J1        70  R114       2
+NODENAME NetJ1-73         $
+    J1        73  R113       2
+NODENAME NetJ1-74         $
+    J1        74  R112       2
+NODENAME NetJ1-75         $
+    J1        75  R111       2
+NODENAME NetJ1-76         $
+    J1        76  R110       2
+NODENAME NetJ1-77         $
+    J1        77  R109       2
+NODENAME NetJ1-78         $
+    J1        78  R108       2
+NODENAME NetJ1-79         $
+    J1        79  R107       2
+NODENAME NetJ1-80         $
+    J1        80  R106       2
+NODENAME NetR106-1        $
+    R106       1
+NODENAME NetR107-1        $
+    R107       1
+NODENAME NetR108-1        $
+    R108       1
+NODENAME NetR109-1        $
+    R109       1
+NODENAME NetR110-1        $
+    R110       1
+NODENAME NetR111-1        $
+    R111       1
+NODENAME NetR112-1        $
+    R112       1
+NODENAME NetR113-1        $
+    R113       1
+NODENAME NetR114-1        $
+    R114       1  TP5        1
+NODENAME NetR115-1        $
+    R115       1  TP6        1
+NODENAME NetR116-1        $
+    R116       1  TP7        1
+NODENAME NetR117-1        $
+    R117       1  TP8        1
+NODENAME NetR119-1        $
+    R119       1  TP9        1
+NODENAME NetR124-1        $
+    R124       1
+NODENAME NetR130-1        $
+    R130       1  TP29       1
+NODENAME NetR131-1        $
+    R131       1  TP30       1
+NODENAME NetR139-1        $
+    R139       1  TP31       1
+NODENAME NetR140-1        $
+    R140       1  TP32       1
+NODENAME NetR141-1        $
+    R141       1  TP33       1
+NODENAME NetR142-1        $
+    R142       1
+NODENAME NetR144-1        $
+    R144       1
+NODENAME NetR147-1        $
+    R147       1  TP34       1
+NODENAME NetR148-1        $
+    R148       1
+NODENAME NetR155-1        $
+    R155       1
+NODENAME NetR156-1        $
+    R156       1
+NODENAME NetR157-1        $
+    R157       1
+NODENAME NetR158-1        $
+    R158       1
+NODENAME NetR160-1        $
+    R160       1
+NODENAME NetR161-1        $
+    R161       1
+NODENAME NetR162-1        $
+    R162       1  TP10       1
+NODENAME NetR164-1        $
+    R164       1  TP2        1
+EOS

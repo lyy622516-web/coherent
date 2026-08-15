@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="900px" version="1.1" viewBox="0 0 1600 900" width="1600px">
+  <defs>
+    <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    <path d="M0,0 L10,5 L0,10 z" fill="#2F75B5"/>
+    <path d="M0,0 L10,5 L0,10 z" fill="#548235"/>
+  </defs>
+  <rect fill="white" height="900" width="1600" x="0" y="0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="start" x="50" y="55">
+    <tspan x="50" y="55.0">10 N9020A相干功率测试流程</tspan>
+  </text>
+  <text fill="#444444" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="start" x="50" y="91">
+    <tspan x="50" y="91.0">Channel Power + RMS；Center 922.5MHz，Span 1MHz，RBW 2.2kHz，VBW 220Hz</tspan>
+  </text>
+  <line stroke="#1F4E79" stroke-width="3" x1="45" x2="1555" y1="110" y2="110"/>
+  <rect fill="#F2F2F2" height="115" rx="16" ry="16" stroke="#666666" stroke-width="2.5" width="320" x="65" y="170"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="225.0" y="229.5">
+    <tspan x="225.0" y="216.0">固定发射天线、接收位置</tspan>
+    <tspan x="225.0" y="243.0">及全部仪器设置</tspan>
+  </text>
+  <rect fill="#DCEAF7" height="145" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="270" x="480" y="155"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="615.0" y="229.5">
+    <tspan x="615.0" y="202.5">仅支路1发射</tspan>
+    <tspan x="615.0" y="229.5">测量P1</tspan>
+    <tspan x="615.0" y="256.5">另一端50Ω负载</tspan>
+  </text>
+  <rect fill="#DCEAF7" height="145" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="270" x="860" y="155"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="995.0" y="229.5">
+    <tspan x="995.0" y="202.5">仅支路2发射</tspan>
+    <tspan x="995.0" y="229.5">测量P2</tspan>
+    <tspan x="995.0" y="256.5">另一端50Ω负载</tspan>
+  </text>
+  <rect fill="#E2F0D9" height="145" rx="16" ry="16" stroke="#548235" stroke-width="2.5" width="270" x="1240" y="155"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="1375.0" y="229.5">
+    <tspan x="1375.0" y="216.0">两路同时发射</tspan>
+    <tspan x="1375.0" y="243.0">测量P12</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="385" x2="480" y1="227" y2="227"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="750" x2="860" y1="227" y2="227"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="1130" x2="1240" y1="227" y2="227"/>
+  <rect fill="#FFF2CC" height="120" rx="16" ry="16" stroke="#BF9000" stroke-width="2.5" width="360" x="480" y="390"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="660.0" y="451.8">
+    <tspan x="660.0" y="439.65000000000003">计算非相干基准</tspan>
+    <tspan x="660.0" y="463.95000000000005">Pinc=10log10(10^(P1/10)+10^(P2/10))</tspan>
+  </text>
+  <rect fill="#FFF2CC" height="120" rx="16" ry="16" stroke="#BF9000" stroke-width="2.5" width="360" x="920" y="390"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" x="1100.0" y="452.1">
+    <tspan x="1100.0" y="437.925">计算相干增益</tspan>
+    <tspan x="1100.0" y="466.27500000000003">G=P12-Pinc</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="615" x2="615" y1="300" y2="390"/>
+  <polyline fill="none" marker-end="url(#arrow)" points="995,300 995,345 1100,345 1100,390" stroke="#333333" stroke-width="3"/>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="840" x2="920" y1="450" y2="450"/>
+  <rect fill="#FFF2CC" height="105" rx="16" ry="16" stroke="#BF9000" stroke-width="2.5" width="300" x="650" y="610"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" x="800.0" y="665.0">
+    <tspan x="800.0" y="665.0">G≥2dB？</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="1100" x2="800" y1="510" y2="610"/>
+  <rect fill="#E2F0D9" height="80" rx="16" ry="16" stroke="#548235" stroke-width="2.5" width="310" x="300" y="740"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" x="455.0" y="781.9">
+    <tspan x="455.0" y="769.0749999999999">通过：记录峰值位置</tspan>
+    <tspan x="455.0" y="794.7249999999999">及重复测量统计</tspan>
+  </text>
+  <rect fill="#F4CCCC" height="80" rx="16" ry="16" stroke="#A61C00" stroke-width="2.5" width="310" x="990" y="740"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" x="1145.0" y="781.9">
+    <tspan x="1145.0" y="769.0749999999999">未通过：调整位置/相位</tspan>
+    <tspan x="1145.0" y="794.7249999999999">检查幅度与环境</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#548235" stroke-width="3" x1="650" x2="455" y1="662" y2="740"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="90" x="507.5" y="683.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="552.5" y="704.0">
+    <tspan x="552.5" y="704.0">是</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#A61C00" stroke-width="3" x1="950" x2="1145" y1="662" y2="740"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="90" x="1002.5" y="683.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="1047.5" y="704.0">
+    <tspan x="1047.5" y="704.0">否</tspan>
+  </text>
+  <rect fill="#FFFBE6" height="115" rx="12" stroke="#BF9000" stroke-dasharray="7,5" stroke-width="2" width="420" x="95" y="560"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="middle" x="305.0" y="617.5">
+    <tspan x="305.0" y="617.5">正式记录稳定Channel Power RMS读数；改变连接或位置后等待VBW稳定。</tspan>
+  </text>
+</svg>

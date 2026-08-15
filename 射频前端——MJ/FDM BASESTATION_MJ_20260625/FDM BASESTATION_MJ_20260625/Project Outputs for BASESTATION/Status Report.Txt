@@ -1,0 +1,10 @@
+Output: Protel
+Type  : ProtelNetlist
+From  : Project [BASESTATION.PrjPcb]
+   Generated File[BASESTATION.NET]
+
+
+Files Generated   : 1
+Documents Printed : 0
+
+Finished Output Generation At 9:38:17 On 2026/7/4

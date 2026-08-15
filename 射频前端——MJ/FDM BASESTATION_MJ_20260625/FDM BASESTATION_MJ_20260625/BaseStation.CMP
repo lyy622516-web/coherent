@@ -1,0 +1,14 @@
+Component   : CIRCULATOR
+PCB Library : BaseStation.PcbLib
+Date        : 2025/12/29
+Time        : 12:03:38
+
+
+
+Dimension : 38.252 x 40.234 mm
+
+ Layer(s)              Pads(s)  Tracks(s)  Fill(s)  Arc(s)  Text(s)
+--------------------------------------------------------------------
+ Top Overlay                 0          0        0       1        2
+--------------------------------------------------------------------
+ Total                       0          0        0       1        2

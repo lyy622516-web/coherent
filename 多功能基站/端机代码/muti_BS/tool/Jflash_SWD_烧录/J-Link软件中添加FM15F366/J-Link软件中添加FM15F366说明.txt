@@ -1,0 +1,12 @@
+﻿J-Link软件下载网址为：
+https://www.segger.com/downloads/jlink/#J-LinkSoftwareAndDocumentationPack
+注：仅支持J-Link V6.22以上版本
+
+
+1，目录下JLinkDevices.xml文件拷贝到JFlash.exe本机安装路径
+   参考：C:\Program Files (x86)\SEGGER\JLink_V622a目录
+
+2，目录下FMSH文件夹拷贝到JFlash.exe本机安装路径\Devices目录下
+   参考：C:\Program Files (x86)\SEGGER\JLink_V622a\Devices目录
+
+

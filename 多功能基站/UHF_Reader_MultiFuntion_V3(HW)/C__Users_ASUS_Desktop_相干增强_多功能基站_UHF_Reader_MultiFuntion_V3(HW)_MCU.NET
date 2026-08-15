@@ -1,0 +1,754 @@
+PARTS LIST
+
+100nF             0402_Z          C1
+22uF              0805_Z          C2
+10uF              0805_Z          C3
+4.7uF             0805_Z          C4
+20pF  NP0         0402_Z          C5
+100nF             0402_Z          C6
+100nF             0402_Z          C7
+100nF             0402_Z          C8
+0.1uF             0402_Z          C9
+0.1uF             0402_Z          C10
+20pF  NP0         0402_Z          C11
+20pF  NP0         0402_Z          C12
+100uF             0805_Z          C13
+100uF             0805_Z          C14
+10uF              0402_Z          C15
+1uF               0402_Z          C16
+100nF             0402_Z          C17
+68pF              0402_Z          C18
+1nF               0402_Z          C19
+1nF               0402_Z          C20
+22nF              0402_Z          C21
+10uF              0603_Z          C22
+1.8pF             0402_Z          C23
+NC                0402_Z          C24
+68pF              0402_Z          C25
+10uF              0603_Z          C26
+10 pF             0402_Z          C27
+100 pF            0402_Z          C28
+1nF               0402_Z          C29
+1uF               0603_Z          C30
+1uF               0402_Z          C31
+68pF              0402_Z          C32
+10 pF             0402_Z          C33
+1 nF              0402_Z          C34
+100pF             0402_Z          C35
+1nF               0402_Z          C36
+nc                0402_Z          C37
+1 nF              0402_Z          C38
+1 uF              0402_Z          C39
+100nF             0402_Z          C40
+100nF             0402_Z          C41
+100nF             0402_Z          C42
+1uF               0402_Z          C43
+68pF              0402_Z          C44
+10 pF             0402_Z          C45
+100nF             0402_Z          C46
+100nF             0402_Z          C47
+33 pF             0402_Z          C48
+12 pF             0402_Z          C49
+33 pF             0402_Z          C50
+68pF              0402_Z          C51
+33 pF             0402_Z          C52
+33 pF             0402_Z          C53
+10uF              0603_Z          C54
+100 nF            0402_Z          C55
+1 nF              0402_Z          C56
+100 pF            0402_Z          C57
+1uF               0402_Z          C58
+10uF              0603_Z          C59
+100nF             0402_Z          C60
+68 pF             0402_Z          C61
+1uF               0402_Z          C62
+10uF              0603_Z          C63
+100nF             0402_Z          C64
+68 pF             0402_Z          C65
+10pF              0402_Z          C66
+NC                0402_Z          C67
+10pF              0402_Z          C68
+NC                0402_Z          C69
+10pF              0402_Z          C70
+100 pF            0402_Z          C71
+10uF              0805_Z          C72
+20pF  NP0         0402_Z          C73
+100nF             0402_Z          C74
+100nF             1210_Z          C75
+47pF              0603_Z          C76
+NC                0603_Z          C77
+4.7 uF            0603_Z          C78
+47pF              0805_Z          C79
+100 nF            0402_Z          C80
+NC                0603_Z          C81
+NC                0603_Z          C82
+NC                0402_Z          C83
+8.2pF             0402_Z          C84
+100 nF            0402_Z          C85
+47pF              0603_Z          C86
+100pF             0603_Z          C87
+NC                0402_Z          C88
+0R                0402_Z          C89
+5pF               0402_Z          C90
+100pF             0603_Z          C91
+47pF              0402_Z          C92
+0.9pF             0402_Z          C93
+10uF              0805_Z          C94
+75pF              0402_Z          C95
+100 pF            0402_Z          C96
+1nF               0402_Z          C97
+NC                0402_Z          C98
+1nF               0402_Z          C99
+100nF             0402_Z          C100
+0R                0402_Z          C101
+100 pF            0402_Z          C102
+100 pF            0402_Z          C103
+100pF             0402_Z          C104
+100 pF            0402_Z          C105
+NC                0402_Z          C106
+100nF             0402_Z          C107
+0R                0402_Z          C108
+1nF               0402_Z          C109
+75pF              0402_Z          C110
+1nF               0402_Z          C111
+NC                0402_Z          C112
+100nF             0402_Z          C113
+100nF             0402_Z          C114
+100 pF            0402_Z          C115
+100 pF            0402_Z          C116
+100 pF            0402_Z          C117
+100 pF            0402_Z          C118
+100 pF            0402_Z          C119
+100 pF            0402_Z          C120
+100 pF            0402_Z          C121
+100 pF            0402_Z          C122
+100 pF            0402_Z          C123
+0R                0402_Z          C124
+100nF             0402_Z          C125
+100nF             0402_Z          C126
+100 pF            0402_Z          C127
+100nF             0402_Z          C128
+100nF             0402_Z          C129
+1nF               0402_Z          C130
+1nF               0402_Z          C131
+100pF             0402_Z          C132
+100 pF            0402_Z          C133
+100 pF            0402_Z          C134
+100pF             0402_Z          C135
+100 pF            0402_Z          C136
+100 pF            0402_Z          C137
+100pF             0402_Z          C139
+100 pF            0402_Z          C141
+100pF             0402_Z          C142
+100 pF            0402_Z          C143
+100 pF            0402_Z          C144
+100 pF            0402_Z          C145
+100 pF            0402_Z          C146
+100 pF            0402_Z          C147
+100 pF            0402_Z          C148
+100pF             0402_Z          C150
+100pF             0402_Z          C155
+100pF             0402_Z          C156
+100pF             0402_Z          C157
+100pF             0402_Z          C158
+100 pF            0402_Z          C159
+100 pF            0402_Z          C161
+100 pF            0402_Z          C162
+100 pF            0402_Z          C163
+100 pF            0402_Z          C164
+100 pF            0402_Z          C165
+100 pF            0402_Z          C166
+100 pF            0402_Z          C167
+100pF             0402_Z          C168
+100nF             0402_Z          C169
+100nF             0402_Z          C171
+1nF               0402_Z          C174
+100 pF            0402_Z          C178
+100 pF            0402_Z          C181
+100pF             0402_Z          C183
+100 pF            0402_Z          C184
+100pF             0402_Z          C185
+100 pF            0402_Z          C187
+100 pF            0402_Z          C188
+100 pF            0402_Z          C189
+100pF             0402_Z          C192
+100nF             0402_Z          C208
+22uF              0805_Z          C209
+10uF              0805_Z          C210
+1uF               0603_Z          C211
+1uF               0603_Z          C212
+4.7uF             0805_Z          C213
+10uF              0805_Z          C214
+1uF               0603_Z          C215
+1uF               0603_Z          C216
+1uF               0603_Z          C219
+1uF               0603_Z          C220
+1uF               0603_Z          C221
+1uF               0603_Z          C222
+1uF               0603_Z          C223
+1uF               0603_Z          C224
+1uF               0603_Z          C225
+1uF               0603_Z          C226
+1uF               0603_Z          C227
+1uF               0603_Z          C228
+1uF               0603_Z          C229
+1uF               0603_Z          C230
+10 nF             0402_Z          C232
+100 pF            0402_Z          C245
+LED0              0603_Z          D1
+JFC1206-1300FS    F1206           F1
+BEAD              0603_Z          L1
+MMZ1608B601C      0402_Z          L2
+MMZ1608B601C      0402_Z          L3
+                  0603_Z          L4
+BEAD              0603_Z          L5
+1nH               0402_Z          L6
+BEAD              0603_Z          L7
+1nH               0402_Z          L8
+BEAD              0603_Z          L9
+BEAD              0603_Z          L10
+12 nH             0402_Z          L11
+BEAD              0603_Z          L12
+BEAD              0603_Z          L13
+BEAD              0603_Z          L14
+1.8nH             0402_Z          L15
+1.8nH             0402_Z          L16
+8.2nH             0402_Z          L17
+8.2nH             0402_Z          L18
+BEAD              0603_Z          L19
+BEAD              0603_Z          L20
+BEAD              0603_Z          L21
+BEAD              0603_Z          L22
+BEAD              0603_Z          L23
+47nH              0402_Z          L24
+47nH              0402_Z          L25
+18nH              0402_Z          L26
+18nH              0402_Z          L27
+47nH              0402_Z          L28
+47nH              0402_Z          L29
+4.7 uH            INDC 4040X25N   L30
+270uH             1210_Z          L31
+18nH              0402_Z          L32
+390uH             1210_Z          L33
+47nH              0402_Z          L34
+NC                1210_Z          L35
+NC                1210_Z          L36
+270uH             1210_Z          L37
+390uH             1210_Z          L38
+270uH             1210_Z          L39
+390uH             1210_Z          L40
+NC                1210_Z          L41
+4.7 uH            INDC 4040X25N   L42
+BEAD              0603_Z          L43
+NC                1210_Z          L44
+270uH             1210_Z          L45
+4.9nH             0603_Z          L46
+2.7nH             0603_Z          L47
+390uH             1210_Z          L48
+LDMOS             LDMOS           LDMOS1
+SF9078            SF8009          P1
+Header20          Header20        P2
+SF9078            SF8009          P3
+SF9078            SF8009          P4
+0                 0805            R1
+110k              0603_Z          R2
+33R               0402_Z          R3
+22k               0603_Z          R4
+33R               0402_Z          R5
+4.7K              0402_Z          R6
+2.7K              0402_Z          R7
+nc                0402_Z          R8
+33R               0402_Z          R9
+33R               0402_Z          R10
+33R               0402_Z          R11
+33R               0402_Z          R12
+33R               0402_Z          R13
+33R               0402_Z          R14
+33R               0402_Z          R15
+47k               0402_Z          R16
+47k               0402_Z          R17
+33R               0402_Z          R18
+10k               0402_Z          R19
+2k                0402_Z          R20
+1k                0402_Z          R21
+11R               0603_Z          R22
+6.5k              0402_Z          R30
+6.5k              0402_Z          R31
+50R               0402_Z          R32
+0R                0402_Z          R33
+50                0402_Z          R34
+50                0402_Z          R35
+50                0402_Z          R36
+50                0402_Z          R37
+6.5k              0402_Z          R38
+50                0402_Z          R40
+50                0402_Z          R42
+168k              0603_Z          R46
+22k               0603_Z          R47
+4.7K              0402_Z          R50
+10K               0402_Z          R51
+2k                0402_Z          R65
+1k                0402_Z          R68
+SMA               SMAmini - duplicateRF4
+2.3k              0402_Z          RX1
+1k                0402_Z          RX2
+SY8121BABC        SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TLU1
+GD32E232K8Q7TR    QFN-32_L4.0-W4.0-P0.40-TL-EP2.8U2
+FM15F366          QFN40 5X5X04P   U3
+SLBL18-1R500G  -05-31TBalun-0900BL15C050U4
+48MHz有源晶振         晶振5*3.2mm       U5
+SLBL18-1R500G  -05-31TBalun-0900BL15C050U6
+FM13RD1616        FM13RD1616E     U7
+SLBL18-1R500G  -05-31TBalun-0900BL15C050U8
+AiP74LVC1G14GC.TR SOT-353_L2.1-W1.3-P0.65U9
+DC0900P10         DC0900P10       U12
+MXD8625C          BGA-6_L1.1-W0.7-R3-C2-P0.40-BRU17
+MS2351            MS2351          U19
+HGC2005LP4        HGC2005LP4      U20
+FW1103            FW1103W         u23
+FW1103            FW1103W         u24
+PD0900U03-070     PD0900U03-070   U25
+DC09T10           DC09T10         U27
+                  BGA-6_L1.1-W0.7-R3-C2-P0.40-BRU31
+HGC2005LP4        HGC2005LP4      U32
+FW1103            FW1103W         u33
+                  BGA-6_L1.1-W0.7-R3-C2-P0.40-BRU36
+SGM2036-5V        SOT-23-5        U39
+SY8121BABC        SOT-23-6_L2.9-W1.6-P0.95-LS2.8-TLU40
+SGM2036-3.3V      SOT-23-5        U41
+SGM2036-3.3V      SOT-23-5        U43
+SGM2036-5V        SOT-23-5        U44
+SGM2036-3.3V      SOT-23-5        U45
+SGM2036-ADJ       SOT-23-5        U46
+SGM2036-2.8V      SOT-23-5        U47
+SGM2036-1.8V      SOT-23-5        U48
+48MHz无源晶振         XTAL_2520       Y1
+12MHz无源晶振         XTAL_2520       Y2
+EOS
+NET LIST
+
+NODENAME VDDA             $
+    C9         1  L2         2  U3        12
+NODENAME VDD              $
+    C6         1  C7         1  C8         2  C10        1  L1         2  L2         1  U3         5  U3        16  U3        21  U3        30
+NODENAME VCC_SGM_SPDT     $
+    C132       1  C142       1  C155       1  C192       1  C228       1  U9         5  U17        4  U31        4  U36        4  U47        5
+NODENAME VCC_+3.3 V       $
+    C216       1  L9         1  L13        1  L14        1  L20        1  L21        1  L23        1  R16        1  R17        1  U41        5
+NODENAME VCC_+1.8 V       $
+    C230       1  L12        1  L19        1  L22        1  U48        5
+NODENAME V4_MCU_INV       $
+    R21        1  U9         4
+NODENAME V4_MCU           $
+    R68        1  U3         1  U9         2
+NODENAME V4_INV           $
+    C168       1  R20        2  R21        2  U17        6
+NODENAME V4               $
+    C158       1  C183       1  R65        2  R68        2  U31        6  U36        6
+NODENAME TCXO_VDD         $
+    L10        1  U7        47
+NODENAME TCXO_EN          $
+    U3        39  U7        46
+NODENAME SWDIO            $
+    P2        10  U3        24
+NODENAME SWCLK            $
+    P2         9  U3        25
+NODENAME SPI_SDO          $
+    P2         7  U3        27
+NODENAME SPI_SDI          $
+    P2         6  U3        28
+NODENAME SPI_SCLK         $
+    P2         8  U3        26
+NODENAME SPI_CS           $
+    P2         5  U3        29
+NODENAME RX_in            $
+    C143       2  P3         5
+NODENAME RX2              $
+    C157       2  U12        3
+NODENAME RX1              $
+    C103       1  U31        1
+NODENAME RF_Ann           $
+    C104       1  U17        1
+NODENAME RD_RX_P          $
+    C23        1  L8         1  U7        61
+NODENAME RD_RX_N          $
+    C23        2  L6         1  U7        62
+NODENAME QSPI_SSN         $
+    R14        1  U3        36
+NODENAME QSPI_SCK         $
+    R9         1  U3        31
+NODENAME QSPI_D3          $
+    R13        1  U3        35
+NODENAME QSPI_D2          $
+    R12        1  U3        34
+NODENAME QSPI_D1          $
+    R11        1  U3        33
+NODENAME QSPI_D0          $
+    R10        1  U3        32
+NODENAME PF1/RX0          $
+    P2         4  U3         8
+NODENAME PF0/TX0          $
+    P2         3  U3         7
+NODENAME PE5              $
+    P2        15  U3        23
+NODENAME PE1              $
+    P2        14  R18        2  U3        22
+NODENAME PC9              $
+    P2        11  U3         4
+NODENAME PC8              $
+    P2        12  U3         3
+NODENAME PC7              $
+    P2        13  U3         2
+NODENAME PB8              $
+    U2        32
+NODENAME PB7              $
+    U2        30
+NODENAME PB6              $
+    U2        29
+NODENAME PB5              $
+    U2        28
+NODENAME PB4              $
+    U2        27
+NODENAME PB3              $
+    U2        26
+NODENAME PA15             $
+    U2        25
+NODENAME PA14             $
+    P2        16  U2        24
+NODENAME PA13             $
+    P2        17  U2        23
+NODENAME PA6              $
+    U2        12
+NODENAME PA5              $
+    R18        1  U2        11
+NODENAME PA4              $
+    R3         2  U2        10
+NODENAME PA3              $
+    R5         1  U2         9
+NODENAME PA2              $
+    U2         8
+NODENAME PA1              $
+    U2         7
+NODENAME PA0              $
+    C127       1  U2         6  U19        3  U19        6
+NODENAME OSC_OUT          $
+    C11        1  U3        15  Y2         3
+NODENAME OSC_IN           $
+    C12        2  U3        14  Y2         1
+NODENAME NRST             $
+    R50        1  U2         3
+NODENAME NIRQ0            $
+    U3        40  U7        30
+NODENAME NetU3-9          $
+    U3         9  U39        3
+NODENAME NetU3-6          $
+    U3         6  U46        3
+NODENAME NetRX1-1         $
+    RX1        1  RX2        1  U46        4
+NODENAME NetR51-2         $
+    R51        2  U2        31
+NODENAME NetR46-1         $
+    R46        1  R47        2  U40        3
+NODENAME NetR42-1         $
+    R42        1  U32       16
+NODENAME NetR37-1         $
+    R37        1  U20       16
+NODENAME NetR36-2         $
+    R36        2  U27        5
+NODENAME NetR32-1         $
+    R32        1  U19        1  U27        2
+NODENAME NetR17-2         $
+    R17        2  U7        23
+NODENAME NetR16-2         $
+    R16        2  U7        22
+NODENAME NetR15-2         $
+    R15        2  U7        33
+NODENAME NetR15-1         $
+    R15        1  U3        38
+NODENAME NetR14-2         $
+    R14        2  U7        34
+NODENAME NetR13-2         $
+    R13        2  U7        35
+NODENAME NetR12-2         $
+    R12        2  U7        36
+NODENAME NetR11-2         $
+    R11        2  U7        37
+NODENAME NetR10-2         $
+    R10        2  U7        38
+NODENAME NetR9-2          $
+    R9         2  U7        39
+NODENAME NetR8-1          $
+    R8         1  U5         1
+NODENAME NetR5-2          $
+    R5         2  U3        10
+NODENAME NetR3-1          $
+    R3         1  U3        37
+NODENAME NetR2-1          $
+    R2         1  R4         2  U1         3
+NODENAME NetL41-2         $
+    L41        2  L44        1
+NODENAME NetL35-2         $
+    L35        2  L36        1
+NODENAME NetL24-1         $
+    L24        1  U8         1
+NODENAME NetF1-1          $
+    F1         1  P2         1  P2         2
+NODENAME NetD1-1          $
+    D1         1  R19        1
+NODENAME NetC245-2        $
+    C245       2  P4         2
+NODENAME NetC245-1        $
+    C245       1  U4         1
+NODENAME NetC224-1        $
+    C224       1  L4         2  U45        5
+NODENAME NetC208-2        $
+    C208       2  U40        1
+NODENAME NetC208-1        $
+    C208       1  L42        2  U40        6
+NODENAME NetC189-2        $
+    C189       2  U32       14
+NODENAME NetC189-1        $
+    C189       1  P1         5
+NODENAME NetC188-2        $
+    C188       2  L34        1  u33        7
+NODENAME NetC188-1        $
+    C188       1  U36        1
+NODENAME NetC187-1        $
+    C187       1  L32        1  u33        2
+NODENAME NetC185-2        $
+    C185       2  P3         2
+NODENAME NetC185-1        $
+    C185       1  U17        3
+NODENAME NetC169-2        $
+    C169       2  C174       2  C181       2  L32        2  R40        2  u33        1
+NODENAME NetC159-1        $
+    C159       1  R38        1  R40        1
+NODENAME NetC157-1        $
+    C157       1  U31        3
+NODENAME NetC156-2        $
+    C156       2  U31        5
+NODENAME NetC156-1        $
+    C156       1  P4         5
+NODENAME NetC148-2        $
+    C148       2  U27        6
+NODENAME NetC148-1        $
+    C148       1  U25        2
+NODENAME NetC147-1        $
+    C147       1  U27        1
+NODENAME NetC146-2        $
+    C146       2  L29        1  u24        7
+NODENAME NetC146-1        $
+    C146       1  C147       2
+NODENAME NetC145-2        $
+    C145       2  U20       14
+NODENAME NetC145-1        $
+    C145       1  L27        1  u24        2
+NODENAME NetC144-2        $
+    C144       2  L28        1  u23        7
+NODENAME NetC143-1        $
+    C143       1  L26        1  u23        2
+NODENAME NetC139-1        $
+    C139       1  C150       1  RF4        1
+NODENAME NetC135-1        $
+    C135       1  C150       2  U17        5
+NODENAME NetC127-2        $
+    C127       2  U19        4
+NODENAME NetC126-2        $
+    C126       2  C131       2  C137       2  L27        2  R35        2  u24        1
+NODENAME NetC125-2        $
+    C125       2  C130       2  C136       2  L26        2  R34        2  u23        1
+NODENAME NetC116-1        $
+    C116       1  R31        1  R35        1
+NODENAME NetC115-1        $
+    C115       1  R30        1  R34        1
+NODENAME NetC114-2        $
+    C114       2  R33        1  U19        2  U19        8
+NODENAME NetC112-1        $
+    C112       1  C124       2  L48        1
+NODENAME NetC110-1        $
+    C110       1  C113       2  L44        2  L45        1
+NODENAME NetC109-1        $
+    C109       1  C124       1  L45        2
+NODENAME NetC108-1        $
+    C108       1  C109       2  L39        2
+NODENAME NetC107-2        $
+    C107       2  C110       2  L39        1  L41        1
+NODENAME NetC106-1        $
+    C106       1  C108       2  L40        1
+NODENAME NetC105-2        $
+    C105       2  C144       1
+NODENAME NetC105-1        $
+    C105       1  U20        5
+NODENAME NetC104-2        $
+    C104       2  U12        2
+NODENAME NetC103-2        $
+    C103       2  U25        4
+NODENAME NetC102-2        $
+    C102       2  U25        6
+NODENAME NetC99-1         $
+    C99        1  C101       1  L37        2
+NODENAME NetC98-1         $
+    C98        1  C101       2  L38        1
+NODENAME NetC96-1         $
+    C96        1  U12        4
+NODENAME NetC95-1         $
+    C95        1  C100       2  L36        2  L37        1
+NODENAME NetC92-2         $
+    C92        2  LDMOS1     2  R22        1
+NODENAME NetC89-1         $
+    C89        1  C99        2  L31        2
+NODENAME NetC87-2         $
+    C87        2  U12        1
+NODENAME NetC87-1         $
+    C87        1  C93        1  L47        2
+NODENAME NetC86-2         $
+    C86        2  L47        1
+NODENAME NetC84-2         $
+    C84        2  C86        1  L46        2
+NODENAME NetC75-1         $
+    C75        1  C77        2  C79        1  C81        2  C82        2  L46        1  LDMOS1     1  R1         2
+NODENAME NetC74-2         $
+    C74        2  C95        2  L31        1  L35        1
+NODENAME NetC72-2         $
+    C72        2  C76        2  C226       1  R22        2  RX1        2  U46        5
+NODENAME NetC71-2         $
+    C71        2  U36        5
+NODENAME NetC71-1         $
+    C71        1  U32        5
+NODENAME NetC68-1         $
+    C68        1  C69        2  C83        2  C88        1  C90        2  C91        2  C92        1
+NODENAME NetC67-1         $
+    C67        1  C89        2  L33        1
+NODENAME NetC66-2         $
+    C66        2  C70        2  C91        1  L25        2
+NODENAME NetC66-1         $
+    C66        1  L24        2
+NODENAME NetC63-2         $
+    C63        2  C64        2  C65        2  L23        2  U7        21
+NODENAME NetC62-1         $
+    C62        1  L22        2  U7        31
+NODENAME NetC59-2         $
+    C59        2  C60        2  C61        2  L21        2  U7        18
+NODENAME NetC58-1         $
+    C58        1  L20        2  U7        32
+NODENAME NetC51-1         $
+    C51        1  C52        2  C53        1  C54        2  C55        2  C56        2  C57        1  L17        2  L18        2  L19        2  U7        16  U7        17
+NODENAME NetC50-2         $
+    C50        2  L16        2
+NODENAME NetC50-1         $
+    C50        1  L18        1  U7        15
+NODENAME NetC49-2         $
+    C49        2  L16        1  U8         3
+NODENAME NetC49-1         $
+    C49        1  L15        1  U8         4
+NODENAME NetC48-2         $
+    C48        2  L15        2
+NODENAME NetC48-1         $
+    C48        1  L17        1  U7        14
+NODENAME NetC43-2         $
+    C43        2  C44        2  C45        2  L14        2  U7         8
+NODENAME NetC42-2         $
+    C42        2  L13        2  U7        45
+NODENAME NetC39-2         $
+    C39        2  L12        2  U7        48
+NODENAME NetC38-2         $
+    C38        2  L11        1  U6         4
+NODENAME NetC36-2         $
+    C36        2  C37        1  U5         3
+NODENAME NetC36-1         $
+    C36        1  U7        49
+NODENAME NetC35-2         $
+    C35        2  P1         2
+NODENAME NetC35-1         $
+    C35        1  U6         1
+NODENAME NetC34-2         $
+    C34        2  L11        2  U6         3
+NODENAME NetC31-2         $
+    C31        2  C32        2  C33        2  L9         2  U7        60
+NODENAME NetC27-2         $
+    C27        2  C28        2  C29        2  C30        2  L10        2  U5         4
+NODENAME NetC25-2         $
+    C25        2  C26        2  L7         2  U7        54
+NODENAME NetC24-2         $
+    C24        2  L6         2  U4         3
+NODENAME NetC24-1         $
+    C24        1  L8         2  U4         4
+NODENAME NetC21-1         $
+    C21        1  R7         2
+NODENAME NetC20-1         $
+    C20        1  R6         2  R7         1  U7        55
+NODENAME NetC19-1         $
+    C19        1  R6         1  U7        56
+NODENAME NetC15-2         $
+    C15        2  C16        2  C17        2  C18        2  C19        2  C20        2  C21        2  L5         2  U7        57
+NODENAME NetC13-1         $
+    C13        1  C14        1  C22        2  L4         1  L5         1  L7         1
+NODENAME NetC1-2          $
+    C1         2  U1         1
+NODENAME NetC1-1          $
+    C1         1  L30        2  U1         6
+NODENAME MIX_QP           $
+    C40        1  C107       1  U7        64
+NODENAME MIX_QN           $
+    C41        1  C113       1  U7         1
+NODENAME MIX_IP           $
+    C46        1  C74        1  U7         9
+NODENAME MIX_IN           $
+    C47        1  C100       1  U7        10
+NODENAME MCU_3V3          $
+    C78        2  C80        2  C220       1  L1         1  L43        1  R19        2  R50        2  U2        17  U43        5
+NODENAME LO_P             $
+    C34        1  U7        59
+NODENAME LO_N             $
+    C38        1  U7        58
+NODENAME LO_LNA_5V        $
+    C141       1  C184       1  C222       1  R33        2  U20        2  U32        2  U44        5
+NODENAME LO2              $
+    C96        2  U36        3
+NODENAME LO1              $
+    C102       1  C187       2
+NODENAME LNA_5V           $
+    C128       2  C129       2  C133       2  C134       2  C171       2  C178       2  C212       1  L28        2  L29        2  L34        2  R30        2  R31        2  R38        2  U39        5
+NODENAME LE_A2            $
+    R42        2  U2        14
+NODENAME LE_A1            $
+    R37        2  U2        13
+NODENAME LDO_PWR          $
+    C2         1  C3         1  C215       1  C219       1  C223       1  C225       1  C227       1  C229       1  L30        1  R2         2  U41        1  U41        3  U43        1  U43        3  U45        1  U45        3  U46        1  U47        1  U47        3  U48        1  U48        3
+NODENAME GND              $
+    C2         2  C3         2  C4         2  C5         2  C6         2  C7         2  C8         1  C10        2  C11        2  C12        1  C13        2  C14        2  C15        1  C16        1  C17        1  C18        1  C22        1  C25        1  C26        1  C27        1  C28        1  C29        1  C30        1  C31        1  C32        1  C33        1  C37        2  C39        1  C42        1  C43        1  C44        1  C45        1  C51        2  C52        1  C53        2  C54        1  C55        1  C56        1  C57        2  C58        2  C59        1  C60        1  C61        1  C62        2  C63        1  C64        1  C65        1  C68        2  C69        1  C70        1  C72        1  C73        1  C75        2  C76        1  C77        1  C78        1  C79        2  C80        1  C81        1  C82        1  C83        1  C84        1  C85        1  C88        2  C90        1  C93        2  C94        2  C114       1  C115       2  C116       2  C117       2  C118       1  C119       1  C120       1  C121       2  C122       2  C123       2  C125       1  C126       1  C128       1  C129       1  C130       1  C131       1  C132       2  C133       1  C134       1  C135       2  C136       1  C137       1  C139       2  C141       2  C142       2  C155       2  C158       2  C159       2  C161       2  C162       1  C163       1  C164       1  C165       2  C166       2  C167       2  C168       2  C169       1  C171       1  C174       1  C178       1  C181       1  C183       2  C184       2  C192       2  C209       2  C210       2  C211       2  C212       2  C213       2  C214       2  C215       2  C216       2  C219       2  C220       2  C221       2  C222       2  C223       2  C224       2  C225       2  C226       2  C227       2  C228       2  C229       2  C230       2  C232       1  D1         2  L3         1  L25        1  LDMOS1     3  P1         1  P1         3  P1         4  P1         6  P2        18  P2        19  P2        20  P2        21  P3         1  P3         3  P3         4  P3         6  P4         1  P4         3  P4         4  P4         6  R4         1  R8         2  R20        1  R32        2  R36        1  R47        1  R51        1  R65        1  RF4        2  RF4        3  RX2        2  U1         2  U2        33  U3        41  U4         2  U4         5  U5         2  U6         2  U6         5  U7        26  U7        27  U7        65  U8         2  U8         5  U9         3  U12        5  U17        2  U19        5  U20        3  U20        4  U20        6  U20        7  U20        8  U20        9  U20       10  U20       11  U20       12  U20       13  U20       15  U20       17  U20       18  U20       25  u23        0  u23        3  u23        4  u23        5  u23        6  u23        8  u24        0  u24        3  u24        4  u24        5  u24        6  u24        8  U25        1  U25        3  U25        5  U25        7  U27        3  U27        4  U31        2  U32        3  U32        4  U32        6  U32        7  U32        8  U32        9  U32       10  U32       11  U32       12  U32       13  U32       15  U32       17  U32       18  U32       25  u33        0  u33        3  u33        4  u33        5  u33        6  u33        8  U36        2  U39        2  U40        2  U41        2  U43        2  U44        2  U45        2  U46        2  U47        2  U48        2  Y1         2  Y1         4  Y2         2  Y2         4
+NODENAME GD_OSC_OUT       $
+    C5         1  U2         2  Y1         3
+NODENAME GD_OSC_IN        $
+    C73        2  U2         1  Y1         1
+NODENAME GD32_VDDA        $
+    C85        2  C232       2  L43        2  U2         4  U2         5
+NODENAME DC_5V            $
+    C209       1  C210       1  C211       1  C221       1  L42        1  R46        2  U39        1  U44        1  U44        3
+NODENAME ATTN1_D6         $
+    C123       1  C167       1  U2        22  U20       19  U32       19
+NODENAME ATTN1_D5         $
+    C122       1  C166       1  U2        21  U20       20  U32       20
+NODENAME ATTN1_D4         $
+    C121       1  C165       1  U2        20  U20       21  U32       21
+NODENAME ATTN1_D3         $
+    C120       2  C164       2  U2        19  U20       22  U32       22
+NODENAME ATTN1_D2         $
+    C119       2  C163       2  U2        18  U20       23  U32       23
+NODENAME ATTN1_D1         $
+    C118       2  C162       2  U2        16  U20       24  U32       24
+NODENAME ATTN1_D0         $
+    C117       1  C161       1  U2        15  U20        1  U32        1
+NODENAME AMP_QP           $
+    C40        2  C106       2  C111       2  L40        2  U7         3
+NODENAME AMP_QN           $
+    C41        2  C111       1  C112       2  L48        2  U7         2
+NODENAME AMP_IP           $
+    C46        2  C67        2  C97        2  L33        2  U7        12
+NODENAME AMP_IN           $
+    C47        2  C97        1  C98        2  L38        2  U7        11
+NODENAME AGND             $
+    C9         2  L3         2  U3        11
+NODENAME ADP_IN           $
+    C4         1  C94        1  C213       1  C214       1  F1         2  R1         1  U1         4  U1         5  U40        4  U40        5
+EOS

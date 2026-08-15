@@ -1,0 +1,68 @@
+PARTS LIST
+
+NC                0402_Z          C108
+NC                0402_Z          C114
+100pF             0402_Z          C115
+NC                0402_Z          C117
+NC                0402_Z          C118
+100nf             0402_Z          C212
+10nf              0402_Z          C214
+5.1pf             0402_Z          C215
+5.1pf             0402_Z          C216
+10nf              0402_Z          C222
+100nf             0402_Z          C223
+1K                0603_Z          R84
+50R               0603_Z          R85
+2k                0402_Z          R89
+49.9R             0402_Z          R90
+1.8R              0402_Z          R91
+390R              0402_Z          R92
+49.9R             0402_Z          R93
+180R              0402_Z          R94
+2k                0402_Z          R95
+TP                TEST            TP22
+LT10.7MS3         LT10_7M         U8
+LT10.7MS3         LT10_7M         U9
+LT10.7MS3         LT10_7M         U17
+TB1389AA7012      TB1389AA7012    U59
+AD8138            soic-8_l4_9-w3_9-p1_27-ls6_0-blU64
+EOS
+NET LIST
+
+NODENAME GND              $
+    C212       2  C214       2  C215       1  C216       2  C222       2  C223       2  R85        1  R92        1  R94        1  U8         2  U9         2  U17        2  U59        1  U59        2  U59        3  U59        5  U59        6  U59        7  U59        8  U59       10
+NODENAME IF_trans         $
+    C108       2  C115       2  C118       2  R91        1  R92        2  TP22       1
+NODENAME NetC108-1        $
+    C108       1  U59        4
+NODENAME NetC114-2        $
+    C114       2  U59        9
+NODENAME NetC117-2        $
+    C117       2  U8         1
+NODENAME NetC118-1        $
+    C118       1  U17        3
+NODENAME NetR84-1         $
+    R84        1  R85        2  U64        2
+NODENAME NetR89-1         $
+    R89        1  R91        2  U64        8
+NODENAME NetR89-2         $
+    R89        2  R90        1  U64        5
+NODENAME NetR93-1         $
+    R93        1  R95        2  U64        4
+NODENAME NetR94-2         $
+    R94        2  R95        1  U64        1
+NODENAME NetU8-3          $
+    U8         3  U9         1
+NODENAME NetU9-3          $
+    U9         3  U17        1
+NODENAME TX_IF1           $
+    C114       1  C115       1  C117       1
+NODENAME TX_IF+           $
+    C216       1  R93        2
+NODENAME TX_IF-           $
+    C215       2  R90        2
+NODENAME TX_OPA_5V+       $
+    C212       1  C214       1  R84        2  U64        3
+NODENAME TX_OPA_5V-       $
+    C222       1  C223       1  U64        6
+EOS

@@ -1,0 +1,8 @@
+Record=TopLevelDocument|FileName=01 TX_10M7.SchDoc|SheetNumber= 
+Record=NoMainPathDocument|SourceDocument=01 TX_10M7.SchDoc|FileName=02 TX_RF.SchDoc|SheetNumber= 
+Record=NoMainPathDocument|SourceDocument=01 TX_10M7.SchDoc|FileName=03 TX_LO.SchDoc|SheetNumber= 
+Record=NoMainPathDocument|SourceDocument=01 TX_10M7.SchDoc|FileName=05 RX_BS.SchDoc|SheetNumber= 
+Record=NoMainPathDocument|SourceDocument=01 TX_10M7.SchDoc|FileName=06 MCU.SchDoc|SheetNumber= 
+Record=NoMainPathDocument|SourceDocument=01 TX_10M7.SchDoc|FileName=07 POWER.SchDoc|SheetNumber= 
+Record=NoMainPathDocument|SourceDocument=01 TX_10M7.SchDoc|FileName=08 SJC.SchDoc|SheetNumber= 
+Record=NoMainPathDocument|SourceDocument=01 TX_10M7.SchDoc|FileName=09 CONN.SchDoc|SheetNumber= 

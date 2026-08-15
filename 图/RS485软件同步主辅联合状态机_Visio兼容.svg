@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+<marker id="a" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#333"/></marker>
+<style>
+.t{font-family:'Microsoft YaHei','SimHei',sans-serif;font-size:30px;font-weight:700;fill:#111}.h{font-family:'Microsoft YaHei','SimHei',sans-serif;font-size:24px;font-weight:700;fill:#111}.bt{font-family:'Microsoft YaHei','SimHei',sans-serif;font-size:20px;font-weight:700;fill:#111}.tx{font-family:'Microsoft YaHei','SimSun',sans-serif;font-size:17px;fill:#222}.ar{font-family:'Microsoft YaHei','SimSun',sans-serif;font-size:16px;fill:#222}.mb{fill:#eaf2ff;stroke:#3d73c8;stroke-width:2}.ab{fill:#eef8ee;stroke:#4f9858;stroke-width:2}.f{stroke:#333;stroke-width:2.4;fill:none;marker-end:url(#a)}.fb{stroke:#4f9858;stroke-width:2.2;fill:none;stroke-dasharray:8 6;marker-end:url(#a)}
+</style></defs>
+<rect width="1600" height="900" fill="#fff"/>
+<text x="800" y="58" text-anchor="middle" class="t">三点式相干功率合成验证系统——RS485软件同步联合状态机（简化版）</text>
+<rect x="70" y="105" width="560" height="680" rx="20" fill="#f9fbff" stroke="#3d73c8" stroke-width="2"/>
+<rect x="970" y="105" width="560" height="680" rx="20" fill="#fbfefb" stroke="#4f9858" stroke-width="2"/>
+<text x="350" y="145" text-anchor="middle" class="h">主基站（Master）</text>
+<text x="1250" y="145" text-anchor="middle" class="h">辅助端机组（辅助端机1＋辅助端机2）</text>
+
+<rect x="150" y="190" width="400" height="82" rx="12" class="mb"/><text x="350" y="222" text-anchor="middle" class="bt">M1 统一配置</text><text x="350" y="250" text-anchor="middle" class="tx">频点、PLL、功率、数据、参考源</text>
+<rect x="150" y="315" width="400" height="82" rx="12" class="mb"/><text x="350" y="347" text-anchor="middle" class="bt">M2 状态查询</text><text x="350" y="375" text-anchor="middle" class="tx">轮询0x01、0x02，确认TCXO/PLL/DATA/PA</text>
+<rect x="150" y="440" width="400" height="82" rx="12" class="mb"/><text x="350" y="472" text-anchor="middle" class="bt">M3 广播 ARM</text><text x="350" y="500" text-anchor="middle" class="tx">等待两台辅助端机均进入ARMED</text>
+<rect x="150" y="565" width="400" height="82" rx="12" class="mb"/><text x="350" y="597" text-anchor="middle" class="bt">M4 广播 START_DELAYED</text><text x="350" y="625" text-anchor="middle" class="tx">下发D_common与命令序号</text>
+<rect x="150" y="690" width="400" height="82" rx="12" class="mb"/><text x="350" y="722" text-anchor="middle" class="bt">M5 监测、校准与 STOP</text><text x="350" y="750" text-anchor="middle" class="tx">测功率、扫相位/衰减码，结束后停止发射</text>
+
+<rect x="1050" y="190" width="400" height="82" rx="12" class="ab"/><text x="1250" y="222" text-anchor="middle" class="bt">A1 接收并应用统一配置</text><text x="1250" y="250" text-anchor="middle" class="tx">端机1直通；端机2移相；两机外部同源48 MHz</text>
+<rect x="1050" y="315" width="400" height="82" rx="12" class="ab"/><text x="1250" y="347" text-anchor="middle" class="bt">A2 状态就绪</text><text x="1250" y="375" text-anchor="middle" class="tx">返回READY，并上报TCXO/PLL/DATA/PA状态</text>
+<rect x="1050" y="440" width="400" height="82" rx="12" class="ab"/><text x="1250" y="472" text-anchor="middle" class="bt">A3 已ARM</text><text x="1250" y="500" text-anchor="middle" class="tx">数据与射频路径准备完成，等待延时启动命令</text>
+<rect x="1050" y="565" width="400" height="82" rx="12" class="ab"/><text x="1250" y="597" text-anchor="middle" class="bt">A4 延时计时并协同发射</text><text x="1250" y="625" text-anchor="middle" class="tx">以广播帧结束为基准，等待D_common＋D_i后启动</text>
+<rect x="1050" y="690" width="400" height="82" rx="12" class="ab"/><text x="1250" y="722" text-anchor="middle" class="bt">A5 停止并返回安全状态</text><text x="1250" y="750" text-anchor="middle" class="tx">关闭PA/发射路径，等待下一轮配置</text>
+
+<path d="M350,272 L350,315" class="f"/><path d="M350,397 L350,440" class="f"/><path d="M350,522 L350,565" class="f"/><path d="M350,647 L350,690" class="f"/>
+<path d="M1250,272 L1250,315" class="f"/><path d="M1250,397 L1250,440" class="f"/><path d="M1250,522 L1250,565" class="f"/><path d="M1250,647 L1250,690" class="f"/>
+
+<path d="M550,231 L1050,231" class="f"/><text x="800" y="214" text-anchor="middle" class="ar">SET_COMMON_CONFIG（广播）</text>
+<path d="M550,356 L1050,356" class="f"/><text x="800" y="339" text-anchor="middle" class="ar">GET_STATUS（单播轮询）</text>
+<path d="M1050,382 L550,382" class="fb"/><text x="800" y="407" text-anchor="middle" class="ar">STATUS / READY 返回</text>
+<path d="M550,481 L1050,481" class="f"/><text x="800" y="464" text-anchor="middle" class="ar">ARM（广播）</text>
+<path d="M550,606 L1050,606" class="f"/><text x="800" y="589" text-anchor="middle" class="ar">START_DELAYED（广播）</text>
+<path d="M550,731 L1050,731" class="f"/><text x="800" y="714" text-anchor="middle" class="ar">STOP / SET_PHASE / SET_ATT</text>
+
+<rect x="245" y="815" width="1110" height="58" rx="12" fill="#fafafa" stroke="#888" stroke-width="1.5"/>
+<text x="800" y="840" text-anchor="middle" class="ar">辅助端机1与辅助端机2执行相同的软件状态流程，仅射频路径、移相/衰减参数和固定延迟补偿D_i不同。</text>
+<text x="800" y="864" text-anchor="middle" class="ar">RS485负责统一配置与延时启动；外部同源48 MHz抑制相对频差；数控移相器完成目标点稳态相位校准。</text>
+</svg>

@@ -1,0 +1,118 @@
+PARTS LIST
+
+10PF              0402_Z          C1
+100nf             0402_Z          C2
+10pf              0402_Z          C3
+100nf             0402_Z          C4
+10PF              0402_Z          C5
+100nf             0402_Z          C6
+470nf             0402_Z          C7
+10PF              0402_Z          C8
+100NF             0402_Z          C9
+10pf              0402_Z          C10
+100nf             0402_Z          C11
+10NF              0402_Z          C12
+100NF             0402_Z          C13
+NC                0402_Z          C14
+1uF               0402_Z          C15
+100pf             0402_Z          C16
+100nf             0402_Z          C17
+100nf             0402_Z          C18
+10pf              0402_Z          C19
+100nf             0402_Z          C20
+4.7uf             0402_Z          C21
+4.7uf             0402_Z          C22
+100NF             0402_Z          C23
+100NF             0402_Z          C24
+100NF             0402_Z          C25
+LED0              0603_Z          D1
+BEAD              L0603           FB1
+10K               0402_Z          R1
+51R               0402_Z          R2
+10K               0402_Z          R3
+1K                0402_Z          R4
+1K                0402_Z          R5
+0R                0402_Z          R6
+75R               0402_Z          R7
+0R                0402_Z          R8
+1K                0402_Z          R9
+0R                0402_Z          R10
+0R                0402_Z          R11
+NC                0402_Z          R12
+NC                0402_Z          R13
+10k               0402_Z          R14
+10k               0402_Z          R15
+TP                TEST            TP1
+TP                TEST            TP3
+TP                TEST            TP4
+NT7050BB          OSC-SMD_4P-L7_0-W5_0-BLU1
+ADF4351           lfcsp-32_l5_0-w5_0-p0_50-bl-ep3_5U2
+SLBL18-1R500G-05-31Tbalun-0900bl15c050U94
+EOS
+NET LIST
+
+NODENAME GND              $
+    C1         2  C2         2  C3         2  C4         2  C5         2  C6         2  C8         2  C9         2  C10        2  C11        2  C13        2  C14        2  C15        2  C16        2  C19        2  C20        2  C21        2  C22        2  D1         1  R1         1  R3         1  R6         2  R9         2  R10        2  R13        2  R14        2  R15        2  U1         2  U2         8  U2         9  U2        11  U2        18  U2        21  U2        27  U2        31  U2        33  U94        2  U94        5
+NODENAME NetC7-1          $
+    C7         1  C13        1  C14        1  R2         1  U2         7
+NODENAME NetC7-2          $
+    C7         2  R7         1
+NODENAME NetC12-1         $
+    C12        1  R2         2  U2        20
+NODENAME NetC12-2         $
+    C12        2  R6         1
+NODENAME NetC15-1         $
+    C15        1  C16        1  FB1        2  R4         1  U1         4
+NODENAME NetC17-1         $
+    C17        1  R8         2
+NODENAME NetC17-2         $
+    C17        2  U2        29
+NODENAME NetC18-1         $
+    C18        1  TP1        1  U2        12
+NODENAME NetC18-2         $
+    C18        2
+NODENAME NetC19-1         $
+    C19        1  C20        1  U2        19
+NODENAME NetC21-1         $
+    C21        1  U2        23
+NODENAME NetC22-1         $
+    C22        1  U2        24
+NODENAME NetC23-1         $
+    C23        1  TP3        1  U2        13
+NODENAME NetC23-2         $
+    C23        2
+NODENAME NetC24-1         $
+    C24        1  U2        14
+NODENAME NetC25-1         $
+    C25        1  U2        15
+NODENAME NetD1-2          $
+    D1         2  R5         1
+NODENAME NetR1-2          $
+    R1         2  U2        30
+NODENAME NetR3-2          $
+    R3         2  U2        22
+NODENAME NetR4-2          $
+    R4         2  R9         1  U1         1
+NODENAME NetR5-2          $
+    R5         2  U2        25
+NODENAME NetR7-2          $
+    R7         2  R10        1  U2         5
+NODENAME NetR8-1          $
+    R8         1  U1         3
+NODENAME NetR11-2         $
+    R11        2  U2         4
+NODENAME NetR12-2         $
+    R12        2  R15        1  U2         3
+NODENAME NetR13-1         $
+    R13        1  U2         1
+NODENAME NetR14-1         $
+    R14        1  U2         2
+NODENAME NetTP4-1         $
+    TP4        1  U94        1
+NODENAME PLL_3V3          $
+    C1         1  C2         1  C3         1  C4         1  C5         1  C6         1  C8         1  C9         1  C10        1  C11        1  FB1        1  R11        1  R12        1  U2         6  U2        10  U2        16  U2        17  U2        28  U2        32
+NODENAME TX_RF_LO_B+      $
+    C24        2  U94        4
+NODENAME TX_RF_LO_B-      $
+    C25        2  U94        3
+EOS

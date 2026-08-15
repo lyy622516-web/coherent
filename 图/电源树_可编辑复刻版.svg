@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<ns0:svg xmlns:ns0="http://www.w3.org/2000/svg" width="856" height="475" viewBox="0 0 856 475">
+  <ns0:defs>
+    <ns0:marker id="arrow" markerWidth="14" markerHeight="12" refX="13" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <ns0:path d="M0,0 L13,5 L0,10 Z" fill="#ff0000" />
+    </ns0:marker>
+  </ns0:defs>
+  <ns0:rect x="0" y="0" width="856" height="475" fill="#000000" />
+  <ns0:g id="连接线">
+    <ns0:path d="M 20,297 L 246,297" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 104,297 L 104,94 L 242,94" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 104,297 L 104,466 L 701,466" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 334,94 L 446,94" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" />
+    <ns0:path d="M 446,94 L 446,32 L 486,32" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 446,94 L 446,74 L 486,74" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 446,94 L 446,117 L 486,117" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 577,32 L 702,32" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 577,74 L 702,74" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 577,117 L 615,117 L 615,127 L 702,127" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 615,127 L 615,157 L 702,157" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 336,298 L 447,298" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" />
+    <ns0:path d="M 447,298 L 447,236 L 487,236" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 447,298 L 447,356 L 487,356" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 577,236 L 615,236 L 615,200 L 702,200" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 615,200 L 615,231 L 702,231" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 615,231 L 615,262 L 702,262" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 577,356 L 615,356 L 615,309 L 702,309" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 615,309 L 615,340 L 702,340" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 615,340 L 615,371 L 702,371" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+    <ns0:path d="M 615,371 L 615,401 L 702,401" fill="none" stroke="#ff0000" stroke-width="4" stroke-linecap="square" stroke-linejoin="miter" marker-end="url(#arrow)" />
+  </ns0:g>
+  <ns0:g id="功能模块">
+    <ns0:g>
+      <ns0:rect x="242" y="72" width="92" height="45" fill="#f4d1bf" stroke="none" />
+      <ns0:text x="288.0" y="91.3" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="16.5" fill="#000000">DC-DC</ns0:text>
+      <ns0:text x="288.0" y="110.3" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="16.5" fill="#000000">12 V-&gt;3.5 V</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="245" y="276" width="91" height="45" fill="#f4d1bf" stroke="none" />
+      <ns0:text x="290.5" y="295.3" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="16.5" fill="#000000">DC-DC</ns0:text>
+      <ns0:text x="290.5" y="314.3" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="16.5" fill="#000000">12 V-&gt;5.2 V</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="486" y="14" width="91" height="40" fill="#9cd7e6" stroke="none" />
+      <ns0:text x="531.5" y="31.45" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="17" fill="#000000">LDO</ns0:text>
+      <ns0:text x="531.5" y="48.45" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="17" fill="#000000">3.5 V-&gt;3.3 V</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="486" y="56" width="91" height="40" fill="#9cd7e6" stroke="none" />
+      <ns0:text x="531.5" y="73.45" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="17" fill="#000000">LDO</ns0:text>
+      <ns0:text x="531.5" y="90.45" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="17" fill="#000000">3.5 V-&gt;1.8 V</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="486" y="99" width="91" height="40" fill="#9cd7e6" stroke="none" />
+      <ns0:text x="531.5" y="116.45" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="17" fill="#000000">LDO</ns0:text>
+      <ns0:text x="531.5" y="133.45" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="17" fill="#000000">3.5 V-&gt;3.3 V</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="487" y="215" width="90" height="41" fill="#9cd7e6" stroke="none" />
+      <ns0:text x="532.0" y="232.95" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="17" fill="#000000">LDO</ns0:text>
+      <ns0:text x="532.0" y="249.95" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="17" fill="#000000">5.2 V-&gt;5 V</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="487" y="335" width="90" height="41" fill="#9cd7e6" stroke="none" />
+      <ns0:text x="532.0" y="352.95" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="17" fill="#000000">LDO</ns0:text>
+      <ns0:text x="532.0" y="369.95" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="17" fill="#000000">5.2 V-&gt;5 V</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="702" y="31" width="137" height="51" fill="#f4d1bf" stroke="none" />
+      <ns0:text x="770.5" y="62.8" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="18" fill="#000000">FM13RD1616</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="702" y="115" width="137" height="24" fill="#f4d1bf" stroke="none" />
+      <ns0:text x="770.5" y="133.3" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="18" fill="#000000">FM15F366</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="702" y="145" width="137" height="24" fill="#f4d1bf" stroke="none" />
+      <ns0:text x="770.5" y="163.3" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="18" fill="#000000">GD32E232K8Q7</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="702" y="188" width="137" height="24" fill="#f4d1bf" stroke="none" />
+      <ns0:text x="770.5" y="206.3" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="18" fill="#000000">FW1103</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="702" y="219" width="137" height="24" fill="#f4d1bf" stroke="none" />
+      <ns0:text x="770.5" y="237.3" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="18" fill="#000000">MS2351M</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="702" y="250" width="137" height="24" fill="#f4d1bf" stroke="none" />
+      <ns0:text x="770.5" y="268.3" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="18" fill="#000000">HGC2005LP4</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="702" y="297" width="137" height="24" fill="#f4d1bf" stroke="none" />
+      <ns0:text x="770.5" y="315.3" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="18" fill="#000000">FW1103</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="702" y="328" width="137" height="24" fill="#f4d1bf" stroke="none" />
+      <ns0:text x="770.5" y="346.3" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="18" fill="#000000">HGC2005LP4</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="702" y="359" width="137" height="24" fill="#f4d1bf" stroke="none" />
+      <ns0:text x="770.5" y="377.3" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="18" fill="#000000">FW1103</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="702" y="389" width="137" height="24" fill="#f4d1bf" stroke="none" />
+      <ns0:text x="770.5" y="407.3" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="18" fill="#000000">MS2351M</ns0:text>
+    </ns0:g>
+    <ns0:g>
+      <ns0:rect x="702" y="456" width="137" height="20" fill="#f4d1bf" stroke="none" />
+      <ns0:text x="770.5" y="472.3" text-anchor="middle" font-family="Times New Roman, SimSun, serif" font-size="18" fill="#000000">LDMOS</ns0:text>
+    </ns0:g>
+  </ns0:g>
+</ns0:svg>

@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="900px" version="1.1" viewBox="0 0 1600 900" width="1600px">
+  <defs>
+    <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    <path d="M0,0 L10,5 L0,10 z" fill="#2F75B5"/>
+    <path d="M0,0 L10,5 L0,10 z" fill="#548235"/>
+  </defs>
+  <rect fill="white" height="900" width="1600" x="0" y="0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="start" x="50" y="55">
+    <tspan x="50" y="55.0">02 主MCU最终精简端口分配</tspan>
+  </text>
+  <text fill="#444444" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="start" x="50" y="91">
+    <tspan x="50" y="91.0">尽量通过RS485承载配置与状态，只固定占用PC9和PC8两个预留GPIO</tspan>
+  </text>
+  <line stroke="#1F4E79" stroke-width="3" x1="45" x2="1555" y1="110" y2="110"/>
+  <rect fill="#DCEAF7" height="480" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="420" x="590" y="190"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="30" font-weight="bold" text-anchor="middle" x="800.0" y="433.0">
+    <tspan x="800.0" y="412.75">主MCU</tspan>
+    <tspan x="800.0" y="453.25">FM15F366</tspan>
+  </text>
+  <rect fill="#F2F2F2" height="70" rx="16" ry="16" stroke="#666666" stroke-width="2.5" width="220" x="80" y="185"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" x="190.0" y="222.1">
+    <tspan x="190.0" y="222.1">PF0/TX0</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#2F75B5" stroke-width="3" x1="300" x2="590" y1="220" y2="220"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="234" x="328.0" y="202.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="445.0" y="223.0">
+    <tspan x="445.0" y="223.0">RS485_TX → DI</tspan>
+  </text>
+  <rect fill="#F2F2F2" height="70" rx="16" ry="16" stroke="#666666" stroke-width="2.5" width="220" x="80" y="265"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" x="190.0" y="302.1">
+    <tspan x="190.0" y="302.1">PF1/RX0</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#2F75B5" stroke-width="3" x1="300" x2="590" y1="300" y2="300"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="234" x="328.0" y="282.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="445.0" y="303.0">
+    <tspan x="445.0" y="303.0">RS485_RX ← RO</tspan>
+  </text>
+  <rect fill="#F2F2F2" height="70" rx="16" ry="16" stroke="#666666" stroke-width="2.5" width="220" x="80" y="355"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" x="190.0" y="392.1">
+    <tspan x="190.0" y="392.1">PC9</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#2F75B5" stroke-width="3" x1="300" x2="590" y1="390" y2="390"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="198" x="346.0" y="372.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="445.0" y="393.0">
+    <tspan x="445.0" y="393.0">RS485_DE/RE</tspan>
+  </text>
+  <rect fill="#F2F2F2" height="70" rx="16" ry="16" stroke="#666666" stroke-width="2.5" width="220" x="80" y="445"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" x="190.0" y="482.1">
+    <tspan x="190.0" y="482.1">PC8</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#C65911" stroke-width="3" x1="300" x2="590" y1="480" y2="480"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="126" x="382.0" y="462.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="445.0" y="483.0">
+    <tspan x="445.0" y="483.0">TX_SYNC</tspan>
+  </text>
+  <rect fill="#F2F2F2" height="70" rx="16" ry="16" stroke="#666666" stroke-width="2.5" width="210" x="1300" y="225"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" x="1405.0" y="262.1">
+    <tspan x="1405.0" y="262.1">PC7</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#777777" stroke-dasharray="8,6" stroke-width="3" x1="1010" x2="1300" y1="260" y2="260"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="234" x="1038.0" y="242.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="1155.0" y="263.0">
+    <tspan x="1155.0" y="263.0">预留：RESET_SYNC</tspan>
+  </text>
+  <rect fill="#F2F2F2" height="70" rx="16" ry="16" stroke="#666666" stroke-width="2.5" width="210" x="1300" y="345"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" x="1405.0" y="382.1">
+    <tspan x="1405.0" y="382.1">PE1</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#777777" stroke-dasharray="8,6" stroke-width="3" x1="1010" x2="1300" y1="380" y2="380"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="180" x="1065.0" y="362.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="1155.0" y="383.0">
+    <tspan x="1155.0" y="383.0">预留：PA_KILL</tspan>
+  </text>
+  <rect fill="#F2F2F2" height="70" rx="16" ry="16" stroke="#666666" stroke-width="2.5" width="210" x="1300" y="465"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="21" font-weight="bold" text-anchor="middle" x="1405.0" y="502.1">
+    <tspan x="1405.0" y="502.1">PE5</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#777777" stroke-dasharray="8,6" stroke-width="3" x1="1010" x2="1300" y1="500" y2="500"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="198" x="1056.0" y="482.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="1155.0" y="503.0">
+    <tspan x="1155.0" y="503.0">预留：调试/FAULT</tspan>
+  </text>
+  <rect fill="#E2F0D9" height="80" rx="16" ry="16" stroke="#548235" stroke-width="2.5" width="540" x="530" y="715"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="25" font-weight="bold" text-anchor="middle" x="800.0" y="757.5">
+    <tspan x="800.0" y="757.5">固定资源占用：1组UART + 2个GPIO</tspan>
+  </text>
+  <rect fill="#FFFBE6" height="80" rx="12" stroke="#BF9000" stroke-dasharray="7,5" stroke-width="2" width="380" x="80" y="715"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="middle" x="270.0" y="755.0">
+    <tspan x="270.0" y="755.0">READY、PLL_LOCK、FAULT、软复位、移相码和衰减码均通过RS485传输。</tspan>
+  </text>
+  <rect fill="#FFFBE6" height="80" rx="12" stroke="#BF9000" stroke-dasharray="7,5" stroke-width="2" width="370" x="1140" y="715"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="middle" x="1325.0" y="755.0">
+    <tspan x="1325.0" y="755.0">PC7、PE1、PE5保留焊盘和测试点，不在基础方案中固定占用。</tspan>
+  </text>
+</svg>

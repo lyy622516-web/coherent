@@ -1,0 +1,72 @@
+# 本机代理、编辑器与 IDE 配置
+/.claude/
+/.agents/
+**/.vs/
+**/.vscode/
+
+# 本地历史、缓存与自动备份
+**/.history/
+**/History/
+**/__pycache__/
+**/.pytest_cache/
+**/__Previews/
+
+# 文档渲染、预览、审阅与 QA 中间产物
+/.ppt_audit_temp/
+/audit_temp_user/
+/render_*/
+/pdf_preview_*/
+/tmp_*/
+**/.qa_*/
+
+# EDA、编译器与构建系统可重建产物
+**/Project Logs for */
+**/Log/
+**/logs/
+**/server_logs/
+**/ui_logs/
+**/output/
+**/Listings/
+**/Objects/
+**/obj/
+**/build/
+
+# 已保留压缩包的第三方 SDK 解压目录；避免嵌套 Git 仓库
+/UHF_RFID_SDK/
+
+# 已有对应解压目录的重复压缩包
+/develop_v3_helper_ant（helper 6天线).zip
+/多功能基站/端机代码.zip
+
+# 与“设计报告”目录中的文件完全重复
+/多功能基站/多功能超高频物联网接入端机及标签设计与实现_邹卓航_260411.docx
+
+# 本机工具链环境文件
+/多功能基站/端机代码/muti_BS/mdk/.eide/env.ini
+
+# EDA、固件工具和绘图软件的个人状态及自动备份
+**/*-backups/
+*.bkp
+*.uvguix.*
+JLinkLog.txt
+*.sqlite.backup_*
+
+# 下载的 PPT 模板解压目录；保留其原始压缩包
+/开题/3-260H1111055/
+
+# 日志、临时文件和 Office 锁文件
+*.log
+*.LOG
+*.tmp
+*.temp
+*.bak
+*.old
+*.orig
+*.swp
+*.swo
+*.dmp
+~$*
+*.url
+Thumbs.db
+desktop.ini
+.DS_Store

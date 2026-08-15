@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="900px" version="1.1" viewBox="0 0 1600 900" width="1600px">
+  <defs>
+    <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    <path d="M0,0 L10,5 L0,10 z" fill="#2F75B5"/>
+    <path d="M0,0 L10,5 L0,10 z" fill="#548235"/>
+  </defs>
+  <rect fill="white" height="900" width="1600" x="0" y="0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="start" x="50" y="55">
+    <tspan x="50" y="55.0">03 三节点RS485总线拓扑</tspan>
+  </text>
+  <text fill="#444444" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="start" x="50" y="91">
+    <tspan x="50" y="91.0">半双工一主多从，采用菊花链，避免长支路星形连接</tspan>
+  </text>
+  <line stroke="#1F4E79" stroke-width="3" x1="45" x2="1555" y1="110" y2="110"/>
+  <rect fill="#DCEAF7" height="180" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="330" x="90" y="270"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" x="255.0" y="362.4">
+    <tspan x="255.0" y="330.0">主基站</tspan>
+    <tspan x="255.0" y="362.4">地址0x00</tspan>
+    <tspan x="255.0" y="394.8">120Ω终端：启用</tspan>
+  </text>
+  <rect fill="#E2F0D9" height="180" rx="16" ry="16" stroke="#548235" stroke-width="2.5" width="330" x="640" y="270"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" x="805.0" y="362.4">
+    <tspan x="805.0" y="330.0">辅助端机1</tspan>
+    <tspan x="805.0" y="362.4">地址0x01</tspan>
+    <tspan x="805.0" y="394.8">120Ω终端：不启用</tspan>
+  </text>
+  <rect fill="#E2F0D9" height="180" rx="16" ry="16" stroke="#548235" stroke-width="2.5" width="330" x="1190" y="270"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" x="1355.0" y="362.4">
+    <tspan x="1355.0" y="330.0">辅助端机2</tspan>
+    <tspan x="1355.0" y="362.4">地址0x02</tspan>
+    <tspan x="1355.0" y="394.8">120Ω终端：启用</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#2F75B5" stroke-width="5" x1="420" x2="640" y1="330" y2="330"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="108" x="476.0" y="312.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="530.0" y="333.0">
+    <tspan x="530.0" y="333.0">A/B双绞线</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#2F75B5" stroke-width="5" x1="970" x2="1190" y1="330" y2="330"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="108" x="1026.0" y="312.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="1080.0" y="333.0">
+    <tspan x="1080.0" y="333.0">A/B双绞线</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#666666" stroke-width="3" x1="420" x2="640" y1="410" y2="410"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="180" x="440.0" y="392.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="530.0" y="413.0">
+    <tspan x="530.0" y="413.0">SIGNAL_GND</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#666666" stroke-width="3" x1="970" x2="1190" y1="410" y2="410"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="180" x="990.0" y="392.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="1080.0" y="413.0">
+    <tspan x="1080.0" y="413.0">SIGNAL_GND</tspan>
+  </text>
+  <rect fill="#FFF2CC" height="90" rx="16" ry="16" stroke="#BF9000" stroke-width="2.5" width="430" x="590" y="555"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="middle" x="805.0" y="602.2">
+    <tspan x="805.0" y="587.35">广播地址：0xFF</tspan>
+    <tspan x="805.0" y="617.0500000000001">广播配置不回复</tspan>
+  </text>
+  <rect fill="#FFFBE6" height="90" rx="12" stroke="#BF9000" stroke-dasharray="7,5" stroke-width="2" width="1380" x="110" y="675"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="middle" x="800.0" y="720.0">
+    <tspan x="800.0" y="720.0">主基站广播公共配置；状态查询必须分别访问0x01和0x02，避免两个从机同时回复造成总线冲突。</tspan>
+  </text>
+  <rect fill="#FFFBE6" height="65" rx="12" stroke="#BF9000" stroke-dasharray="7,5" stroke-width="2" width="660" x="470" y="170"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="middle" x="800.0" y="202.5">
+    <tspan x="800.0" y="202.5">推荐：主基站—辅助端机1—辅助端机2直线连接；总线两端各一个120Ω。</tspan>
+  </text>
+</svg>

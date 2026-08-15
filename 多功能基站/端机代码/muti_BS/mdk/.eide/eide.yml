@@ -1,0 +1,486 @@
+version: "4.1"
+name: mac
+type: ARM
+deviceName: null
+packDir: null
+srcDirs: []
+virtualFolder:
+  name: <virtual_root>
+  files: []
+  folders:
+    - name: user
+      files:
+        - path: ../source/user/appmain.c
+        - path: ../source/user/fm15f3xx_it.c
+        - path: ../source/user/system_fm15f3xx.c
+        - path: ../source/user/startup_fm15f3xx.s
+        - path: ../source/user/fm15f3xx_conf.h
+      folders: []
+    - name: hostcmd
+      files:
+        - path: ../source/hostcmd/host_uart.c
+        - path: ../source/hostcmd/host_usb.c
+        - path: ../source/hostcmd/host_cmd.c
+        - path: ../source/hostcmd/host_antparm.c
+        - path: ../source/hostcmd/host_cmd_prot1.c
+        - path: ../source/hostcmd/host_hw.c
+      folders: []
+    - name: core
+      files:
+        - path: ../source/core/csm.c
+        - path: ../source/core/dsp.c
+        - path: ../source/core/engtest.c
+        - path: ../source/core/generic_sm.c
+        - path: ../source/core/maccmd_scheduler.c
+        - path: ../source/core/macexec.c
+        - path: ../source/core/macfail.c
+        - path: ../source/core/macwait.c
+        - path: ../source/core/protocol_scheduler.c
+        - path: ../source/core/csmdebugshell.c
+      folders: []
+    - name: bist
+      files:
+        - path: ../source/bist/macbist.c
+      folders: []
+    - name: cpu
+      files:
+        - path: ../source/cpu/cpuspec.c
+      folders: []
+    - name: bsp
+      files:
+        - path: ../source/bsp/flash.c
+        - path: ../source/bsp/uart.c
+        - path: ../source/bsp/adc.c
+      folders: []
+    - name: radio
+      files:
+        - path: ../source/radio/rfid_init.c
+        - path: ../source/radio/rftc_chanctl.c
+        - path: ../source/radio/rftc_comm.c
+        - path: ../source/radio/rftc_profiles.c
+        - path: ../source/radio/rftc_lbt_profile_fm13rd.c
+        - path: ../source/radio/rftc_sensors.c
+        - path: ../source/radio/macadc.c
+        - path: ../source/radio/rftc_sir.c
+        - path: ../source/radio/rftcdbg.c
+        - path: ../source/radio/rftc_profile_0.c
+        - path: ../source/radio/rftc_profile_1.c
+        - path: ../source/radio/rftc_profile_2.c
+        - path: ../source/radio/rftc_profile_3.c
+        - path: ../source/radio/rftc_profile_4.c
+        - path: ../source/radio/rftc_profile_5.c
+        - path: ../source/radio/rftc_profile_6.c
+        - path: ../source/radio/rftc_profile_7.c
+        - path: ../source/radio/rftc_profile_12.c
+        - path: ../source/radio/rftc_profile_13.c
+        - path: ../source/radio/rftc_profile_8.c
+      folders: []
+    - name: fm13rd
+      files:
+        - path: ../source/fm13rd/fm13rd.c
+      folders: []
+    - name: protocol_18k6c
+      files:
+        - path: ../source/protocol/access18k6c.c
+        - path: ../source/protocol/blockErase18k6c.c
+        - path: ../source/protocol/blockWrite18k6c.c
+        - path: ../source/protocol/inv18k6c.c
+        - path: ../source/protocol/kill18k6c.c
+        - path: ../source/protocol/lock18k6c.c
+        - path: ../source/protocol/prot_genhostpkt.c
+        - path: ../source/protocol/prot_invalgos.c
+        - path: ../source/protocol/prot18k6c.c
+        - path: ../source/protocol/read18k6c.c
+        - path: ../source/protocol/write18k6c.c
+        - path: ../source/protocol/auth18k6c.c
+        - path: ../source/protocol/meas18k6c.c
+        - path: ../source/protocol/readMem18k6c.c
+        - path: ../source/protocol/readReg18k6c.c
+        - path: ../source/protocol/stateCheck18k6c.c
+        - path: ../source/protocol/tlogger18k6c.c
+        - path: ../source/protocol/writeMem18k6c.c
+        - path: ../source/protocol/protdbg.c
+      folders: []
+    - name: protocol_29k
+      files:
+        - path: ../source/protocol/protocol_29k/access29k.c
+        - path: ../source/protocol/protocol_29k/erase29k.c
+        - path: ../source/protocol/protocol_29k/inv29k.c
+        - path: ../source/protocol/protocol_29k/kill29k.c
+        - path: ../source/protocol/protocol_29k/lock29k.c
+        - path: ../source/protocol/protocol_29k/prot29k.c
+        - path: ../source/protocol/protocol_29k/prot29k_invalgos.c
+        - path: ../source/protocol/protocol_29k/read29k.c
+        - path: ../source/protocol/protocol_29k/write29k.c
+        - path: ../source/protocol/protocol_29k/tlogger29k.c
+      folders: []
+    - name: protocol_6b
+      files:
+        - path: ../source/protocol/protocol_6b/inv6b.c
+        - path: ../source/protocol/protocol_6b/lock6b.c
+        - path: ../source/protocol/protocol_6b/prot6b.c
+        - path: ../source/protocol/protocol_6b/prot6b_invalgos.c
+        - path: ../source/protocol/protocol_6b/querylock6b.c
+        - path: ../source/protocol/protocol_6b/read6b.c
+        - path: ../source/protocol/protocol_6b/write6b.c
+      folders: []
+    - name: util
+      files:
+        - path: ../source/util/crc.c
+        - path: ../source/util/util.c
+      folders: []
+    - name: host
+      files:
+        - path: ../source/host/hostif.c
+        - path: ../source/host/hostifregs.c
+        - path: ../source/host/hostifregs_init.c
+        - path: ../source/host/hostregion.c
+        - path: ../source/host/hostplatform.c
+      folders: []
+    - name: oem
+      files:
+        - path: ../source/oemcfg/oemcfg.c
+        - path: ../source/oemhwopts/oemhwopts.c
+      folders: []
+    - name: se
+      files:
+        - path: ../source/se/seccom29k.c
+        - path: ../source/se/seccom29k.h
+        - path: ../source/se/fmse.c
+      folders: []
+    - name: nvmemupd
+      files:
+        - path: ../source/nvmemupd/handshakeif.c
+        - path: ../source/nvmemupd/nvmemupd.c
+      folders: []
+    - name: debug
+      files:
+        - path: ../source/debug/debug.c
+        - path: ../source/debug/debugshell.c
+        - path: ../source/debug/macdebug.c
+      folders: []
+    - name: trace
+      files:
+        - path: ../source/trace/trace.c
+        - path: ../source/driver/src/fm15f3xx_ll_spi.c
+      folders: []
+    - name: rtt
+      files:
+        - path: ../source/segger_rtt/RTT/SEGGER_RTT.c
+        - path: ../source/segger_rtt/RTT/SEGGER_RTT_printf.c
+      folders: []
+    - name: include
+      files:
+        - path: ../source/include/mac.h
+        - path: ../source/include/arm_math.h
+        - path: ../source/include/cmsis_armcc.h
+        - path: ../source/include/cmsis_compiler.h
+        - path: ../source/include/cmsis_version.h
+        - path: ../source/include/core_cm3.h
+        - path: ../source/include/cpuspec.h
+        - path: ../source/include/crc.h
+        - path: ../source/include/csm.h
+        - path: ../source/include/dsp.h
+        - path: ../source/include/engtest.h
+        - path: ../source/include/fm15f3xx_it.h
+        - path: ../source/include/hostif.h
+        - path: ../source/include/hostifregs.h
+        - path: ../source/include/hostifregs_init.h
+        - path: ../source/include/hostpkts.h
+        - path: ../source/include/hostregion.h
+        - path: ../source/hostcmd/host_uart.h
+        - path: ../source/hostcmd/host_cmd.h
+        - path: ../source/include/macbist.h
+        - path: ../source/include/maccmds.h
+        - path: ../source/include/macerror.h
+        - path: ../source/include/macfeat.h
+        - path: ../source/include/macregs.h
+        - path: ../source/include/macversion.h
+        - path: ../source/include/prot18k6c.h
+        - path: ../source/include/rfid_packets.h
+        - path: ../source/include/rfid_platform_types.h
+        - path: ../source/include/rftc_chanctl.h
+        - path: ../source/include/rftc_comm.h
+        - path: ../source/include/rftc_init.h
+        - path: ../source/include/rftc_profiles.h
+        - path: ../source/include/rftc_regs.h
+        - path: ../source/include/util.h
+        - path: ../source/include/rftc_lbt.h
+        - path: ../source/include/trace.h
+        - path: ../source/include/rftcdbg.h
+        - path: ../source/include/protdbg.h
+        - path: ../source/include/oemhwopts.h
+        - path: ../source/include/oemcfgregs.h
+        - path: ../source/include/oemcfgmac.h
+        - path: ../source/include/oemcfg.h
+        - path: ../source/include/nvmemupdmac.h
+        - path: ../source/include/nvmemupd.h
+        - path: ../source/include/macdebug.h
+        - path: ../source/include/fm13rd.h
+        - path: ../source/include/logConfig.h
+        - path: ../source/include/rftc_types.h
+        - path: ../source/include/gpio.h
+      folders: []
+    - name: usb
+      files:
+        - path: ../source/usb/src/usb_bsp.c
+        - path: ../source/usb/src/usbd_usr.c
+        - path: ../source/usb/src/usbd_cdc_vcp.c
+        - path: ../source/usb/src/usbd_cdc_desc.c
+      folders: []
+    - name: system
+      files:
+        - path: ../source/system/function/function.c
+        - path: ../source/system/board/board.c
+        - path: ../source/system/sys/sys.c
+        - path: ../source/system/delay/delay.c
+      folders: []
+    - name: gpio
+      files:
+        - path: ../source/gpio/gpio.c
+      folders: []
+    - name: driver
+      files:
+        - path: ../source/driver/src/fm15f3xx_ll_adc.c
+        - path: ../source/driver/src/fm15f3xx_ll_alarm.c
+        - path: ../source/driver/src/fm15f3xx_ll_bkp.c
+        - path: ../source/driver/src/fm15f3xx_ll_cmu.c
+        - path: ../source/driver/src/fm15f3xx_ll_dac.c
+        - path: ../source/driver/src/fm15f3xx_ll_dma.c
+        - path: ../source/driver/src/fm15f3xx_ll_flash.c
+        - path: ../source/driver/src/fm15f3xx_ll_fsmc.c
+        - path: ../source/driver/src/fm15f3xx_ll_gpio.c
+        - path: ../source/driver/src/fm15f3xx_ll_lptimer.c
+        - path: ../source/driver/src/fm15f3xx_ll_mpu.c
+        - path: ../source/driver/src/fm15f3xx_ll_pmu.c
+        - path: ../source/driver/src/fm15f3xx_ll_qspi.c
+        - path: ../source/driver/src/fm15f3xx_ll_stimer.c
+        - path: ../source/driver/src/fm15f3xx_ll_systick.c
+        - path: ../source/driver/src/fm15f3xx_ll_uart.c
+        - path: ../source/driver/src/fm15f3xx_ll_wdt.c
+        - path: ../source/driver/src/fm15f3xx_ll_spi.c
+      folders: []
+    - name: USBD_Driver
+      files:
+        - path: ../source/usb/FM15F3xx_USB_Device_Driver/src/usb_core.c
+        - path: ../source/usb/FM15F3xx_USB_Device_Driver/src/usb_dcd.c
+        - path: ../source/usb/FM15F3xx_USB_Device_Driver/src/usb_dcd_int.c
+      folders: []
+    - name: USBD_Core
+      files:
+        - path: ../source/usb/FM15F3xx_USB_Device_Library/Core/src/usbd_core.c
+        - path: ../source/usb/FM15F3xx_USB_Device_Library/Core/src/usbd_ioreq.c
+        - path: ../source/usb/FM15F3xx_USB_Device_Library/Core/src/usbd_req.c
+      folders: []
+    - name: USBD_Class
+      files:
+        - path: ../source/usb/FM15F3xx_USB_Device_Library/Class/cdc/src/usbd_cdc_core.c
+      folders: []
+    - name: framework
+      files:
+        - path: ../source/framework/platform_interface.c
+        - path: ../source/framework/timer_task_queue.c
+      folders: []
+    - name: S2LP
+      files:
+        - path: ../source/S2LP/s2lp_config.c
+        - path: ../source/S2LP/s2lp_spi.c
+      folders: []
+    - name: W5500
+      files:
+        - path: ../source/Ethernet/W5500/socket.c
+        - path: ../source/Ethernet/W5500/w5500.c
+        - path: ../source/Ethernet/W5500/w5500_conf.c
+        - path: ../source/Ethernet/W5500/w5500_spi.c
+      folders: []
+dependenceList: []
+outDir: build
+miscInfo:
+  uid: 77e0af3f571a75cec3baf2d78d0112be
+targets:
+  FM8418GFM:
+    cppPreprocessAttrs:
+      defineList:
+        - SUPPORT_29K=1
+        - printf=SEGGER_RTT_printf0
+        - SUPPORT_6B
+      incList:
+        - ../source/core
+        - ../source/include
+        - ../sources/radio
+        - ../source/driver/inc
+        - fmsh_core
+        - ../source/bsp
+        - ../source/system/function
+        - ../source/system/board
+        - ../source/system/sys
+        - ../source/system/delay
+        - ../source/usb/FM15F3xx_USB_Device_Driver/inc
+        - ../source/usb/FM15F3xx_USB_Device_Library/Core/inc
+        - ../source/usb/FM15F3xx_USB_Device_Library/Class/cdc/inc
+        - ../source/usb/inc
+        - ../source/segger_rtt/RTT
+        - ../source/user
+        - ../source/hostcmd
+        - ../source/framework
+        - ../source/seccom
+        - ../source/gpio
+        - ../source/se
+        - ../source/S2LP
+        - ../source/Ethernet/Internet
+        - ../source/Ethernet/W5500
+        - .cmsis/include
+        - RTE/_FM8418GFM
+      libList: []
+    excludeList:
+      - <virtual_root>/bist
+      - <virtual_root>/radio/rftcdbg.c
+      - <virtual_root>/radio/rftc_profile_0.c
+      - <virtual_root>/radio/rftc_profile_1.c
+      - <virtual_root>/radio/rftc_profile_2.c
+      - <virtual_root>/radio/rftc_profile_3.c
+      - <virtual_root>/radio/rftc_profile_4.c
+      - <virtual_root>/radio/rftc_profile_5.c
+      - <virtual_root>/radio/rftc_profile_6.c
+      - <virtual_root>/radio/rftc_profile_7.c
+      - <virtual_root>/radio/rftc_profile_12.c
+      - <virtual_root>/radio/rftc_profile_13.c
+      - <virtual_root>/radio/rftc_profile_8.c
+      - <virtual_root>/protocol_18k6c/protdbg.c
+    settings:
+      debugger: cortex-debug
+    toolchain: AC5
+    toolchainConfigMap:
+      AC5:
+        archExtensions: ""
+        cpuType: Cortex-M3
+        floatingPointHardware: none
+        options:
+          version: 4
+          afterBuildTasks:
+            - name: "[Copy linker output for Keil User Commands]"
+              abortAfterFailed: true
+              command: mkdir ${KEIL_OUTPUT_DIR} & copy "${OutDir}\${ProjectName}.axf" "${KEIL_OUTPUT_DIR}\${KEIL_OUTPUT_NAME}.axf"
+              disable: true
+            - name: callMerge.bat
+              abortAfterFailed: true
+              command: callMerge.bat
+              disable: true
+            - name: CopyHex_MAC.bat
+              abortAfterFailed: true
+              command: CopyHex_MAC.bat
+              disable: true
+          asm-compiler:
+            defines: []
+          beforeBuildTasks:
+            - name: keilkilll.bat
+              abortAfterFailed: true
+              command: keilkilll.bat
+              disable: false
+              stopBuildAfterFailed: true
+          c/cpp-compiler:
+            CXX_FLAGS: --diag_suppress=1 --diag_suppress=1295
+            C_FLAGS: --diag_suppress=1 --diag_suppress=1295
+            c99-mode: true
+            gnu-extensions: true
+            one-elf-section-per-function: true
+            optimization: level-0
+            optimize-for-time: true
+            plain-char-is-signed: true
+            warnings: all-warnings
+          global:
+            output-debug-info: enable
+            use-microLIB: true
+          linker:
+            $outputTaskExcludes:
+              - .bin
+            output-format: elf
+            ro-base: "0x00000000"
+            rw-base: "0x20000000"
+            xo-base: ""
+        scatterFilePath: ""
+        storageLayout:
+          RAM:
+            - id: 1
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 2
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 3
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: RAM
+            - id: 1
+              isChecked: true
+              mem:
+                size: "0x20000"
+                startAddr: "0x1fff8000"
+              noInit: false
+              tag: IRAM
+            - id: 2
+              isChecked: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              noInit: false
+              tag: IRAM
+          ROM:
+            - id: 1
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 2
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 3
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: ROM
+            - id: 1
+              isChecked: true
+              isStartup: true
+              mem:
+                size: "0x90000"
+                startAddr: "0x10000"
+              tag: IROM
+            - id: 2
+              isChecked: false
+              isStartup: false
+              mem:
+                size: "0x0"
+                startAddr: "0x0"
+              tag: IROM
+        useCustomScatterFile: false
+    uploadConfigMap:
+      JLink:
+        baseAddr: ""
+        bin: ""
+        cpuInfo:
+          cpuName: "null"
+          vendor: "null"
+        otherCmds: ""
+        proType: 1
+        speed: 8000
+    uploader: JLink

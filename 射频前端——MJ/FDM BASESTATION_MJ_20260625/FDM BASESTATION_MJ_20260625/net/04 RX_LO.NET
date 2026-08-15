@@ -1,0 +1,112 @@
+PARTS LIST
+
+100pF             0402_Z          C67
+100pF             0402_Z          C74
+100 pF            0402_Z          C78
+100nF             0402_Z          C79
+100nF             0402_Z          C80
+100NF             0402_Z          C81
+100 pF            0402_Z          C82
+1nF               0402_Z          C83
+100PF             0402_Z          C84
+100 pF            0402_Z          C85
+100PF             0402_Z          C86
+100PF             0402_Z          C87
+100 pF            0402_Z          C88
+100 pF            0402_Z          C89
+100PF             0402_Z          C90
+100PF             0402_Z          C91
+CAP NP_Dup1       0402_Z          C94
+100pF             0402_Z          C106
+100pF             0402_Z          C109
+100pF             0402_Z          C110
+100pF             0402_Z          C111
+100pF             0402_Z          C185
+47nH              0402_Z          L5
+18nH              0402_Z          L6
+6.5k              0402_Z          R33
+50R               0402_Z          R34
+51R               0402_Z          R37
+2k                0402_Z          R178
+1k                0402_Z          R179
+TP                TEST            TP15
+HGC2005LP4        QFN-24_L4_0-W4_0-P0_50U18
+FW1103            FW1103W         u19
+IPEX1             ipex-smd_bwipx-1-001eU20
+IPEX1             ipex-smd_bwipx-1-001eU23
+MXD8625C          MXD8625C        U24
+HC0925U03-020     dfn-6_l2_0-w2_0 U25
+EOS
+NET LIST
+
+NODENAME ATTE_D0          $
+    U18        1
+NODENAME ATTE_D1          $
+    U18       24
+NODENAME ATTE_D2          $
+    U18       23
+NODENAME ATTE_D3          $
+    U18       22
+NODENAME ATTE_D4          $
+    U18       21
+NODENAME ATTE_D5          $
+    U18       20
+NODENAME ATTE_D6          $
+    U18       19
+NODENAME GND              $
+    C78        2  C79        1  C80        1  C81        2  C82        1  C83        1  C84        2  C85        1  C86        1  C106       1  C111       2  R37        2  R178       1  U18        3  U18        4  U18        6  U18        7  U18        8  U18        9  U18       10  U18       11  U18       12  U18       13  U18       15  U18       17  U18       18  U18       25  u19        0  u19        3  u19        4  u19        5  u19        6  u19        8  U20        2  U20        3  U23        2  U23        3  U24        2  U25        2  U25        5  U25        7
+NODENAME LO_ATT_5V        $
+    C81        1  C84        1  U18        2
+NODENAME LO_LNA_5V        $
+    C79        2  C82        2  L5         2  R33        2
+NODENAME NetC67-2         $
+    C67        2  U25        6
+NODENAME NetC74-2         $
+    C74        2  U25        4
+NODENAME NetC78-1         $
+    C78        1  R33        1  R34        1
+NODENAME NetC80-2         $
+    C80        2  C83        2  C85        2  L6         2  R34        2  u19        1
+NODENAME NetC86-2         $
+    C86        2  U18       16
+NODENAME NetC87-1         $
+    C87        1
+NODENAME NetC87-2         $
+    C87        2  U18        5
+NODENAME NetC88-1         $
+    C88        1  L6         1  u19        2
+NODENAME NetC88-2         $
+    C88        2  C90        2
+NODENAME NetC89-2         $
+    C89        2  L5         1  u19        7
+NODENAME NetC90-1         $
+    C90        1  C91        1  U18       14
+NODENAME NetC91-2         $
+    C91        2  U20        1
+NODENAME NetC94-1         $
+    C94        1  U23        1
+NODENAME NetC109-2        $
+    C109       2  U24        5
+NODENAME NetC110-1        $
+    C110       1  U24        3
+NODENAME NetC185-1        $
+    C185       1  U24        1
+NODENAME NetR37-1         $
+    R37        1  U25        3
+NODENAME NetR179-1        $
+    R179       1
+NODENAME RX_LO            $
+    C109       1  TP15       1  U25        1
+NODENAME RX_LO1           $
+    C89        1  C110       2
+NODENAME RX_LO2           $
+    C94        2  C185       2
+NODENAME RX_LO+           $
+    C67        1
+NODENAME RX_LO-           $
+    C74        1
+NODENAME RX_SP_net        $
+    C106       2  R178       2  R179       2  U24        6
+NODENAME SWITCH_3V4       $
+    C111       1  U24        4
+EOS

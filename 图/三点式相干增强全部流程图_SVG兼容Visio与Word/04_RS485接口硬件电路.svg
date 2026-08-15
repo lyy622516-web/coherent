@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:ev="http://www.w3.org/2001/xml-events" xmlns:xlink="http://www.w3.org/1999/xlink" baseProfile="full" height="900px" version="1.1" viewBox="0 0 1600 900" width="1600px">
+  <defs>
+    <path d="M0,0 L10,5 L0,10 z" fill="#333333"/>
+    <path d="M0,0 L10,5 L0,10 z" fill="#2F75B5"/>
+    <path d="M0,0 L10,5 L0,10 z" fill="#548235"/>
+  </defs>
+  <rect fill="white" height="900" width="1600" x="0" y="0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="32" font-weight="bold" text-anchor="start" x="50" y="55">
+    <tspan x="50" y="55.0">04 主基站RS485接口硬件电路</tspan>
+  </text>
+  <text fill="#444444" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="start" x="50" y="91">
+    <tspan x="50" y="91.0">3.3V半双工收发器，默认接收，预留终端、保护和调试器件</tspan>
+  </text>
+  <line stroke="#1F4E79" stroke-width="3" x1="45" x2="1555" y1="110" y2="110"/>
+  <rect fill="#DCEAF7" height="420" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="320" x="60" y="180"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="23" font-weight="bold" text-anchor="middle" x="220.0" y="392.3">
+    <tspan x="220.0" y="345.725">主MCU</tspan>
+    <tspan x="220.0" y="376.77500000000003">PF0/TX0</tspan>
+    <tspan x="220.0" y="407.82500000000005">PF1/RX0</tspan>
+    <tspan x="220.0" y="438.875">PC9</tspan>
+  </text>
+  <rect fill="#E2F0D9" height="400" rx="16" ry="16" stroke="#548235" stroke-width="2.5" width="350" x="600" y="190"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="middle" x="775.0" y="392.4">
+    <tspan x="775.0" y="343.79999999999995">3.3V RS485收发器</tspan>
+    <tspan x="775.0" y="376.19999999999993">DI / RO</tspan>
+    <tspan x="775.0" y="408.59999999999997">DE / /RE</tspan>
+    <tspan x="775.0" y="441.0">A / B</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#2F75B5" stroke-width="3" x1="380" x2="600" y1="270" y2="270"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="180" x="400.0" y="252.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="490.0" y="273.0">
+    <tspan x="490.0" y="273.0">PF0→33Ω→DI</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#2F75B5" stroke-width="3" x1="600" x2="380" y1="350" y2="350"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="180" x="400.0" y="332.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="490.0" y="353.0">
+    <tspan x="490.0" y="353.0">RO→33Ω→PF1</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#C65911" stroke-width="3" x1="380" x2="600" y1="450" y2="450"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="270" x="355.0" y="432.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="490.0" y="453.0">
+    <tspan x="490.0" y="453.0">PC9→100Ω→DE+/RE</tspan>
+  </text>
+  <rect fill="#FFF2CC" height="60" rx="16" ry="16" stroke="#BF9000" stroke-width="2.5" width="130" x="440" y="520"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="bold" text-anchor="middle" x="505.0" y="551.8">
+    <tspan x="505.0" y="539.65">10kΩ</tspan>
+    <tspan x="505.0" y="563.9499999999999">下拉</tspan>
+  </text>
+  <line stroke="#555" stroke-width="3" x1="505" x2="505" y1="520" y2="480"/>
+  <text fill="#555" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" x="505" y="612">
+    <tspan x="505" y="612.0">上电默认接收</tspan>
+  </text>
+  <rect fill="#F2F2F2" height="105" rx="16" ry="16" stroke="#666666" stroke-width="2.5" width="220" x="1030" y="200"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="1140.0" y="254.5">
+    <tspan x="1140.0" y="241.0">0Ω/10Ω</tspan>
+    <tspan x="1140.0" y="268.0">调试串联</tspan>
+  </text>
+  <rect fill="#F2F2F2" height="105" rx="16" ry="16" stroke="#666666" stroke-width="2.5" width="230" x="1300" y="200"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="1415.0" y="254.5">
+    <tspan x="1415.0" y="254.5">可选共模电感</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="950" x2="1030" y1="250" y2="250"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="90" x="945.0" y="232.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="990.0" y="253.0">
+    <tspan x="990.0" y="253.0">A/B</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="1250" x2="1300" y1="250" y2="250"/>
+  <rect fill="#FCE4D6" height="105" rx="16" ry="16" stroke="#C65911" stroke-width="2.5" width="220" x="1030" y="390"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="1140.0" y="444.5">
+    <tspan x="1140.0" y="444.5">RS485专用TVS</tspan>
+  </text>
+  <rect fill="#DCEAF7" height="105" rx="16" ry="16" stroke="#2F75B5" stroke-width="2.5" width="230" x="1300" y="390"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="20" font-weight="bold" text-anchor="middle" x="1415.0" y="444.5">
+    <tspan x="1415.0" y="431.0">连接器</tspan>
+    <tspan x="1415.0" y="458.0">A/B/GND</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="950" x2="1030" y1="440" y2="440"/>
+  <rect fill="white" height="30" opacity="0.92" rx="6" width="90" x="945.0" y="422.0"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="18" font-weight="normal" text-anchor="middle" x="990.0" y="443.0">
+    <tspan x="990.0" y="443.0">A/B</tspan>
+  </text>
+  <line marker-end="url(#arrow)" stroke="#333333" stroke-width="3" x1="1250" x2="1300" y1="440" y2="440"/>
+  <rect fill="#FFF2CC" height="75" rx="16" ry="16" stroke="#BF9000" stroke-width="2.5" width="410" x="1060" y="565"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" x="1265.0" y="604.4">
+    <tspan x="1265.0" y="604.4">120Ω终端电阻+0Ω/跳帽选择</tspan>
+  </text>
+  <line stroke="#333333" stroke-width="3" x1="1265" x2="1265" y1="495" y2="565"/>
+  <rect fill="#E4DFEC" height="75" rx="16" ry="16" stroke="#7030A0" stroke-width="2.5" width="230" x="660" y="650"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="19" font-weight="bold" text-anchor="middle" x="775.0" y="689.4">
+    <tspan x="775.0" y="676.5749999999999">100nF+1μF</tspan>
+    <tspan x="775.0" y="702.2249999999999">靠近VCC</tspan>
+  </text>
+  <rect fill="#FFFBE6" height="80" rx="12" stroke="#BF9000" stroke-dasharray="7,5" stroke-width="2" width="490" x="80" y="720"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="middle" x="325.0" y="760.0">
+    <tspan x="325.0" y="760.0">DE与/RE并联由PC9控制：PC9=1发送，PC9=0接收；发送完成后等待UART TC标志再释放总线。</tspan>
+  </text>
+  <rect fill="#FFFBE6" height="80" rx="12" stroke="#BF9000" stroke-dasharray="7,5" stroke-width="2" width="500" x="980" y="720"/>
+  <text fill="#000" font-family="Noto Sans CJK SC, Microsoft YaHei, SimSun, Arial, sans-serif" font-size="17" font-weight="normal" text-anchor="middle" x="1230.0" y="760.0">
+    <tspan x="1230.0" y="760.0">三台端机建议同时引出SIGNAL_GND；独立供电且地电位差较大时考虑隔离型RS485。</tspan>
+  </text>
+</svg>

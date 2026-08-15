@@ -1,0 +1,190 @@
+PARTS LIST
+
+100pf             0402_Z          C224
+100pf             0402_Z          C225
+100pF             0402_Z          C226
+100pF             0402_Z          C227
+100pF             0402_Z          C228
+100pF             0402_Z          C229
+100pF             0402_Z          C230
+100pF             0402_Z          C231
+100nF             0402_Z          C232
+1nf               0402_Z          C233
+100nf             0402_Z          C234
+100nf             0402_Z          C235
+100nf             0402_Z          C236
+100pf             0402_Z          C237
+100pf             0402_Z          C238
+100pf             0402_Z          C239
+100pF             0402_Z          C240
+100pF             0402_Z          C241
+100pF             0402_Z          C242
+100pF             0402_Z          C243
+100pF             0402_Z          C244
+100 pF            0402_Z          C245
+100 pF            0402_Z          C246
+100pF             0402_Z          C247
+100pF             0402_Z          C248
+100pF             0402_Z          C249
+100nF             0402_Z          C250
+1nf               0402_Z          C251
+100nf             0402_Z          C252
+100nf             0402_Z          C253
+100nf             0402_Z          C254
+100pF             0402_Z          C255
+100pF             0402_Z          C256
+100pF             0402_Z          C257
+100pF             0402_Z          C258
+100pF             0402_Z          C259
+100pF             0402_Z          C260
+100pF             0402_Z          C261
+100pF             0402_Z          C262
+100 pF            0402_Z          C263
+100 pF            0402_Z          C264
+100pF             0402_Z          C265
+100pF             0402_Z          C266
+100pF             0402_Z          C272
+NC                0402_Z          C276
+47nH              L0402           L16
+18nH              L0402           L17
+47nH              L0402           L18
+18nH              L0402           L19
+6.8k              0402_Z          R96
+50R               0402_Z          R97
+4.7k              0402_Z          R98
+6.8k              0402_Z          R99
+51R               0402_Z          R100
+50R               0402_Z          R101
+4.7k              0402_Z          R102
+51R               0402_Z          R103
+TP                TEST            TP23
+TP                TEST            TP24
+TP                TEST            TP25
+TP                TEST            TP26
+TP                TEST            TP27
+TP                TEST            TP28
+HGC2005LP4        QFN-24_L4_0-W4_0-P0_50U66
+HGC2005LP4        QFN-24_L4_0-W4_0-P0_50U67
+MXD8625C          MXD8625C        U68
+FW1103            FW1103W         U69
+HC0925U03-020     dfn-6_l2_0-w2_0 U70
+SLBL18-1R500G-05-31Tbalun-0900bl15c050U71
+HC0925U03-020     dfn-6_l2_0-w2_0 U72
+HGC2005LP4        QFN-24_L4_0-W4_0-P0_50U73
+HGC2005LP4        QFN-24_L4_0-W4_0-P0_50U74
+MXD8625C          MXD8625C        U75
+FW1103            FW1103W         U76
+PD0900U03         dfn-6_l2_0-w2_0 U77
+PD0900U03         dfn-6_l2_0-w2_0 U78
+EOS
+NET LIST
+
+NODENAME ATTE_D0          $
+    C224       1  U66        1  U67        1  U73        1  U74        1
+NODENAME ATTE_D1          $
+    C225       1  U66       24  U67       24  U73       24  U74       24
+NODENAME ATTE_D2          $
+    C226       1  U66       23  U67       23  U73       23  U74       23
+NODENAME ATTE_D3          $
+    C227       1  U66       22  U67       22  U73       22  U74       22
+NODENAME ATTE_D4          $
+    C228       1  U66       21  U67       21  U73       21  U74       21
+NODENAME ATTE_D5          $
+    C229       1  U66       20  U67       20  U73       20  U74       20
+NODENAME ATTE_D6          $
+    C230       1  U66       19  U67       19  U73       19  U74       19
+NODENAME GND              $
+    C224       2  C225       2  C226       2  C227       2  C228       2  C229       2  C230       2  C231       1  C232       1  C233       1  C234       2  C235       2  C236       2  C237       1  C238       2  C239       2  C240       2  C241       1  C242       1  C248       1  C249       1  C250       1  C251       1  C252       2  C253       2  C254       2  C255       1  C256       2  C257       2  C258       2  C259       1  C260       1  C266       1  R100       2  R103       2  U66        3  U66        4  U66        6  U66        7  U66        8  U66        9  U66       10  U66       11  U66       12  U66       13  U66       15  U66       17  U66       18  U66       25  U67        3  U67        4  U67        6  U67        7  U67        8  U67        9  U67       10  U67       11  U67       12  U67       13  U67       15  U67       17  U67       18  U67       25  U68        2  U69        0  U69        3  U69        4  U69        5  U69        6  U69        8  U70        2  U70        5  U70        7  U71        2  U71        5  U72        2  U72        5  U72        7  U73        3  U73        4  U73        6  U73        7  U73        8  U73        9  U73       10  U73       11  U73       12  U73       13  U73       15  U73       17  U73       18  U73       25  U74        3  U74        4  U74        6  U74        7  U74        8  U74        9  U74       10  U74       11  U74       12  U74       13  U74       15  U74       17  U74       18  U74       25  U75        2  U76        0  U76        3  U76        4  U76        5  U76        6  U76        8  U77        1  U77        3  U77        5  U77        7  U78        1  U78        3  U78        5  U78        7
+NODENAME N00001           $
+  
+NODENAME NetC231-2        $
+    C231       2  R96        1  R97        1
+NODENAME NetC232-2        $
+    C232       2  C233       2  C237       2  L17        1  R97        2  U69        1
+NODENAME NetC241-2        $
+    C241       2  U66       16
+NODENAME NetC242-2        $
+    C242       2  U67       16
+NODENAME NetC243-1        $
+    C243       1  U68        5
+NODENAME NetC243-2        $
+    C243       2  TP23       1  U66        5
+NODENAME NetC244-1        $
+    C244       1  L16        2  U69        7
+NODENAME NetC244-2        $
+    C244       2  C246       2
+NODENAME NetC245-1        $
+    C245       1  C247       1
+NODENAME NetC245-2        $
+    C245       2  U66       14
+NODENAME NetC246-1        $
+    C246       1  U67        5
+NODENAME NetC247-2        $
+    C247       2  L17        2  U69        2
+NODENAME NetC249-2        $
+    C249       2  R99        1  R101       1
+NODENAME NetC250-2        $
+    C250       2  C251       2  C255       2  L19        1  R101       2  U76        1
+NODENAME NetC259-2        $
+    C259       2  U73       16
+NODENAME NetC260-2        $
+    C260       2  U74       16
+NODENAME NetC261-1        $
+    C261       1  U75        5
+NODENAME NetC261-2        $
+    C261       2  TP26       1  U73        5
+NODENAME NetC262-1        $
+    C262       1  L18        2  U76        7
+NODENAME NetC262-2        $
+    C262       2  C264       2
+NODENAME NetC263-1        $
+    C263       1  L19        2  U76        2
+NODENAME NetC263-2        $
+    C263       2  C265       2
+NODENAME NetC264-1        $
+    C264       1  U74        5
+NODENAME NetC265-1        $
+    C265       1  U73       14
+NODENAME NetC272-1        $
+    C272       1
+NODENAME NetC272-2        $
+    C272       2  U77        4
+NODENAME NetC276-2        $
+    C276       2  TP28       1  U77        2
+NODENAME NetR98-2         $
+    R98        2  U68        6
+NODENAME NetR100-1        $
+    R100       1  U70        3
+NODENAME NetR102-2        $
+    R102       2  U75        6
+NODENAME NetR103-1        $
+    R103       1  U72        3
+NODENAME NetTP25-1        $
+    TP25       1  U71        1
+NODENAME NetU77-6         $
+    U77        6  U78        2
+NODENAME SJC_ATT_5V       $
+    C235       1  C236       1  C239       1  C240       1  C253       1  C254       1  C257       1  C258       1  U66        2  U67        2  U73        2  U74        2
+NODENAME SJC_BULUN0       $
+    U70        1  U71        4
+NODENAME SJC_BULUN1       $
+    U71        3  U72        1
+NODENAME SJC_LNA_5V       $
+    C234       1  C238       1  C252       1  C256       1  L16        1  L18        1  R96        2  R99        2
+NODENAME SJC_OUT          $
+    C276       1
+NODENAME SJC_OUT1         $
+    TP24       1  U67       14  U78        4
+NODENAME SJC_OUT2         $
+    TP27       1  U74       14  U78        6
+NODENAME SJC_PHASE0       $
+    U68        1  U70        6
+NODENAME SJC_PHASE90      $
+    U70        4  U75        1
+NODENAME SJC_PHASE180     $
+    U68        3  U72        6
+NODENAME SJC_PHASE270     $
+    U72        4  U75        3
+NODENAME SWITCH_3V4       $
+    C248       2  C266       2  R98        1  R102       1  U68        4  U75        4
+EOS
