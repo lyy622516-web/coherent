@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.35130.168
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "ReaderV1", "ReaderV1\ReaderV1.vcxproj", "{43E91965-16ED-48F9-8888-05CB87A5BA6B}"
+	ProjectSection(ProjectDependencies) = postProject
+		{CD0A0EA7-268C-4015-99A7-3F821F4AA485} = {CD0A0EA7-268C-4015-99A7-3F821F4AA485}
+	EndProjectSection
+EndProject
+Project("{8BC9CEB8-8B4A-11D0-8D11-00A0C91BC942}") = "Domestic_BoardDLL", "Domestic_BoardDLL\Domestic_BoardDLL.vcxproj", "{CD0A0EA7-268C-4015-99A7-3F821F4AA485}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{BA636474-8FD6-4BFD-9B05-50E089CF00C2}"
+	ProjectSection(SolutionItems) = preProject
+		Readme.md = Readme.md
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Win32 = Debug|Win32
+		Release|Win32 = Release|Win32
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{43E91965-16ED-48F9-8888-05CB87A5BA6B}.Debug|Win32.ActiveCfg = Debug|Win32
+		{43E91965-16ED-48F9-8888-05CB87A5BA6B}.Debug|Win32.Build.0 = Debug|Win32
+		{43E91965-16ED-48F9-8888-05CB87A5BA6B}.Release|Win32.ActiveCfg = Release|Win32
+		{43E91965-16ED-48F9-8888-05CB87A5BA6B}.Release|Win32.Build.0 = Release|Win32
+		{CD0A0EA7-268C-4015-99A7-3F821F4AA485}.Debug|Win32.ActiveCfg = Debug|Win32
+		{CD0A0EA7-268C-4015-99A7-3F821F4AA485}.Debug|Win32.Build.0 = Debug|Win32
+		{CD0A0EA7-268C-4015-99A7-3F821F4AA485}.Release|Win32.ActiveCfg = Release|Win32
+		{CD0A0EA7-268C-4015-99A7-3F821F4AA485}.Release|Win32.Build.0 = Release|Win32
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8C4DD516-508B-497C-BD54-B6E9E5679B91}
+	EndGlobalSection
+EndGlobal

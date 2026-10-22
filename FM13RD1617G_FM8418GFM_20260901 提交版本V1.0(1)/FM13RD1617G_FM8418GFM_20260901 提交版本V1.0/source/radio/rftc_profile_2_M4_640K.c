@@ -1,0 +1,302 @@
+/**
+ ******************************************************************************
+ *
+ *        SHANGHAI FUDAN MICROELECTRONICS CONFIDENTIAL AND PROPRIETARY
+ *
+ *   This source code is the sole property of Shanghai Fudan Microelectronics
+ * Group Company Limited. Reproduction or utilization of this source code in
+ * whole or in part is forbidden without the prior written consent of Shanghai
+ * Fudan Microelectronics.
+ *
+ * Copyright (C) 2021, Shanghai Fudan Microelectronics. All Rights Reserved
+ *
+ ******************************************************************************
+**/
+
+/*
+ * Profile Details
+ *
+ * Protocol        : iso18000-6c
+ * R->T modulation : PR-ASK
+ * Tari            : 6250 ns
+ * RTcal           : 15625 ns
+ * TRcal           : 33333 ns
+ * T->R modulation : M4
+ * DR              : 64/3
+ * TRext           : 1
+ * BLF(kHz)        : 640
+ *
+ */
+
+#define MAC_REG_PROFILE_2_COUNT    19 /* Number of MAC register entries for profile 2 */
+const rftc_macregs_t rftc_mac_regs_profile_2[PROFILE_MAC_REG_MAX_COUNT+1] = {
+    { 0x0B62, 0x00000000 }, /* MAC_RFTC_PROF_CFG */
+    { 0x0B63, 0x00000001 }, /* MAC_RFTC_PROF_ID_HIGH */
+    { 0x0B64, 0x00000002 }, /* MAC_RFTC_PROF_ID_LOW */
+    { 0x0B65, 0x6258E839 }, /* MAC_RFTC_PROF_IDVER - 2022-4-15 11:36:25 */
+    { 0x0B66, 0x00000000 }, /* MAC_RFTC_PROF_PROTOCOL */
+    { 0x0B67, 0x00000002 }, /* MAC_RFTC_PROF_R2TMODTYPE - iso_6c_pr_ask */
+    { 0x0B68, 0x0000186A }, /* MAC_RFTC_PROF_TARI - 6250 ns */
+    { 0x0B69, 0x00000000 }, /* MAC_RFTC_PROF_X - 0.5 */
+    { 0x0B6A, 0x00000C35 }, /* MAC_RFTC_PROF_PW - 3125 ns */
+    { 0x0B6B, 0x00003D09 }, /* MAC_RFTC_PROF_RTCAL - 62500 ns */
+    { 0x0B6C, 0x00008235 }, /* MAC_RFTC_PROF_TRCAL - 33333 ns */
+    { 0x0B6D, 0x00000003 }, /* MAC_RFTC_PROF_DIVIDERATIO - DR=64/3, TRExt=1 */
+    { 0x0B6E, 0x00000002 }, /* MAC_RFTC_PROF_MILLERNUM - 2 */
+    { 0x0B6F, 0x0009C400 }, /* MAC_RFTC_PROF_T2RLINKFREQ - 640000 Hz */
+    { 0x0B70, 0x00000000 }, /* MAC_RFTC_PROF_VART2DELAY - 0 us */
+    { 0x0B71, 0x000000C0 }, /* MAC_RFTC_PROF_RXDELAY - 192 cycles (8 us) */
+    { 0x0B72, 0x00000008 }, /* MAC_RFTC_PROF_MINTOTT2DELAY - 8 us */
+    { 0x0B73, 0x00B80940 }, /* MAC_RFTC_PROF_AUTOTXPREAMBLECFG - bit1=Enable,bit[15:4] - PNTimeout  bit[31:16] - preambleTimeout */
+    { 0x0B74, 0x0000004C }, /* MAC_RFTC_PROF_RSSIAVECFG - 0 */
+    { 0xFFFF, 0xFFFFFFFF }, /* Table Terminator */
+};
+
+#define XCVR_REG_PROFILE_2_COUNT    302 /* Number of Xcvr entries for profile 2 */
+
+rftc_xcvrregs_t rftc_xcvr_regs_profile_2[XCVR_REG_MAX_COUNT+1] = {
+    {0x0C05, 0x9000},
+    {0x0C06, 0x0000},
+    {0x0C07, 0x4000},
+    {0x0C08, 0x0000},
+    
+    /* analog */
+    {0x0C20, 0x0737},
+    {0x0C23, 0x0000},
+    {0x0C31, 0x0000},
+    {0x0C32, 0x3E40},
+    {0x0C33, 0x0003},
+    {0x0C34, 0x0170},  // DCOC_CTRL2
+    {0x0C35, 0x0000},
+    {0x0C36, 0x0023},
+    {0x0C37, 0x0000},
+    {0x0C38, 0x0000},
+    {0x0C39, 0x0000},
+    {0x0C3A, 0x0003},
+    {0x0C3B, 0x0000},
+    {0x0C3C, 0x0000},
+    {0x0C3D, 0x0000},
+    {0x0C3E, 0x4C43},
+
+    {0x0C40, 0x0060},  // PLL register 1
+    {0x0C41, 0x1CC1},  // PLL register 2
+    {0x0C42, 0x4030},  // VCO register 1
+    {0x0C43, 0x1408},  // VCO register 2
+    {0x0C50, 0x6F8F},  // PA register 1
+    {0x0C51, 0x810F},  // PA register 2
+    {0x0C54, 0x0739},  // TX UMIX register
+    {0x0C55, 0x02C4},  // TX PGA register
+    {0x0C58, 0xC500},  // TX LPF register
+    
+    {0x0C60, 0x0000},
+    {0x0C61, 0x0008},
+    {0x0C62, 0x000F},
+    {0x0C63, 0xFFFF},  // RX timeout
+    {0x0C64, 0x0010},
+    {0x0C65, 0x0010},
+    
+    //{0x0071, 0x0004},
+    //{0x0072, 0x8000},
+    //{0x0C71, 0x0D04},
+    //{0x0C72, 0x4800},
+    {0x0C71, 0x0007},
+    {0x0C72, 0x4000},
+    
+    /* 84 tap fir coeff for rx - fm489 */
+    {0x0CC0, 0x0000},
+    {0x0CC1, 0x0000},
+    {0x0CC2, 0x0000},
+    {0x0CC3, 0x0000},
+    {0x0CC4, 0xFFFF},
+    {0x0CC5, 0x0000},
+    {0x0CC6, 0x0003},
+    {0x0CC7, 0x0001},
+    {0x0CC8, 0x0000},
+    {0x0CC9, 0x0007},
+    {0x0CCA, 0xFFF9},
+    {0x0CCB, 0xFFE9},
+    {0x0CCC, 0xFFFF},
+    {0x0CCD, 0xFFF8},
+    {0x0CCE, 0xFFE5},
+    {0x0CCF, 0x003D},
+    {0x0CD0, 0x0056},
+    {0x0CD1, 0xFFF0},
+    {0x0CD2, 0x003A},
+    {0x0CD3, 0x002A},
+    {0x0CD4, 0xFEE2},
+    {0x0CD5, 0xFF41},
+    {0x0CD6, 0x0045},
+    {0x0CD7, 0xFF1A},
+    {0x0CD8, 0x0074},
+    {0x0CD9, 0x0372},
+    {0x0CDA, 0x00D0},
+    {0x0CDB, 0xFF96},
+    {0x0CDC, 0x023F},
+    {0x0CDD, 0xFC4E},
+    {0x0CDE, 0xF83A},
+    {0x0CDF, 0x00A0},
+    {0x0CE0, 0xFF72},
+    {0x0CE1, 0xFC9C},
+    {0x0CE2, 0x0E3E},
+    {0x0CE3, 0x0E57},
+    {0x0CE4, 0xFA36},
+    {0x0CE5, 0x0603},
+    {0x0CE6, 0xFEDF},
+    {0x0CE7, 0xC1B8},
+    {0x0CE8, 0xDA3A},
+    {0x0CE9, 0x526D},
+    
+    /* rxdf config */
+    {0x0D00, 0xFF04},
+    {0x0D01, 0x0740}, // 0740 - 84 taps, 0700 - 64 taps
+
+    /* rx decode config */
+    //{0x0120, 0x0891},
+    //{0x0121, 0x0142},
+    {0x0D20, 0x1891},
+    {0x0D21, 0x0142},
+    
+    /* tx */
+    {0x0D30, 0x0050},  // tx config
+    {0x0D31, 0x0508},  // tx cic
+    {0x0D32, 0x0000},  // tx adj I
+    {0x0D33, 0x0000},  // tx adj Q
+    {0x0D34, 0x5400},
+    {0x0D35, 0x4040},
+    {0x0D36, 0x0020},
+    {0x0D37, 0x000F},
+    {0x0D38, 0x0008},
+    {0x0D39, 0x003A},
+    {0x0D3A, 0x0E0E},  // TX_DATA_SYM_NUM0
+    {0x0D3B, 0x001E},  // TX_DATA_SYM_NUM1
+    {0x0D76, 0x000F},
+    {0x0D77, 0x0090},  // 54-250k, 46-300k
+    {0x0D78, 0x000F},
+    {0x0D79, 0x000F},
+    {0x0D3C, 0x0007},
+    {0x0D3D, 0x0002},
+    {0x0D3E, 0x0002},
+    {0x0D3F, 0x0002},
+    {0x0D40, 0x0002},
+    {0x0D41, 0x0000},  // TX_DATA_SYM_NUM2
+    {0x0D42, 0x0000},  // TX_DATA_SYM_NUM3
+    {0x0D43, 0x0000},  // tx fir offset
+    {0x0D44, 0x0000},  // tx fir gain
+    {0x0D45, 0x0000},  // tx cdc coeff length
+    
+    /* tx fir i coeff */
+    {0x0D50, 0x0000},
+    {0x0D51, 0xFFF1},
+    {0x0D52, 0xFFE1},
+    {0x0D53, 0xFFD7},
+    {0x0D54, 0xFFDD},
+    {0x0D55, 0x0000},
+    {0x0D56, 0x004A},
+    {0x0D57, 0x00C3},
+    {0x0D58, 0x016C},
+    {0x0D59, 0x023F},
+    {0x0D5A, 0x032D},
+    {0x0D5B, 0x0424},
+    {0x0D5C, 0x0508},
+    {0x0D5D, 0x05C2},
+    {0x0D5E, 0x063C},
+    {0x0D5F, 0x0666},
+    {0x0D60, 0x063C},
+    {0x0D61, 0x05C2},
+    {0x0D62, 0x0508},
+    {0x0D63, 0x0424},
+    {0x0D64, 0x032D},
+    {0x0D65, 0x023F},
+    {0x0D66, 0x016C},
+    {0x0D67, 0x00C3},
+    {0x0D68, 0x004A},
+    {0x0D69, 0x0000},
+    {0x0D6A, 0xFFDD},
+    {0x0D6B, 0xFFD7},
+    {0x0D6C, 0xFFE1},
+    {0x0D6D, 0xFFF1},
+    {0x0D6E, 0x0000},
+    
+    /* tx fir q coeff */
+    {0x0D80, 0xFDF5},
+    {0x0D81, 0x0000},
+    {0x0D82, 0xFE56},
+    {0x0D83, 0x0000},
+    {0x0D84, 0xFD9D},
+    {0x0D85, 0x0000},
+    {0x0D86, 0xFC9A},
+    {0x0D87, 0x0000},
+    {0x0D88, 0xFB17},
+    {0x0D89, 0x0000},
+    {0x0D8A, 0xF886},
+    {0x0D8B, 0x0000},
+    {0x0D8C, 0xF2D4},
+    {0x0D8D, 0x0000},
+    {0x0D8E, 0xD765},
+    {0x0D8F, 0x0000},
+    {0x0D90, 0x289B},
+    {0x0D91, 0x0000},
+    {0x0D92, 0x0D2C},
+    {0x0D93, 0x0000},
+    {0x0D94, 0x077A},
+    {0x0D95, 0x0000},
+    {0x0D96, 0x04E9},
+    {0x0D97, 0x0000},
+    {0x0D98, 0x0366},
+    {0x0D99, 0x0000},
+    {0x0D9A, 0x0263},
+    {0x0D9B, 0x0000},
+    {0x0D9C, 0x01AA},
+    {0x0D9D, 0x0000},
+    {0x0D9E, 0x020B},
+    
+    /* ramp */
+    {0x0DE0, 0x0002},
+    {0x0DE1, 0x0040},
+
+    /* miller decode a */
+    {0x0E21, 0x0008},  // FM489_REG_RXDEC_SRC
+    {0x0E22, 0x0028},  // FM489_REG_RXDEC_DATA_RATE
+    {0x0E23, 0x0000},  // FM489_REG_RXDEC_PN_THRES
+    {0x0E24, 0x0000},  // FM489_REG_RXDEC_PN_LEN
+    {0x0E25, 0x0040},  // FM489_REG_RXDEC_PRE_LEN
+    {0x0E61, 0x0004},  // FM489_REG_RXDEC_PRE_PAT00L
+    {0x0E62, 0x000E},  // FM489_REG_RXDEC_PRE_PAT00H
+    {0x0E63, 0x000C},  // FM489_REG_RXDEC_PRE_PAT01L
+    {0x0E64, 0x0006},  // FM489_REG_RXDEC_PRE_PAT01H
+    {0x0E65, 0x000A},  // FM489_REG_RXDEC_PRE_THRES
+    {0x0E66, 0x000E},  // FM489_REG_RXDEC_DATA_LEN
+    {0x0E67, 0x0008},  // FM489_REG_RXDEC_DATA_PAT00L
+    {0x0E68, 0x000C},  // FM489_REG_RXDEC_DATA_PAT00H
+    {0x0E69, 0x0012},  // FM489_REG_RXDEC_DATA_PAT01L
+    {0x0E6A, 0x0003},  // FM489_REG_RXDEC_DATA_PAT01H
+    {0x0E6B, 0x0000},  // FM489_REG_RXDEC_DATA_PAT10L
+    {0x0E6C, 0x0000},  // FM489_REG_RXDEC_DATA_PAT10H
+    {0x0E6D, 0x0000},  // FM489_REG_RXDEC_DATA_PAT11L
+    {0x0E6E, 0x0000},  // FM489_REG_RXDEC_DATA_PAT11H
+    
+    /* miller decode b */
+    {0x0E31, 0x0C21},  // FM489_REG_RXDEC_SRC
+    {0x0E32, 0x1095},  // FM489_REG_RXDEC_DATA_RATE
+    {0x0E33, 0x0090},  // FM489_REG_RXDEC_PN_THRES
+    {0x0E34, 0x3008},  // FM489_REG_RXDEC_PN_LEN
+    {0x0E35, 0x0307},  // FM489_REG_RXDEC_PRE_LEN
+    {0x0E71, 0x0000},  // FM489_REG_RXDEC_PRE_PAT00L
+    {0x0E72, 0x56AA},  // FM489_REG_RXDEC_PRE_PAT00H
+    {0x0E73, 0x1401},  // FM489_REG_RXDEC_PRE_PAT01L
+    {0x0E74, 0xE000},  // FM489_REG_RXDEC_PRE_PAT01H
+    //{0x0E75, 0x4A0B},  // FM489_REG_RXDEC_PRE_THRES
+    {0x0E75, 0x064B},  // FM489_REG_RXDEC_PRE_THRES
+    {0x0E76, 0x0010},  // FM489_REG_RXDEC_DATA_LEN
+    {0x0E77, 0x0000},  // FM489_REG_RXDEC_DATA_PAT00L
+    {0x0E78, 0xAA55},  // FM489_REG_RXDEC_DATA_PAT00H
+    {0x0E79, 0x0000},  // FM489_REG_RXDEC_DATA_PAT01L
+    {0x0E7A, 0xAAA5},  // FM489_REG_RXDEC_DATA_PAT01H
+    {0x0E7B, 0x0000},  // FM489_REG_RXDEC_DATA_PAT10L
+    {0x0E7C, 0xA555},  // FM489_REG_RXDEC_DATA_PAT10H
+    {0x0E7D, 0x0000},  // FM489_REG_RXDEC_DATA_PAT11L
+    {0x0E7E, 0xA55A},  // FM489_REG_RXDEC_DATA_PAT11H
+    
+    {0xFFFF, 0xFFFF}
+};
+

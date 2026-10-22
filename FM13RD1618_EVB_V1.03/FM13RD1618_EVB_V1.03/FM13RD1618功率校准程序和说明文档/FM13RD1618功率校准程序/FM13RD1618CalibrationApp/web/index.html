@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FM13RD1618 功率校准台</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body data-theme="light">
+
+<!-- ======================= 顶栏 ======================= -->
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-logo">FM</span>
+    <div class="brand-text">
+      <div class="brand-title">FM13RD1618 功率校准台</div>
+      <div class="brand-sub">UHF Reader RF Power Calibration</div>
+    </div>
+  </div>
+
+  <div class="topbar-center">
+    <div class="dev-ind" id="indReader">
+      <span class="dot"></span>
+      <span class="dev-name">读写器</span>
+      <span class="dev-val" id="indReaderVal">--</span>
+    </div>
+    <div class="dev-ind" id="indMeter">
+      <span class="dot"></span>
+      <span class="dev-name">功率计</span>
+      <span class="dev-val" id="indMeterVal">--</span>
+    </div>
+  </div>
+
+  <div class="topbar-right">
+    <label class="switch" title="极简模式（仅保留校准核心）">
+      <input type="checkbox" id="simpleModeToggle">
+      <span class="switch-slider"></span>
+      <span class="switch-label">极简</span>
+    </label>
+    <button class="btn sm" id="btnConnectDevices" title="按当前配置连接读写器与功率计">🔌 连接设备</button>
+    <button class="btn sm warn" id="btnDisconnectDevices" title="断开读写器与功率计（中止进行中的校准并关闭 CW）">⛔ 断开连接</button>
+    <button class="icon-btn" id="themeToggle" title="切换深浅色主题">◐</button>
+    <span class="clock" id="clock">--:--:--</span>
+  </div>
+</header>
+
+<!-- ======================= 选项卡导航 ======================= -->
+<nav class="tabs" id="tabNav">
+  <button class="tab-btn active" data-tab="overview">概览</button>
+  <button class="tab-btn" data-tab="calib">校准</button>
+  <button class="tab-btn" data-tab="calibtest">校准验证</button>
+  <button class="tab-btn" data-tab="debug">手动调试</button>
+  <button class="tab-btn" data-tab="scan">功率扫描</button>
+  <button class="tab-btn" data-tab="sweep">功率遍历</button>
+  <button class="tab-btn" data-tab="config">配置</button>
+  <button class="tab-btn" data-tab="log">协议日志</button>
+  <button class="tab-btn" data-tab="report">报告</button>
+</nav>
+
+<main class="content">
+
+  <!-- ======================= 极简模式主界面 ======================= -->
+  <section class="tab-page" id="tab-simple-home">
+    <div class="simple-home">
+      <div class="simple-logo">FM</div>
+      <div class="simple-title">FM13RD1618 功率校准台 · 极简模式</div>
+      <button class="btn primary simple-start" id="btnSimpleStart">▶ 开始校准</button>
+      <div class="simple-hint">空格键 或 点击按钮 启动自动校准流程</div>
+    </div>
+  </section>
+
+  <!-- ======================= 极简模式运行页（专用布局，不展示寄存器/单步/频率列表） ======================= -->
+  <section class="tab-page" id="tab-simple-run">
+    <div class="simple-run">
+      <div class="sr-progress">
+        <div class="progress-bar sr-bar"><div class="progress-fill" id="srProgressFill" style="width:0%"></div></div>
+        <div class="progress-text" id="srProgressText">未开始</div>
+      </div>
+
+      <div class="sr-readings">
+        <div class="sr-read main">
+          <div class="sr-read-label">当前目标功率</div>
+          <div class="sr-read-value" id="srTarget">--</div>
+          <div class="sr-read-unit">dBm</div>
+        </div>
+        <div class="sr-read">
+          <div class="sr-read-label">实测功率</div>
+          <div class="sr-read-value accent" id="srMeasured">--</div>
+          <div class="sr-read-unit">dBm</div>
+        </div>
+        <div class="sr-read">
+          <div class="sr-read-label">误差</div>
+          <div class="sr-read-value" id="srError">--</div>
+          <div class="sr-read-unit">dB</div>
+        </div>
+        <div class="sr-read mini">
+          <div class="sr-read-label">频率</div>
+          <div class="sr-read-value sm" id="srFreq">--</div>
+          <div class="sr-read-unit">MHz</div>
+        </div>
+      </div>
+
+      <div class="sr-timers">
+        <div class="sr-timer"><span>总耗时</span><b id="srTimerTotal">00:00</b></div>
+        <div class="sr-timer"><span>当前点耗时</span><b id="srTimerPoint">00:00</b></div>
+        <button class="btn danger" id="btnSrStop">■ 停止校准</button>
+      </div>
+
+      <div class="sr-log" id="srLog">
+        <div class="sr-log-head" id="srLogHead">
+          <span class="sr-log-title">▾ 运行日志（技术分析）</span>
+          <span class="sr-log-tabs">
+            <button class="sr-log-tab active" data-lt="step">步骤</button>
+            <button class="sr-log-tab" data-lt="proto">协议帧</button>
+          </span>
+          <span class="sr-log-actions">
+            <button class="btn sm" id="btnSrExportStep" title="导出本次校准步骤日志（txt）">导出步骤日志</button>
+            <button class="btn sm" id="btnSrExportProto" title="导出协议帧日志（txt，含 HEX）">导出协议日志</button>
+          </span>
+        </div>
+        <div class="sr-log-body" id="srLogBody">
+          <div class="sr-log-pane active" id="srLogStep"><div class="dim" style="padding:8px 12px">暂无步骤日志</div></div>
+          <div class="sr-log-pane" id="srLogProto"><div class="dim" style="padding:8px 12px">暂无协议帧</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 概览 ======================= -->
+  <section class="tab-page active" id="tab-overview">
+    <div class="ov-grid">
+      <div class="panel ov-dev-card" id="ovReader">
+        <div class="panel-head">
+          <span class="dot"></span>
+          <h3>UHF 读写器</h3>
+          <span class="badge ok" id="ovReaderBadge">未连接</span>
+        </div>
+        <div class="kv-grid">
+          <div class="kv"><span>串口</span><b id="ovReaderCom">COM3</b></div>
+          <div class="kv"><span>波特率</span><b>115200</b></div>
+          <div class="kv"><span>固件版本</span><b id="ovReaderVer">FM13RD1618 APP V1.0.0</b></div>
+          <div class="kv"><span>协议</span><b>FM8418 新协议</b></div>
+        </div>
+      </div>
+
+      <div class="panel ov-dev-card" id="ovMeter">
+        <div class="panel-head">
+          <span class="dot"></span>
+          <h3>功率计</h3>
+          <span class="badge ok" id="ovMeterBadge">未连接</span>
+        </div>
+        <div class="kv-grid">
+          <div class="kv"><span>类型</span><b>N1911A</b></div>
+          <div class="kv"><span>地址</span><b id="ovMeterAddr">USB0::0x0957::0x1A19::MY50001234::0::INSTR</b></div>
+          <div class="kv"><span>线损补偿</span><b id="ovMeterLoss">-0.5 dB</b></div>
+          <div class="kv"><span>上次读数</span><b id="ovMeterLast">20.13 dBm</b></div>
+        </div>
+      </div>
+
+      <div class="panel ov-summary">
+        <div class="panel-head"><h3>本次校准配置</h3></div>
+        <div class="kv-grid" id="ovConfig"></div>
+      </div>
+
+      <div class="panel ov-actions">
+        <div class="panel-head"><h3>快捷操作</h3></div>
+        <div class="btn-row">
+          <button class="btn primary" data-goto="calib">开始校准</button>
+          <button class="btn" data-goto="debug">手动调试</button>
+          <button class="btn" data-goto="config">配置</button>
+          <button class="btn" data-goto="report">查看报告</button>
+        </div>
+      </div>
+
+      <div class="panel ov-test">
+        <div class="panel-head"><h3>通信测试</h3></div>
+        <div class="test-grid">
+          <div class="test-item">
+            <button class="btn sm" id="btnTestReader">测试读写器</button>
+            <span class="test-result" id="testReaderResult">未测试</span>
+          </div>
+          <div class="test-item">
+            <button class="btn sm" id="btnTestMeter">测试功率计</button>
+            <span class="test-result" id="testMeterResult">未测试</span>
+          </div>
+        </div>
+        <div class="test-hint">读写器测试：发送单字节 0x10，收到 0x10 即通信正常；功率计：自动发现连接并查询 *IDN?（按配置类型）</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 校准 ======================= -->
+  <section class="tab-page" id="tab-calib">
+    <div class="calib-layout">
+      <aside class="panel calib-side">
+        <div class="panel-head"><h3>校准控制</h3></div>
+
+        <div class="field">
+          <label>频率点（MHz）</label>
+          <div class="freq-list" id="freqList"></div>
+        </div>
+
+        <div class="field">
+          <label>当前目标功率</label>
+          <div class="big-value" id="curTarget">--</div>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn primary" id="btnStartCalib">▶ 开始校准</button>
+          <button class="btn" id="btnPauseCalib" disabled>⏸ 暂停</button>
+          <button class="btn danger" id="btnAbortCalib" disabled>■ 中止</button>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn" id="btnStepStart" title="启动单步校准模式，逐 步执行每个动作">⇥ 单步模式</button>
+          <button class="btn primary" id="btnStepNext" disabled title="执行下一步">⏭ 单步执行</button>
+          <button class="btn warn" id="btnStepReset" disabled title="退出单步模式">⏹ 单步重置</button>
+        </div>
+        <div class="step-phase-bar" id="stepPhaseBar" hidden>
+          <span class="step-phase-label">单步状态</span>
+          <span class="step-phase-val" id="stepPhaseText">未启动</span>
+          <span class="step-next-action" id="stepNextAction">--</span>
+        </div>
+
+        <div class="progress-wrap">
+          <div class="progress-bar"><div class="progress-fill" id="calibProgressFill"></div></div>
+          <div class="progress-text" id="calibProgressText">未开始</div>
+        </div>
+        <div class="hint" id="calibTableInfo">参考表：—</div>
+
+        <div class="field"><label>执行步骤</label></div>
+        <div class="step-list" id="stepList"></div>
+      </aside>
+
+      <div class="calib-main">
+        <div class="panel calib-summary" id="calibSummary" hidden>
+          <div class="cs-left">
+            <div class="cs-verdict" id="csVerdict">PASS</div>
+            <div class="cs-title" id="csTitle">本次校准完成</div>
+          </div>
+          <div class="cs-stats">
+            <div class="cs-stat"><span>通过</span><b id="csPass">--</b></div>
+            <div class="cs-stat"><span>失败</span><b id="csFail">--</b></div>
+            <div class="cs-stat"><span>平均误差</span><b id="csAvg">--</b></div>
+            <div class="cs-stat"><span>最大误差</span><b id="csMax">--</b></div>
+          </div>
+          <div class="cs-issues" id="csIssues"></div>
+          <div class="cs-actions">
+            <button class="btn primary" id="btnGotoReport">查看报告</button>
+            <button class="btn" id="btnCloseSummary">关闭</button>
+          </div>
+        </div>
+
+        <div class="reading-row">
+          <div class="reading-card">
+            <div class="reading-label">目标功率</div>
+            <div class="reading-value" id="readTarget">--</div>
+            <div class="reading-unit">dBm</div>
+          </div>
+          <div class="reading-card">
+            <div class="reading-label">实测功率</div>
+            <div class="reading-value accent" id="readMeasured">--</div>
+            <div class="reading-unit">dBm</div>
+          </div>
+          <div class="reading-card">
+            <div class="reading-label">误差</div>
+            <div class="reading-value" id="readError">--</div>
+            <div class="reading-unit">dB</div>
+          </div>
+          <div class="reading-card mini">
+            <div class="reading-label">频率</div>
+            <div class="reading-value sm" id="readFreq">--</div>
+            <div class="reading-label sub">CW <span class="cw-dot" id="cwDot"></span></div>
+          </div>
+        </div>
+
+        <div class="reg-grid" id="regGrid"></div>
+
+        <div class="panel chart-panel">
+          <div class="panel-head">
+            <h3>输出功率实时曲线</h3>
+            <span class="legend"><i class="lg-target"></i>目标 <i class="lg-meas"></i>实测</span>
+          </div>
+          <div class="chart" id="chartPowerTrend"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 手动调试 ======================= -->
+  <section class="tab-page" id="tab-debug">
+    <div class="debug-layout">
+      <div class="panel debug-left">
+        <div class="panel-head"><h3>寄存器控制</h3></div>
+        <div id="regControlList"></div>
+
+        <div class="btn-row">
+          <button class="btn" id="btnRegRead">↻ 读回寄存器</button>
+          <button class="btn primary" id="btnRegWrite">✎ 写入寄存器</button>
+        </div>
+        <div class="btn-row">
+          <input type="number" id="debugLockFreq" value="915.25" step="0.125" min="840" max="960" style="width:110px" title="手动调试锁频频率（MHz），存为标定值时记录该频率">
+          <button class="btn" id="btnLockFreq">📍 锁频</button>
+        </div>
+        <div class="btn-row">
+          <button class="btn ok" id="btnCWOn">◉ 开场 CW</button>
+          <button class="btn warn" id="btnCWOff">○ 关场</button>
+          <button class="btn" id="btnMeasureOnce">⏱ 单次测量</button>
+        </div>
+
+        <div class="debug-reading">
+          <div class="reading-label">当前实测功率</div>
+          <div class="reading-value accent" id="debugMeasured">--</div>
+          <div class="reading-unit">dBm</div>
+        </div>
+        <div class="btn-row">
+          <button class="btn primary" id="btnSaveSeed" title="把当前寄存器值 + 当前锁频频率写入 ini 作为标定值（校准锚点）">💾 存为标定值</button>
+          <button class="btn" id="btnRestoreBase" title="把4个功率寄存器的非控制位（含功率使能位）还原为 ini 配置的安全基底，控制位（档位）保持不变；用于修复寄存器被整值覆盖后 PA 无输出的情况">🔧 恢复寄存器基底</button>
+        </div>
+        <div class="hint" id="debugHint">提示：下拉仅显示合法档位，防止输入非法值。建议先「锁频」再调整寄存器并测量；「存为标定值」会把当前寄存器值和锁频频率写入 ini 作为校准锚点（测量结果不落盘，仅作手调参考）。</div>
+      </div>
+
+      <div class="panel debug-right">
+        <div class="panel-head">
+          <h3>调整历史记录</h3>
+          <button class="btn sm" id="btnHistExport">导出 CSV</button>
+          <button class="btn sm" id="btnHistClear">清空</button>
+        </div>
+        <div class="table-wrap">
+          <table class="data-table" id="histTable">
+            <thead>
+              <tr>
+                <th>#</th><th>时间</th><th>SCDAC</th><th>LPF</th><th>RES ATT</th><th>TX_FIR</th>
+                <th>实测 (dBm)</th><th>误差 (dB)</th><th>操作</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ======================= 校准验证（[CalibTest]） ======================= -->
+  <section class="tab-page" id="tab-calibtest">
+    <div class="scan-layout">
+      <div class="panel scan-left">
+        <div class="panel-head"><h3>验证状态</h3><span class="test-result" id="ctState">待验证</span></div>
+        <div class="hint" id="ctErrWindow">误差窗口 [--, --] dB</div>
+        <div class="btn-row">
+          <button class="btn primary" id="btnCtStart" title="用已有校准结果手动复测（不受 ini Enable 限制）">▶ 开始验证</button>
+          <button class="btn" id="btnCtPause" disabled>⏸ 暂停</button>
+          <button class="btn danger" id="btnCtStop" disabled>■ 终止</button>
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-bar"><div class="progress-fill" id="ctProgressFill" style="width:0%"></div></div>
+          <div class="progress-text" id="ctProgressText">本轮暂无数据</div>
+        </div>
+        <div class="hint" id="ctRounds"></div>
+        <div class="hint">流程（功率指令方式，与原厂工具同口径）：校准完成并复位模组后自动开始（ini [CalibTest] Enable=1，界面自动切到本页）→
+          每点 SetFixFreq(0x5B) 锁频（FCC）→ 0x0113 天线通道（[CalibTest] AntChannel）→ 0x0114 功率 dBm×10（走模组 OEM 功率表）→
+          0x17 开场 → 等待 → 测量 → 0x18 关场，按 [CalibTest] 误差窗口判定（原始功率点，不叠加基线偏移 K）。
+          CalibAgain=1 时对失败点分级重校准并固化 OEM（|误差|≤M 仅微调 FIR，>M 完整重校准）→ 复位后进入下一轮，仅复验重校准的失败点（已通过点不重复验证，节省时间），最多 CalibCountMax 轮。
+          也可用上方按钮手动 开始 / 暂停 / 终止 验证；验证正常完成后「报告」页输出功率审查报告，未验证/被终止时输出校准结果报告。</div>
+        <div class="table-wrap" style="margin-top:10px; max-height:420px; overflow:auto;">
+          <table class="data-table" id="calibTestTable">
+            <thead><tr><th>#</th><th>频率 (MHz)</th><th>目标 (dBm)</th><th>实测 (dBm)</th><th>误差 (dB)</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="panel scan-right">
+        <div class="panel-head"><h3>验证曲线：目标功率 vs 实测功率</h3></div>
+        <div class="hint" style="margin:0 0 6px 2px">虚线 = 目标功率线（y=x）；实线 = 本次验证实测功率；点线 = [CalibTest] 误差上下限带；红圈 = 验证失败点。理想情况下实际功率线应紧贴目标线。</div>
+        <div id="calibTestChart" style="width:100%; height:470px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 功率扫描 ======================= -->
+  <section class="tab-page" id="tab-scan">
+    <div class="scan-layout">
+      <div class="panel scan-left">
+        <div class="panel-head"><h3>扫描参数</h3><span class="test-result" id="scanState">就绪</span></div>
+        <div class="form-grid">
+          <div class="field"><label>扫描频率 (MHz)</label><input type="number" id="scanFreq" value="915.25" step="0.125"></div>
+          <div class="field"><label>功率上限 (dBm)</label><input type="number" id="scanPwrMax" value="30" step="0.5"></div>
+          <div class="field"><label>功率下限 (dBm)</label><input type="number" id="scanPwrMin" value="15" step="0.5"></div>
+          <div class="field"><label>步进 (dB)</label><select id="scanStep"><option value="1">1 dB</option><option value="0.5">0.5 dB</option><option value="2">2 dB</option></select></div>
+        </div>
+        <div class="btn-row">
+          <button class="btn primary" id="btnScanStart">▶ 开始扫描</button>
+          <button class="btn warn" id="btnScanStop">■ 停止</button>
+          <button class="btn" id="btnScanExport">导出 CSV</button>
+        </div>
+        <div class="hint">从上限到下限逐档测量：每档按两阶段算法递进寄存器组合（写寄存器→开场→等待→测量→关场，与校准时序一致），表格/图表展示「设定功率 ↔ 实际输出」对应关系；同时学习 RES 实测斜率。</div>
+        <div class="table-wrap" style="margin-top:10px; max-height:340px; overflow:auto;">
+          <table class="data-table" id="scanTable">
+            <thead>
+              <tr><th>#</th><th>设定 (dBm)</th><th>实测 (dBm)</th><th>误差 (dB)</th><th>RES</th><th>LPF</th><th>SCDAC</th><th>FIR</th></tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="panel scan-right">
+        <div class="panel-head"><h3>功率对应关系</h3></div>
+        <div id="scanChart" style="width:100%; height:480px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 功率遍历 ======================= -->
+  <section class="tab-page" id="tab-sweep">
+    <div class="scan-layout">
+      <div class="panel scan-left">
+        <div class="panel-head"><h3>遍历参数</h3><span class="test-result" id="sweepState">就绪</span></div>
+        <div class="form-grid">
+          <div class="field"><label>遍历频率 (MHz)</label><input type="number" id="sweepFreq" value="915.25" step="0.125"></div>
+          <div class="field"><label>每点测量次数 (取中值)</label><input type="number" id="sweepMeasureCnt" value="1" min="1" max="9"></div>
+          <div class="field"><label>开场→读数延时 (ms)</label><input type="number" id="sweepSettleMs" value="100" min="0" step="10"><span class="field-hint">设定寄存器并开场(CW)后，到读取功率计值的等待时间（等场稳定/功率计就绪）；默认沿用 [Calibration] CwSettleMs</span></div>
+          <div class="field"><label>FIR 起始 (0x0D44, 0x__十六进制)</label><input type="text" id="sweepFirMin" value="0x20"></div>
+          <div class="field"><label>FIR 终止 (0x0D44)</label><input type="text" id="sweepFirMax" value="0x60"></div>
+          <div class="field"><label>FIR 步进 (十进制)</label><input type="number" id="sweepFirStep" value="2" min="1" max="64"></div>
+          <div class="field"><label class="checkbox"><input type="checkbox" id="sweepPwrHighEn"> 功率上限 (dBm)</label>
+            <input type="number" id="sweepPwrHigh" value="33" step="0.5" disabled>
+            <span class="field-hint">启用后：组合首个 FIR 码实测 > 上限 → 整组跳过；中途实测 > 上限 → 截断该组剩余 FIR 码</span></div>
+          <div class="field"><label class="checkbox"><input type="checkbox" id="sweepPwrLowEn"> 功率下限 (dBm)</label>
+            <input type="number" id="sweepPwrLow" value="15" step="0.5" disabled>
+            <span class="field-hint">启用后：首码 < 下限 → 按 FIR 斜率搜入界码（≤3 次试探，最大码终审），仍低于下限才整组跳过</span></div>
+          <div class="field"><label>SCDAC 档 (空=全部 0~3)</label><input type="text" id="sweepScdac" placeholder="如 2,3"></div>
+          <div class="field"><label>LPF 档 (空=全部 0~3)</label><input type="text" id="sweepLpf" placeholder="如 3"></div>
+          <div class="field"><label>RES 档 (空=全部 0~15)</label><input type="text" id="sweepRes" placeholder="如 0,1,2,3"></div>
+          <div class="field"><label>点间冷却 (ms)</label><input type="number" id="sweepInterval" value="100" min="0" step="50"></div>
+        </div>
+        <div class="btn-row">
+          <button class="btn primary" id="btnSweepStart">▶ 开始遍历（断点续测）</button>
+          <button class="btn" id="btnSweepPause" disabled>⏸ 暂停</button>
+          <button class="btn warn" id="btnSweepStop" disabled>■ 停止</button>
+        </div>
+        <div class="hint" id="sweepPreview">将遍历：—</div>
+        <div class="hint">每点时序：写寄存器(0x0C46→0x0C45→0x0C44→0x0D44，关场态) → 开场 CW → 等待「开场→读数延时」 → 读功率计 → 关场 → 点间冷却。开始遍历时参数（含延时）持久化到 ini [Sweep]。</div>
+        <div class="btn-row">
+          <button class="btn" id="btnSweepImport">导入 CSV</button>
+          <button class="btn" id="btnSweepExport">导出 CSV</button>
+          <button class="btn ghost" id="btnSweepFresh" title="清空参考表后从零遍历">↻ 清空重测</button>
+          <button class="btn ghost" id="btnSweepReload" title="从磁盘重新加载参考表 CSV">⟳ 重新加载</button>
+          <input type="file" id="sweepFile" accept=".csv,text/csv" style="display:none">
+        </div>
+        <div class="progress-wrap">
+          <div class="progress-bar"><div class="progress-fill" id="sweepProgressFill" style="width:0%"></div></div>
+          <div class="progress-text" id="sweepProgressText">未开始</div>
+        </div>
+        <div class="hint" id="sweepTableInfo">参考表：未加载</div>
+        <div class="table-wrap" style="margin-top:10px; max-height:260px; overflow:auto;">
+          <table class="data-table" id="sweepTable">
+            <thead><tr><th>#</th><th>SCDAC</th><th>LPF</th><th>RES</th><th>FIR</th><th>实测 (dBm)</th></tr></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="panel scan-right">
+        <div class="panel-head"><h3>寄存器组合 → 输出功率（散点）</h3>
+          <div class="sweep-filters">
+            <label>SCDAC <select id="sweepFilterScdac"></select></label>
+            <label>LPF <select id="sweepFilterLpf"></select></label>
+            <label>RES <select id="sweepFilterRes"></select></label>
+            <button class="btn sm ghost" id="sweepZoomReset" title="恢复横纵轴默认全量显示">⟲ 默认缩放</button>
+          </div>
+        </div>
+        <div class="hint" style="margin:0 0 6px 2px">横轴 = FIR 数字增益码（0x0D44 bit[6:0]），纵轴 = 实测输出功率（含线损补偿）；颜色 = RES 衰减档。同一颜色曲线族中，每个点对应一个 (SCDAC, LPF) 模拟组合，可直观看出各寄存器对功率的影响幅度。</div>
+        <div id="sweepChart" style="width:100%; height:470px;"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======================= 配置 ======================= -->
+  <section class="tab-page" id="tab-config">
+    <div class="config-grid">
+      <div class="field span2 config-grid" style="grid-column: 1 / -1; margin: 0 0 4px 0;">
+        <span class="test-result warn" id="cfgIniState">读取配置中…</span>
+        <input type="file" id="cfgIniFile" accept=".ini,.txt,text/plain" style="display:none">
+        <button class="btn sm" id="btnImportIni" title="手动选择一个 ini 文件导入到程序目录（兜底：自动检测失效时用）">📥 导入 ini 文件</button>
+      </div>
+
+      <fieldset class="panel config-group">
+        <legend>① 校准参数 [Calibration]</legend>
+        <div class="form-grid">
+          <div class="field span2" data-tip="校准频率点（MHz），多个用分号 ; 分隔，范围 840~960。每个频点下按功率档全量校准：点数×档数 = 总校准点数。">
+            <label>频率点列表（MHz，多个用分号分隔）</label>
+            <input type="text" id="cfgFreqPoints" value="915.25;920.625;924.375" placeholder="915.25;920.625">
+          </div>
+          <div class="field" data-tip="校准起始功率档（整数 dBm，0~36）。也是功率范围校验下界。">
+            <label>功率下限 (dBm)</label><input type="number" id="cfgPwrMin" value="0" min="0" max="36" step="1">
+          </div>
+          <div class="field" data-tip="校准终止功率档（整数 dBm，0~36）。UHF 读写器典型最大 30~33。步进固定 1 dB 整数档，与 OEM 档位对齐。">
+            <label>功率上限 (dBm)</label><input type="number" id="cfgPwrMax" value="36" min="0" max="36" step="1">
+          </div>
+          <div class="field" data-tip="基线偏移 K：校准逼近目标 = 功率档位 + K（正=整体上浮，负=整体下降）。OEM 固化档位与功率验证不叠加 K——设非 0 后请相应调整「校准验证」的误差窗口。">
+            <label>基线偏移 K (dB)</label><input type="number" id="cfgPowerOffset" value="0" min="-10" max="10" step="0.1">
+          </div>
+          <div class="field" data-tip="误差带 [下限, 上限]：实测 − (目标+K) 落入带内即该档合格。上下限可不对称，仅要求 上限 &gt; 下限。">
+            <label>误差上限 (dB)</label><input type="number" id="cfgErrMax" value="0.5" min="-10" max="10" step="0.1">
+          </div>
+          <div class="field" data-tip="误差下限。可设 ≥0（如下限 0 / 上限 +0.5）表示期望发射功率偏高；默认 -0.5/+0.5 对称带。">
+            <label>误差下限 (dB)</label><input type="number" id="cfgErrMin" value="-0.5" min="-10" max="10" step="0.1">
+          </div>
+          <div class="field" data-tip="每次 CW 开场到读数的等待（场建立/仪表就绪）。过短读数偏低或不稳；验证流程沿用此值。">
+            <label>CW 开场后等待 (ms)</label><input type="number" id="cfgCwSettleMs" value="100" min="0" max="5000" step="10">
+          </div>
+          <div class="field" data-tip="每个功率点关场后的散热等待。大功率段按「大功率冷却阈值/倍率」自动加倍。">
+            <label>冷却时间 (ms)</label><input type="number" id="cfgCoolDownMs" value="100" min="0" max="10000" step="10">
+          </div>
+          <div class="field" data-tip="单档校准闭环（写寄存器→测→修正）的最多轮数，1~20。达不到误差带时取全程最接近组合并判失败。">
+            <label>最大迭代次数</label><input type="number" id="cfgMaxIter" value="6" min="1" max="20" step="1">
+          </div>
+          <div class="field" data-tip="校准锚点实测功率与标定参考功率偏差超过 ±该值（绝对值 dB）判定发射异常并终止校准。参考来自遍历表时硬性终止；来自 ini 种子时仅告警。建议 5，可配 1~10。">
+            <label>锚点功率容差 (dB)</label><input type="number" id="cfgSeedTol" value="5" min="0.5" max="20" step="0.5">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="panel config-group">
+        <legend>② 表驱动校准算法</legend>
+        <div class="form-grid">
+          <div class="field" data-tip="TX_FIR(0x0D44) 搜索中心码（0x00~0x7F 十六进制）。0x44 为相位噪声最优工作点，一般不改。">
+            <label>FIR 搜索中心 (0x__)</label><input type="text" id="cfgFirCenter" value="0x44" placeholder="0x44">
+          </div>
+          <div class="field" data-tip="FIR 搜索孔径半径 K：选档与精调孔径 = 中心±K，K=16 时 FIR 可调约 ±0.5 dB。半跨度必须盖住「表格残差+漂移+噪声」，偏差大时放大到 24~32。">
+            <label>FIR 搜索半径 K (码)</label><input type="number" id="cfgFirRadius" value="16" min="1" max="63" step="1">
+          </div>
+          <div class="field" data-tip="查表初值未入误差带时，按表局部斜率插值微调 FIR 的最大轮数（每轮 1 写 1 测）。">
+            <label>FIR 插值精调轮数</label><input type="number" id="cfgFirFineRounds" value="3" min="0" max="9" step="1">
+          </div>
+          <div class="field" data-tip="FIR 窗口盖不住残差时，允许再从参考表换几个模拟档（SCDAC/LPF/RES）继续搜索；0 = 不换档。">
+            <label>换档重试次数</label><input type="number" id="cfgGearTries" value="4" min="0" max="10" step="1">
+          </div>
+          <div class="field" data-tip="每频点用低/高功率各实测 1 点，拟合参考表偏移直线 Δ(P)=a+b·P，吸收批次/频点/温度系统偏差。推荐开启。">
+            <label class="checkbox"><input type="checkbox" id="cfgAnchorEnable" checked> 每频点表锚定</label>
+          </div>
+          <div class="field" data-tip="表补偿实时修正：校准中每次实测后，把「实测 − 表预测」残差按 0.5 系数实时并入锚定偏移（|残差|&gt;2dB 不采纳，钳位 ±6dB），加速下一点查表逼近。推荐开启。">
+            <label class="checkbox"><input type="checkbox" id="cfgRtCompEnable" checked> 表补偿实时修正</label>
+          </div>
+          <div class="field" data-tip="高低两点锚定偏差之差超过该值告警——说明参考表与本板功率响应「形状」不符（表可能来自其他批次/频点）。">
+            <label>锚定形状告警 (dB)</label><input type="number" id="cfgAnchorWarn" value="0.5" min="0.05" max="5" step="0.05">
+          </div>
+          <div class="field" data-tip="实测功率 ≥ 该值（dBm）的测量循环，冷却时间加倍（防大功率掉落）；0 = 不区分。">
+            <label>大功率冷却阈值 (dBm)</label><input type="number" id="cfgHighPwrDbm" value="30" min="0" max="36" step="1">
+          </div>
+          <div class="field" data-tip="阈值以上的冷却时间 = 冷却时间 × 该倍率。">
+            <label>大功率冷却倍率</label><input type="number" id="cfgHighPwrFactor" value="2" min="1" max="5" step="0.5">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="panel config-group">
+        <legend>③ 校准提速</legend>
+        <div class="form-grid">
+          <div class="field" data-tip="跨模块种子表：每次校准把「每目标达标」的寄存器组合存入种子表 CSV，下次校准（同批次其它板/下次运行）以此为每点起测组合——仍会实测确认，不达标照常查表/插值/换档。通常每点 1~2 次测量即达标，实测可省一半以上时间。">
+            <label class="checkbox"><input type="checkbox" id="cfgSeedTableEnable" checked> 启用种子表（跨模块提速）</label>
+          </div>
+          <div class="field" data-tip="增量写寄存器：只写发生变化的寄存器，省串口往返（约 3%）。⚠ 若模组在开场/关场时会自行改动寄存器，开启后有漏写风险，请实测确认无副作用后再启用。">
+            <label class="checkbox"><input type="checkbox" id="cfgDeltaRegWrite"> 增量写寄存器（默认关闭最稳）</label>
+          </div>
+          <div class="field span2" data-tip="种子表 CSV 路径；留空 = exe 旁 FM13RD1618CalibSeed.csv。换产品/换批次时删除该文件即可（不影响正确性）。">
+            <label>种子表路径（留空 = exe 旁 FM13RD1618CalibSeed.csv）</label>
+            <input type="text" id="cfgSeedTablePath" value="" placeholder="留空 = exe 旁 FM13RD1618CalibSeed.csv">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="panel config-group">
+        <legend>④ 基准种子与安全基底</legend>
+        <div class="form-grid">
+          <div class="field" data-tip="标定种子 SCDAC 档位码（0x0C44 bit[9:8]）。校准启动时下发种子并实测锚点功率。由手动调试页「存为标定值」自动维护，一般无需手改。">
+            <label>种子 SCDAC 档位</label><select id="cfgSeedSCDAC"></select>
+          </div>
+          <div class="field" data-tip="标定种子 LPF 档位码（0x0C45 bit[5:4]）。">
+            <label>种子 LPF 档位</label><select id="cfgSeedLPF"></select>
+          </div>
+          <div class="field" data-tip="标定种子 RES 衰减档（0x0C46 bit[7:4]，每档 -2dB）。">
+            <label>种子 RES ATT 档</label><select id="cfgSeedRES"></select>
+          </div>
+          <div class="field" data-tip="标定种子 TX_FIR 值（0x0D44 控制位，0x00~0x7F），推荐 0x44。">
+            <label>种子 TX_FIR (0x__)</label><input type="text" id="cfgSeedFIR" value="0x44" placeholder="0x44">
+          </div>
+          <div class="field" data-tip="种子保存时的锁频频率与参考功率——由手动调试页「存为标定值」自动写入，此处只读展示；0 = 未保存（锚点用第一频点、跳过发射校验）。">
+            <label>种子锁频 / 参考功率（只读）</label>
+            <div class="input-group"><input type="text" id="cfgSeedInfo" value="--" readonly tabindex="-1"></div>
+          </div>
+          <div class="field" data-tip="4 个功率寄存器的「安全基底」完整 32bit 值（手动调试「恢复寄存器基底」用，仅取非控制位还原）。默认取自本模块实测基底；换模块后如发现 PA 不输出可更新。">
+            <label>安全基底 0x0C44 (0x________)</label><input type="text" id="cfgRestoreC44" value="0x00000141" placeholder="0x00000141">
+          </div>
+          <div class="field" data-tip="安全基底 0x0C45 完整 32bit 值。">
+            <label>安全基底 0x0C45</label><input type="text" id="cfgRestoreC45" value="0x00000065">
+          </div>
+          <div class="field" data-tip="安全基底 0x0C46 完整 32bit 值。">
+            <label>安全基底 0x0C46</label><input type="text" id="cfgRestoreC46" value="0x00000030">
+          </div>
+          <div class="field" data-tip="安全基底 0x0D44 完整 32bit 值。">
+            <label>安全基底 0x0D44</label><input type="text" id="cfgRestoreD44" value="0x00000044">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="panel config-group">
+        <legend>⑤ UHF 读写器（串口）</legend>
+        <div class="form-grid">
+          <div class="field span2" data-tip="读写器串口号与波特率须与模组固件一致（典型 115200）。测试 = 发送单字节 0x10，收到 0x10 即通信正常。">
+            <label>串口号</label>
+            <div class="input-group"><select id="cfgReaderCom"></select><button class="btn sm" id="btnRefreshComs">刷新</button><button class="btn sm primary" id="btnTestReaderCfg">测试</button><span class="test-result" id="testReaderCfgResult"></span></div>
+          </div>
+          <div class="field" data-tip="读写器波特率：115200 / 230400 / 460800，必须与固件一致。">
+            <label>波特率</label>
+            <select id="cfgReaderBaud">
+              <option selected>115200</option><option>230400</option><option>460800</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="panel config-group">
+        <legend>⑥ 功率计 [Meter]</legend>
+        <div class="form-grid">
+          <div class="field span2" data-tip="功率计总开关。关闭后不搜索/不连接功率计并屏蔽所有取功率操作（读写器锁频/寄存器/开场不受影响）；校准与功率核验都需要功率计，须开启。">
+            <label class="checkbox"><input type="checkbox" id="cfgMeterEnable" checked> 启用功率计</label>
+          </div>
+          <div class="field" data-tip="仪器类型。均通过 USB/VISA 或 LAN 连接；修改后需重启程序生效。未识别的类型按 N1911A 处理。">
+            <label>类型（重启程序生效）</label>
+            <select id="cfgMeterType">
+              <option value="N1911A" selected>N1911A 功率计 (Keysight USB/VISA)</option>
+              <option value="N9000A">N9000A 频谱仪 (X 系列)</option>
+              <option value="N9030B">N9030B 频谱仪 (X 系列)</option>
+              <option value="XSA815">OWON 频谱仪 (XSA805~825 / NSA 系列)</option>
+              <option value="Sim">模拟器（开发调试）</option>
+            </select>
+          </div>
+          <div class="field" data-tip="读数 = 功率计实测 + 本值（电缆/接头损耗为正值，典型 20~30 dB）。口径务必与工装实际接线一致，否则全部读数整体偏差。">
+            <label>线损补偿 (dB)</label><input type="number" id="cfgLineLoss" value="20" min="-40" max="60" step="0.1">
+          </div>
+          <div class="field span2" data-tip="仪器 VISA 地址（USB 示例 USB0::0x0957::…）；留空启动时自动发现。LAN 直连（推荐，不依赖 VISA 驱动）填 TCP:仪器IP:端口，如 TCP:192.168.40.86:1015——适合 VISA 环境异常（VI_ERROR_NCIC）的工装，插网线即用。">
+            <label>VISA / LAN 地址</label>
+            <div class="input-group">
+              <input type="text" id="cfgVisaAddr" value="" placeholder="留空自动发现；LAN 直连填 TCP:IP:端口">
+              <button class="btn sm" id="btnDiscoverMeter">发现设备</button>
+            </div>
+            <div class="meter-discover" id="meterDiscoverBox"></div>
+          </div>
+          <div class="field" data-tip="读数期间冻结迹线（仅 NSA/XSA 频谱仪生效）：读 Marker 峰值前把迹线切 VIEW（数据保持、读数稳定），读完自动切回 WRIT 刷新。">
+            <label class="checkbox"><input type="checkbox" id="cfgViewMode" checked> 频谱仪读数冻结迹线</label>
+          </div>
+          <div class="field span2" data-tip="按当前配置连接功率计并查询 *IDN？测试成功即自动置位连接标志。">
+            <label>通信测试</label>
+            <div class="input-group">
+              <button class="btn sm primary" id="btnTestMeterCfg">测试功率计</button>
+              <span class="test-result" id="testMeterCfgResult"></span>
+            </div>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="panel config-group">
+        <legend>⑦ 频谱仪参数（仅 NSA/XSA 系列）</legend>
+        <div class="form-grid">
+          <div class="field" data-tip="测量频段宽度（Hz），需覆盖校准频率点（如 915.25 MHz 附近 1 MHz）。N9000A/N9030B 固定 Span 1MHz，此值仅 OWON 系使用。">
+            <label>扫宽 Span (Hz)</label><input type="number" id="cfgSaSpan" value="1000000" min="100" step="1000">
+          </div>
+          <div class="field" data-tip="分辨率带宽 (Hz)，越小本底噪声越低、扫描越慢；0 = 仪器自动。X 系列固定 5kHz。">
+            <label>分辨率带宽 RBW (Hz)</label><input type="number" id="cfgSaRbw" value="30000" min="0" step="1000">
+          </div>
+          <div class="field" data-tip="输入衰减自动（默认开）。手动衰减时注意大信号不过载。">
+            <label class="checkbox"><input type="checkbox" id="cfgSaAttAuto" checked> 输入衰减自动</label>
+          </div>
+          <div class="field" data-tip="参考电平 (dBm)：建议略高于「最大功率 + 线损」（如 33dBm 输出 + 线损 20 → 参考电平 4~14）。留空/0 = 35 − 线损。">
+            <label>参考电平 (dBm)</label><input type="number" id="cfgSaRlev" value="4" min="-60" max="50" step="0.5">
+          </div>
+          <div class="field" data-tip="幅度刻度/格 (dB)：:DISPlay:WINdow:TRACe:Y:PDIVision（NSA1036P 与 N9000A/N9030B 同语法）。默认 5；0 = 不下发保持仪器当前刻度。">
+            <label>幅度刻度/格 (dB)</label><input type="number" id="cfgSaScale" value="5" min="0" max="20" step="1">
+          </div>
+          <div class="field span2"><span class="field-hint">连接成功后程序按上述参数自动配置频谱仪并逐项回读验证（协议日志可查）；峰值频标 = 开启 + 连续峰值搜索 + 单次找峰后读功率</span></div>
+        </div>
+      </fieldset>
+
+      <fieldset class="panel config-group">
+        <legend>⑧ 校准验证（功率核验）[CalibTest]</legend>
+        <div class="form-grid">
+          <div class="field" data-tip="校准完成后自动执行功率核验：复位模组 → 功率指令方式（走模组 OEM 表）逐点复测并按下方误差窗口判定，界面自动切到「校准验证」页实时绘图。">
+            <label class="checkbox"><input type="checkbox" id="cfgCtEnable" checked> 校准完成后自动验证</label>
+          </div>
+          <div class="field" data-tip="对验证失败的功率点自动重新校准（分级：M 内仅微调 FIR，超 M 完整重校准）并固化 OEM，然后复位模组复验。务必拼写 true/1——拼错会在启动日志出现「⚠ 配置告警」。">
+            <label class="checkbox"><input type="checkbox" id="cfgCtAgain"> 失败点自动重校准</label>
+          </div>
+          <div class="field" data-tip="重校准最大轮次（每轮后复位模组，下一轮仅复验重校准的点，已通过点不重复验证）。">
+            <label>重校准最大轮次</label><input type="number" id="cfgCtCountMax" value="3" min="1" max="9" step="1">
+          </div>
+          <div class="field" data-tip="验证误差上限（独立于校准误差带）。验证按原始功率档评价，不叠加基线偏移 K。">
+            <label>验证误差上限 (dB)</label><input type="number" id="cfgCtErrMax" value="0.7" min="-10" max="10" step="0.1">
+          </div>
+          <div class="field" data-tip="验证误差下限（独立于校准误差带）。">
+            <label>验证误差下限 (dB)</label><input type="number" id="cfgCtErrMin" value="-0.1" min="-10" max="10" step="0.1">
+          </div>
+          <div class="field" data-tip="每轮重校准后复位模组并等待该时间（ms，≥300）再进入下一轮验证，使新 OEM 表生效。">
+            <label>重校准后复位等待 (ms)</label><input type="number" id="cfgCtResetWait" value="1500" min="300" max="30000" step="100">
+          </div>
+          <div class="field" data-tip="重校准误差容忍度 M (dB)：|验证误差| ≤ M 且未入带 → 保持该档 SCDAC/LPF/RES 仅微调 FIR；&gt; M 或微调未收敛 → 完整重校准。M 需大于验证误差带半宽，默认 1.5。">
+            <label>重校准容忍度 M (dB)</label><input type="number" id="cfgCtTolM" value="1.5" min="0.1" max="10" step="0.1">
+          </div>
+          <div class="field" data-tip="功率指令验证的天线通道（HOST 0x0113，0~15，默认 0=通道0）。按模组天线实际接线选择。">
+            <label>验证天线通道</label>
+            <select id="cfgCtAnt"></select>
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="panel config-group">
+        <legend>⑨ 增益模型（旧算法 / 模拟器用）</legend>
+        <div class="form-grid">
+          <div class="field span2" data-tip="⚠ 本组仅供「旧两阶段兜底算法」与模拟器模型使用；表驱动校准主流程（查表选档 + FIR 夹逼插值）不依赖这些增益表，修改不影响主流程。格式：档位码:衰减值，逗号分隔。">
+            <label>SCDAC 增益表（档位码:衰减dB）</label><input type="text" id="cfgGainSCDAC" value="00:-20,01:-10.5,10:-6.0,11:-3.1">
+          </div>
+          <div class="field" data-tip="LPF 增益表（档位码:增益 dB）。仅旧算法/模拟器使用。">
+            <label>LPF 增益表</label><input type="text" id="cfgGainLPF" value="00:-18,01:-12,10:-6,11:0">
+          </div>
+          <div class="field" data-tip="RES 每档衰减量 (dB/档) 名义值；实际斜率由实测自适应学习。">
+            <label>RES ATT 步进 (dB/档)</label><input type="number" id="cfgGainRESStep" value="2" min="0.5" max="10" step="0.5">
+          </div>
+          <div class="field" data-tip="TX_FIR 推荐默认值（校准推算初值，0x00~0x7F）。">
+            <label>TX_FIR 推荐值</label><input type="text" id="cfgFIRDefault" value="0x44">
+          </div>
+          <div class="field" data-tip="TX_FIR 调节窗口下限（0x00~0x7F 十六进制）。旧两阶段算法与功率扫描使用；表驱动主流程用「FIR 搜索中心/半径」。">
+            <label>TX_FIR 窗口下限 (0x__)</label><input type="text" id="cfgFirMin" value="0x20">
+          </div>
+          <div class="field" data-tip="TX_FIR 调节窗口上限（须大于下限且 ≤0x7F）。残差在窗口内只调 FIR；超出则换模拟档拉回。">
+            <label>TX_FIR 窗口上限 (0x__)</label><input type="text" id="cfgFirMax" value="0x60">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="panel config-group">
+        <legend>⑩ OEM 结果固化</legend>
+        <div class="form-grid">
+          <div class="field" data-tip="逐点固化校准结果到模组 OEM/FLASH（复位后生效）。⚠ 关闭后校准结果仅本会话有效，且功率核验走模组旧表（程序会显著告警）。">
+            <label class="checkbox"><input type="checkbox" id="cfgOEMSave" checked> 保存校准结果到 OEM</label>
+          </div>
+          <div class="field" data-tip="OEM 存储区首档(0dBm)基地址（0x 十六进制）。地址 = 基地址 + dBm × 步进。">
+            <label>基地址 (0x____)</label><input type="text" id="cfgOEMBase" value="0x1076">
+          </div>
+          <div class="field" data-tip="相邻功率档的地址间隔（字节），一般 = 4（每档 4 个 32bit 寄存器）。">
+            <label>每档地址步进 (字节)</label><input type="number" id="cfgOEMStep" value="4" min="1" max="64" step="1">
+          </div>
+          <div class="field span2" data-tip="每档 4 个字段的写入顺序（寄存器地址，逗号分隔）：0x0C44=SCDAC 0x0D44=TX_FIR 0x0C46=RES 0x0C45=LPF。须与模组 OEM 表格式一致，改错会写坏校准区！">
+            <label>字段顺序（寄存器地址，逗号分隔）</label><input type="text" id="cfgOEMFields" value="0x0C44,0x0D44,0x0C46,0x0C45">
+          </div>
+        </div>
+      </fieldset>
+
+      <fieldset class="panel config-group">
+        <legend>⑪ 界面 [Simple] [UI]</legend>
+        <div class="form-grid">
+          <div class="field" data-tip="启动即进入极简模式（产线操作员界面：隐藏寄存器/单步/频点选择，大按钮 + 空格键启动，结果大字 PASS/FAIL）。">
+            <label class="checkbox"><input type="checkbox" id="cfgSimpleMode"> 极简模式（启动即进入）</label>
+          </div>
+          <div class="field" data-tip="显示「功率扫描」页签（手动逐档探索用）。产线一般隐藏。">
+            <label class="checkbox"><input type="checkbox" id="cfgShowScanTab"> 显示「功率扫描」页签</label>
+          </div>
+        </div>
+      </fieldset>
+    </div>
+
+    <div class="config-actions">
+      <button class="btn primary" id="btnConfigSave">💾 保存到 ini</button>
+      <button class="btn" id="btnConfigReset">恢复默认</button>
+      <span class="hint">表单变更即时生效（防抖 0.3s）；「保存到 ini」额外持久化。鼠标悬停/聚焦任意配置项可查看说明。</span>
+      <span class="config-msg" id="configMsg"></span>
+    </div>
+  </section>
+
+  <!-- ======================= 协议日志 ======================= -->
+  <section class="tab-page" id="tab-log">
+    <div class="panel log-panel">
+      <div class="log-toolbar">
+        <select id="logChannel">
+          <option value="all">全部通道</option>
+          <option value="reader">读写器</option>
+          <option value="meter">功率计</option>
+        </select>
+        <select id="logDir">
+          <option value="all">全部方向</option>
+          <option value="tx">TX 发送</option>
+          <option value="rx">RX 接收</option>
+        </select>
+        <input type="text" id="logSearch" placeholder="搜索 hex / 关键字…">
+        <button class="btn sm" id="btnLogPause">⏸ 暂停</button>
+        <button class="btn sm" id="btnLogClear">清空</button>
+        <label class="checkbox"><input type="checkbox" id="logAutoScroll" checked> 自动滚动</label>
+      </div>
+      <div class="table-wrap log-table-wrap">
+        <table class="data-table log-table" id="logTable">
+          <thead>
+            <tr><th>#</th><th>时间</th><th>通道</th><th>方向</th><th>HEX 数据</th><th>解析</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+      <div class="log-stats" id="logStats">--</div>
+    </div>
+  </section>
+
+  <!-- ======================= 报告 ======================= -->
+  <section class="tab-page" id="tab-report">
+    <div class="report-head">
+      <div class="panel report-verdict" id="reportVerdict">
+        <div class="verdict-label">整体结论</div>
+        <div class="verdict-value">--</div>
+        <div class="verdict-mode" id="reportMode" style="margin-top:6px">--</div>
+      </div>
+      <div class="panel report-stats" id="reportStats">
+        <div class="stat-card"><div class="stat-label">测试点数</div><div class="stat-value" id="stTotal">--</div></div>
+        <div class="stat-card"><div class="stat-label">通过</div><div class="stat-value ok" id="stPass">--</div></div>
+        <div class="stat-card"><div class="stat-label">失败</div><div class="stat-value fail" id="stFail">--</div></div>
+        <div class="stat-card"><div class="stat-label">平均误差</div><div class="stat-value" id="stAvg">--</div></div>
+        <div class="stat-card"><div class="stat-label">最大误差</div><div class="stat-value" id="stMax">--</div></div>
+        <div class="stat-card"><div class="stat-label">标准差</div><div class="stat-value" id="stStd">--</div></div>
+      </div>
+    </div>
+
+    <div class="report-charts">
+      <div class="panel">
+        <div class="panel-head"><h3>校准结果（每功率点误差）</h3><span class="hint-sm">悬停柱条显示该点 4 个寄存器值</span></div>
+        <div class="chart" id="chartCalibBars"></div>
+      </div>
+      <div class="panel">
+        <div class="panel-head"><h3>寄存器收敛轨迹（基准点推算）</h3></div>
+        <div class="chart" id="chartConvergence"></div>
+      </div>
+    </div>
+
+    <div class="panel report-over">
+      <div class="panel-head"><h3>超差功率点明细</h3>
+        <span>
+          <button class="btn sm" id="btnReportCsv">导出 CSV</button>
+          <button class="btn sm" id="btnReportJson">导出 JSON</button>
+        </span>
+      </div>
+      <div class="table-wrap">
+        <table class="data-table" id="overListTable">
+          <thead><tr><th>频率 (MHz)</th><th>目标 (dBm)</th><th>实测 (dBm)</th><th>误差 (dB)</th><th>SCDAC</th><th>LPF</th><th>RES ATT</th><th>TX_FIR</th></tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="panel report-oem">
+      <div class="panel-head"><h3>OEM 校准数据（0x1076 起，每档 4 个 U32：0x0C44/0x0D44/0x0C46/0x0C45）</h3>
+        <span>
+          <button class="btn sm" id="btnOemRead">⇩ 读取 OEM 校准数据</button>
+          <button class="btn sm primary" id="btnOemWrite">⇧ 回写修改后的值</button>
+        </span>
+      </div>
+      <div class="hint">读取后可在表格中直接修改寄存器值（十六进制），再点击「回写」写回读写器 OEM 区。</div>
+      <div class="table-wrap oem-table-wrap">
+        <table class="data-table" id="oemTable">
+          <thead><tr><th>功率档 (dBm)</th><th>OEM 地址</th><th>0x0C44 SCDAC</th><th>0x0D44 TX_FIR</th><th>0x0C46 RES ATT</th><th>0x0C45 LPF</th></tr></thead>
+          <tbody><tr><td colspan="6" class="dim" style="text-align:center;padding:14px">尚未读取，点击「读取 OEM 校准数据」</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ======================= 状态栏 ======================= -->
+<footer class="statusbar">
+  <span class="status-dot" id="statusDot"></span>
+  <span id="statusText">就绪 — 请点击「开始校准」或进入「手动调试」</span>
+  <span class="status-right" id="statusRight">FM8418 新协议 · Mock 预览模式</span>
+</footer>
+
+<div class="toast-wrap" id="toastWrap"></div>
+
+<!-- 校准完成弹窗 -->
+<div class="modal-mask" id="calibModal" hidden>
+  <div class="modal">
+    <div class="modal-head" id="calibModalHead">校准完成</div>
+    <div class="modal-body" id="calibModalBody"></div>
+    <div class="modal-actions">
+      <button class="btn primary" id="btnModalReport">查看报告</button>
+      <button class="btn" id="btnModalClose">知道了，继续</button>
+    </div>
+  </div>
+</div>
+
+<!-- 设备未连接警告弹窗（点「开始校准」/「开始验证」时拦截） -->
+<div class="modal-mask" id="connWarnModal" hidden>
+  <div class="modal">
+    <div class="modal-head" id="connWarnHead">⚠ 设备未连接</div>
+    <div class="modal-body" id="connWarnBody"></div>
+    <div class="modal-actions">
+      <button class="btn primary" id="btnConnWarnTest">前往通信测试</button>
+      <button class="btn" id="btnConnWarnClose">知道了</button>
+    </div>
+  </div>
+</div>
+
+<!-- 极简模式结果弹窗：大号结论 + 自适应曲线 -->
+<div class="modal-mask" id="srResultModal" hidden>
+  <div class="modal sr-result-modal">
+    <div class="sr-verdict" id="srVerdict">--</div>
+    <div class="sr-sub" id="srSub">--</div>
+    <div class="sr-chart" id="srChart"></div>
+    <div class="sr-stats" id="srStats"></div>
+    <div class="sr-modal-actions">
+      <button class="btn primary sr-big-btn" id="btnSrModalHome">继续校准<span class="sr-key">空格</span></button>
+      <button class="btn sr-big-btn" id="btnSrModalAgain">重新校准<span class="sr-key">F5</span></button>
+      <button class="btn sr-big-btn" id="btnSrModalReport">查看报告<span class="sr-key">F12</span></button>
+    </div>
+    <div class="hint" style="text-align:center">继续校准 = 回到主界面、开始下一个模组 · ESC = 关闭弹窗</div>
+  </div>
+</div>
+
+<!-- ini 缺失引导弹窗 -->
+<div class="modal-mask" id="iniModal" hidden>
+  <div class="modal">
+    <div class="modal-head" id="iniModalHead">未找到 ini 配置文件</div>
+    <div class="modal-body">
+      启动目录下未检测到 <b>FM13RD1618Calibration.ini</b>，已加载默认参数。<br>
+      建议前往「配置」选项卡填写并保存（生成 ini 文件，重启后自动加载）；<br>
+      若暂不配置，可直接使用默认参数开始校准测试。
+    </div>
+    <div class="modal-actions">
+      <button class="btn primary" id="btnIniGotoConfig">前往配置</button>
+      <button class="btn" id="btnIniUseDefault">使用默认参数继续</button>
+    </div>
+  </div>
+</div>
+
+<script src="vendor/echarts.min.js"></script>
+<script src="js/mock.js"></script>
+<script src="js/api.js"></script>
+<script src="js/charts.js"></script>
+<script src="js/config.js"></script>
+<script src="js/debug.js"></script>
+<script src="js/scan.js"></script>
+<script src="js/sweep.js"></script>
+<script src="js/calibtest.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

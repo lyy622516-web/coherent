@@ -1,0 +1,90 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <LangVersion>latest</LangVersion>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <GenerateBindingRedirectsOutputType>true</GenerateBindingRedirectsOutputType>
+    <RootNamespace>FM13RD1618CalibrationApp</RootNamespace>
+    <AssemblyName>FM13RD1618CalibrationApp</AssemblyName>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <Version>1.0.0</Version>
+    <Product>FM13RD1618 功率校准台</Product>
+    <AssemblyTitle>FM13RD1618 功率校准台</AssemblyTitle>
+    <Description>FM13RD1618 UHF 读写器发射功率校准工具（N1911A 功率计 + FM8418 新协议读写器）</Description>
+    <Copyright>2026</Copyright>
+    <!-- 单文件打包开关：dotnet publish -p:IncludeWebContent=false 时不复制 web\ 到输出目录（仅内嵌） -->
+    <IncludeWebContent Condition="'$(IncludeWebContent)' == ''">true</IncludeWebContent>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Web.WebView2" Version="1.0.4078.44" />
+    <PackageReference Include="Newtonsoft.Json" Version="13.0.3" />
+    <!-- Costura：把所有托管 DLL（含 DLL\ 下两个仪器驱动）内嵌进 exe，publish 后只剩单文件 -->
+    <PackageReference Include="Fody" Version="6.8.1" PrivateAssets="all" />
+    <PackageReference Include="Costura.Fody" Version="5.7.0" PrivateAssets="all" />
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Reference Include="AgN191x_A_05_09">
+      <HintPath>..\DLL\AgN191x_A_05_09.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Ag90x0_SA_A_17_05">
+      <HintPath>..\DLL\Ag90x0_SA_A_17_05.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+    <Reference Include="Ivi.Visa">
+      <HintPath>..\DLL\Ivi.Visa.dll</HintPath>
+      <Private>true</Private>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <Content Include="web\**\*" Condition="'$(IncludeWebContent)' == 'true'">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+
+  <!-- 原生 WebView2Loader（x64）按 Costura 约定名内嵌（costura64.*），运行时 Costura 自动解压并加载 -->
+  <ItemGroup>
+    <EmbeddedResource Include="$(NuGetPackageRoot)microsoft.web.webview2\1.0.4078.44\build\native\x64\WebView2Loader.dll">
+      <LogicalName>costura64.WebView2Loader.dll</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+
+  <!-- 内嵌 ini 模板：首次生成配置文件时保留完整中文注释（EnsureDefaultIni 提取） -->
+  <ItemGroup>
+    <EmbeddedResource Include="..\FM13RD1618CalibrationTemplate.ini" LogicalName="FM13RD1618CalibrationTemplate.ini" />
+  </ItemGroup>
+
+  <!-- 构建时把 web 前端压缩为单一内嵌资源（单文件发布时由 WebAssets 解压到 LOCALAPPDATA） -->
+  <Target Name="ZipWebAssets" BeforeTargets="PrepareForBuild">
+    <Exec Command="powershell -NoProfile -ExecutionPolicy Bypass -Command &quot;Compress-Archive -Path 'web\*' -DestinationPath 'web.zip' -Force&quot;" />
+    <ItemGroup>
+      <EmbeddedResource Include="web.zip">
+        <LogicalName>FM13RD1618CalibrationApp.web.zip</LogicalName>
+      </EmbeddedResource>
+    </ItemGroup>
+  </Target>
+
+  <Target Name="CleanWebZip" AfterTargets="Clean">
+    <Delete Files="web.zip" />
+  </Target>
+
+  <!-- WebView2Loader.dll 需位于输出根目录（net48 运行期按进程位数加载） -->
+  <Target Name="CopyWebView2Loader" AfterTargets="Build">
+    <Copy SourceFiles="$(NuGetPackageRoot)microsoft.web.webview2\1.0.4078.44\build\native\x64\WebView2Loader.dll"
+          DestinationFolder="$(OutDir)"
+          Condition="Exists('$(NuGetPackageRoot)microsoft.web.webview2\1.0.4078.44\build\native\x64\WebView2Loader.dll')" />
+  </Target>
+
+</Project>

@@ -1,319 +1,344 @@
-%% 双辅助端机相干场平滑美化功率分布（含功率高低示意柱）
-% MATLAB R2016a兼容
+%% =========================================================
+% 双端机 UHF RFID Query + 拍频合成仿真
 %
-% 功能：
-% 1. 绘制中间的功率场分布区域
-% 2. 左侧增加功率高/功率低柱状示意图
-% 3. 适合作为论文中的示意图
-%
-% 说明：
-% 1. 两台辅助端机作为发射源
-% 2. 加入适度边界反射和空间平滑
-% 3. 压制靠近端机的大面积红色热点
-% 4. 仅作为理论示意图，不代表实测结果
+% 特点：
+% 1. Tari = 25 us
+% 2. OOK调制深度 = 90 %
+% 3. Query只在一段时间内出现，不再周期性重复
+% 4. 两路Query存在时间差
+% 5. 两路RF存在频差
+% 6. 两路幅度不完全相等
+% 7. 输出类似示波器：绿色、蓝色、红色合成波
+%% =========================================================
 
-clear all;
-close all;
+clear;
 clc;
+close all;
 
-%% ============================================================
-% 1. 射频参数
-% ============================================================
+%% ---------------------------------------------------------
+% 1. 系统参数
+%% ---------------------------------------------------------
 
-c = 299792458;             % 光速，m/s
-f = 922.5e6;               % 工作频率，Hz
-lambda = c/f;              % 波长，m
-k = 2*pi/lambda;           % 波数
+fc = 922.5e6;              % 中心频率 922.5 MHz
 
-fprintf('工作频率：%.3f MHz\n', f/1e6);
-fprintf('工作波长：%.4f m，即 %.2f cm\n', lambda, lambda*100);
+Tari = 25e-6;              % Tari = 25 us
+PW   = 10e-6;              % OOK低电平脉宽
 
-%% ============================================================
-% 2. 标签测试平面
-% ============================================================
+M = 0.90;                  % 调制深度 90 %
 
-x_min = -0.90;
-x_max =  0.90;
+% 两路实际幅度不完全一致
+A1 = 1.00;                 % Master高电平幅度 / V
+A2 = 0.75;                 % Slave高电平幅度 / V
 
-y_min =  0.00;
-y_max =  1.20;
+% OOK低电平
+A1_low = A1*(1-M);
+A2_low = A2*(1-M);
 
-z_plane = 0.00;
+% Query时间差
+delay_query = 16.7e-6;     % 16.7 us
 
-Nx = 720;
-Ny = 480;
+% 初始相位差
+phi0_deg = 35;             % 可以自行修改
+phi0 = deg2rad(phi0_deg);
 
-x = linspace(x_min, x_max, Nx);
-y = linspace(y_min, y_max, Ny);
+% 三种载波频差
+df_list = [500 1000 1500]; % Hz
 
-[X, Y] = meshgrid(x, y);
-Z = z_plane*ones(size(X));
+%% ---------------------------------------------------------
+% 2. 仿真时间
+%% ---------------------------------------------------------
 
-%% ============================================================
-% 3. 两台辅助端机的位置
-% ============================================================
+Fs = 20e6;                 % 复包络采样率20 MHz
+dt = 1/Fs;
 
-tx1 = [-0.56, -0.12, 0.42];
-tx2 = [ 0.56, -0.12, 0.42];
+Tsim = 1.5e-3;             % 仿真1.5 ms
 
-A1 = 1.0;
-A2 = 1.0;
+t = 0:dt:Tsim;
 
-phi1_deg = 0;
-phi2_deg = 0;
+N = length(t);
 
-phi1 = phi1_deg*pi/180;
-phi2 = phi2_deg*pi/180;
+%% ---------------------------------------------------------
+% 3. 构造一个“类似真实Query”的PIE波形
+%
+% 注意：
+% 这里不是为了逐bit完全复制FM13RD1616，
+% 而是模拟真实的：
+%
+% CW -> Preamble -> Query数据 -> CW
+%
+%% ---------------------------------------------------------
 
-%% ============================================================
-% 4. 两台端机直达场
-% ============================================================
+% 先全部设置成CW高电平
+m_query = ones(1,N);
 
-R1 = sqrt((X-tx1(1)).^2 + (Y-tx1(2)).^2 + (Z-tx1(3)).^2);
-R2 = sqrt((X-tx2(1)).^2 + (Y-tx2(2)).^2 + (Z-tx2(3)).^2);
+% Query开始位置
+t_start = 200e-6;          % 200 us开始Query
 
-R1(R1 < 1e-6) = 1e-6;
-R2(R2 < 1e-6) = 1e-6;
+% ----------------------------------------------------------
+% 一个代表性的22 bit Query
+%
+% 真正FM13输出bit可以后续替换为示波器/协议真实数据
+% ----------------------------------------------------------
 
-%% ============================================================
-% 5. 加入简化方向图
-% ============================================================
+query_bits = ...
+    [1 0 0 0 ...           % Query
+     0 ...                 % DR
+     0 0 ...               % M
+     0 ...                 % TRext
+     0 0 ...               % Sel
+     0 0 ...               % Session
+     0 ...                 % Target
+     0 0 1 0 ...           % Q
+     1 0 1 0 1];           % CRC-5示意
 
-dy1 = Y - tx1(2);
-dy2 = Y - tx2(2);
+%% ---------------------------------------------------------
+% 4. 生成PIE Query包络
+%% ---------------------------------------------------------
 
-rho1 = sqrt((X-tx1(1)).^2 + dy1.^2 + tx1(3)^2);
-rho2 = sqrt((X-tx2(1)).^2 + dy2.^2 + tx2(3)^2);
+current_time = t_start;
 
-forward1 = dy1 ./ rho1;
-forward2 = dy2 ./ rho2;
+% ---------- Delimiter ----------
+delimiter = 12.5e-6;
 
-forward1(forward1 < 0) = 0;
-forward2(forward2 < 0) = 0;
+idx = (t >= current_time) & ...
+      (t < current_time + delimiter);
 
-pattern_order = 3.5;
+m_query(idx) = 1-M;
 
-G1 = forward1.^pattern_order;
-G2 = forward2.^pattern_order;
+current_time = current_time + delimiter;
 
-G1 = 0.28 + 0.72*G1;
-G2 = 0.28 + 0.72*G2;
+% ---------- Preamble Data-0 ----------
+idx_low = (t >= current_time) & ...
+          (t < current_time + PW);
 
-E1 = A1.*G1./R1 .* exp(1i*(phi1-k.*R1));
-E2 = A2.*G2./R2 .* exp(1i*(phi2-k.*R2));
+m_query(idx_low) = 1-M;
 
-%% ============================================================
-% 6. 边界反射参数
-% ============================================================
+current_time = current_time + Tari;
 
-left_wall   = x_min;
-right_wall  = x_max;
-bottom_wall = y_min;
-top_wall    = y_max;
+% ---------- RTcal ----------
+RTcal = 2.75*Tari;
 
-Gamma_left   = 0.18;
-Gamma_right  = 0.18;
-Gamma_bottom = 0.03;
-Gamma_top    = 0.24;
+idx_low = (t >= current_time) & ...
+          (t < current_time + PW);
 
-reflection_phase = pi;
+m_query(idx_low) = 1-M;
 
-%% ============================================================
-% 7. 镜像源位置
-% ============================================================
+current_time = current_time + RTcal;
 
-% 端机1
-tx1_left   = [2*left_wall-tx1(1),   tx1(2), tx1(3)];
-tx1_right  = [2*right_wall-tx1(1),  tx1(2), tx1(3)];
-tx1_bottom = [tx1(1), 2*bottom_wall-tx1(2), tx1(3)];
-tx1_top    = [tx1(1), 2*top_wall-tx1(2),    tx1(3)];
+% ---------- TRcal ----------
+TRcal = 1.5*RTcal;
 
-% 端机2
-tx2_left   = [2*left_wall-tx2(1),   tx2(2), tx2(3)];
-tx2_right  = [2*right_wall-tx2(1),  tx2(2), tx2(3)];
-tx2_bottom = [tx2(1), 2*bottom_wall-tx2(2), tx2(3)];
-tx2_top    = [tx2(1), 2*top_wall-tx2(2),    tx2(3)];
+idx_low = (t >= current_time) & ...
+          (t < current_time + PW);
 
-%% ============================================================
-% 8. 一阶反射场
-% ============================================================
+m_query(idx_low) = 1-M;
 
-% 端机1
-R1_left = sqrt((X-tx1_left(1)).^2 + (Y-tx1_left(2)).^2 + (Z-tx1_left(3)).^2);
-R1_right = sqrt((X-tx1_right(1)).^2 + (Y-tx1_right(2)).^2 + (Z-tx1_right(3)).^2);
-R1_bottom = sqrt((X-tx1_bottom(1)).^2 + (Y-tx1_bottom(2)).^2 + (Z-tx1_bottom(3)).^2);
-R1_top = sqrt((X-tx1_top(1)).^2 + (Y-tx1_top(2)).^2 + (Z-tx1_top(3)).^2);
+current_time = current_time + TRcal;
 
-E1_left = Gamma_left*A1./R1_left .* exp(1i*(phi1-k.*R1_left+reflection_phase));
-E1_right = Gamma_right*A1./R1_right .* exp(1i*(phi1-k.*R1_right+reflection_phase));
-E1_bottom = Gamma_bottom*A1./R1_bottom .* exp(1i*(phi1-k.*R1_bottom+reflection_phase));
-E1_top = Gamma_top*A1./R1_top .* exp(1i*(phi1-k.*R1_top+reflection_phase));
+% ---------- Query 22 bit ----------
+%
+% 为了仿真方便：
+%
+% data-0 = Tari
+% data-1 = 2*Tari
+%
 
-% 端机2
-R2_left = sqrt((X-tx2_left(1)).^2 + (Y-tx2_left(2)).^2 + (Z-tx2_left(3)).^2);
-R2_right = sqrt((X-tx2_right(1)).^2 + (Y-tx2_right(2)).^2 + (Z-tx2_right(3)).^2);
-R2_bottom = sqrt((X-tx2_bottom(1)).^2 + (Y-tx2_bottom(2)).^2 + (Z-tx2_bottom(3)).^2);
-R2_top = sqrt((X-tx2_top(1)).^2 + (Y-tx2_top(2)).^2 + (Z-tx2_top(3)).^2);
+for k = 1:length(query_bits)
 
-E2_left = Gamma_left*A2./R2_left .* exp(1i*(phi2-k.*R2_left+reflection_phase));
-E2_right = Gamma_right*A2./R2_right .* exp(1i*(phi2-k.*R2_right+reflection_phase));
-E2_bottom = Gamma_bottom*A2./R2_bottom .* exp(1i*(phi2-k.*R2_bottom+reflection_phase));
-E2_top = Gamma_top*A2./R2_top .* exp(1i*(phi2-k.*R2_top+reflection_phase));
+    bit = query_bits(k);
 
-%% ============================================================
-% 9. 少量角点反射
-% ============================================================
+    % 每个PIE符号开始出现低脉冲
+    idx_low = ...
+        (t >= current_time) & ...
+        (t < current_time + PW);
 
-Gamma_corner = 0.045;
+    m_query(idx_low) = 1-M;
 
-tx1_left_top  = [2*left_wall-tx1(1),  2*top_wall-tx1(2), tx1(3)];
-tx1_right_top = [2*right_wall-tx1(1), 2*top_wall-tx1(2), tx1(3)];
-tx2_left_top  = [2*left_wall-tx2(1),  2*top_wall-tx2(2), tx2(3)];
-tx2_right_top = [2*right_wall-tx2(1), 2*top_wall-tx2(2), tx2(3)];
+    if bit == 0
+        symbol_time = Tari;
+    else
+        symbol_time = 2*Tari;
+    end
 
-R1_left_top = sqrt((X-tx1_left_top(1)).^2 + (Y-tx1_left_top(2)).^2 + (Z-tx1_left_top(3)).^2);
-R1_right_top = sqrt((X-tx1_right_top(1)).^2 + (Y-tx1_right_top(2)).^2 + (Z-tx1_right_top(3)).^2);
-R2_left_top = sqrt((X-tx2_left_top(1)).^2 + (Y-tx2_left_top(2)).^2 + (Z-tx2_left_top(3)).^2);
-R2_right_top = sqrt((X-tx2_right_top(1)).^2 + (Y-tx2_right_top(2)).^2 + (Z-tx2_right_top(3)).^2);
+    current_time = current_time + symbol_time;
 
-E1_left_top  = Gamma_corner*A1./R1_left_top  .* exp(1i*(phi1-k.*R1_left_top  +0.65*pi));
-E1_right_top = Gamma_corner*A1./R1_right_top .* exp(1i*(phi1-k.*R1_right_top -0.65*pi));
-E2_left_top  = Gamma_corner*A2./R2_left_top  .* exp(1i*(phi2-k.*R2_left_top  +0.65*pi));
-E2_right_top = Gamma_corner*A2./R2_right_top .* exp(1i*(phi2-k.*R2_right_top -0.65*pi));
-
-%% ============================================================
-% 10. 合成总场
-% ============================================================
-
-E_total = E1 + E2 + ...
-          E1_left + E1_right + E1_bottom + E1_top + ...
-          E2_left + E2_right + E2_bottom + E2_top + ...
-          E1_left_top + E1_right_top + ...
-          E2_left_top + E2_right_top;
-
-P_total = abs(E_total).^2;
-
-%% ============================================================
-% 11. 空间平滑
-% ============================================================
-
-kernel_size = 29;
-sigma = 4.8;
-
-kernel_axis = -(kernel_size-1)/2:(kernel_size-1)/2;
-[KX, KY] = meshgrid(kernel_axis, kernel_axis);
-
-gaussian_kernel = exp(-(KX.^2 + KY.^2)/(2*sigma^2));
-gaussian_kernel = gaussian_kernel / sum(gaussian_kernel(:));
-
-P_smooth = conv2(P_total, gaussian_kernel, 'same');
-
-%% ============================================================
-% 12. 高分位裁剪归一化
-% ============================================================
-
-P_vec = P_smooth(:);
-P_vec = sort(P_vec);
-
-N = length(P_vec);
-index_clip = round(0.992 * N);
-if index_clip < 1
-    index_clip = 1;
-end
-if index_clip > N
-    index_clip = N;
 end
 
-P_clip = P_vec(index_clip);
+fprintf('模拟Query结束时间 = %.3f us\n', ...
+        current_time*1e6);
 
-P_norm = P_smooth / P_clip;
-P_norm(P_norm > 1) = 1;
+%% ---------------------------------------------------------
+% 5. 端机1 Query
+%% ---------------------------------------------------------
 
-P_dB = 10*log10(P_norm + 1e-12);
+m1 = m_query;
 
-display_min_dB = -11.5;
-P_display = P_dB;
-P_display(P_display < display_min_dB) = display_min_dB;
-P_display(P_display > 0) = 0;
+%% ---------------------------------------------------------
+% 6. 端机2 Query加入时间延迟
+%% ---------------------------------------------------------
 
-%% ============================================================
-% 13. 绘图
-% ============================================================
+delay_samples = round(delay_query*Fs);
 
-figure(1);
-set(gcf, 'Color', 'w', ...
-         'Position', [100 100 1400 760], ...
-         'PaperPositionMode', 'auto');
+m2 = ones(1,N);
 
-% 主图坐标轴位置，给左侧色柱留出空间
-ax1 = axes('Position', [0.18 0.08 0.78 0.84]);
+if delay_samples < N
 
-levels = linspace(display_min_dB, 0, 42);
+    m2(delay_samples+1:end) = ...
+        m_query(1:end-delay_samples);
 
-contourf(ax1, X, Y, P_display, levels, 'LineStyle', 'none');
+end
 
-colormap(ax1, jet(256));
-caxis(ax1, [display_min_dB 0]);
+%% =========================================================
+% 7. 分别仿真三种频差
+%% =========================================================
 
-set(ax1, ...
-    'XLim', [x_min x_max], ...
-    'YLim', [y_min y_max], ...
-    'XTick', [], ...
-    'YTick', [], ...
-    'Box', 'on', ...
-    'LineWidth', 1.2, ...
-    'YDir', 'normal');
+for case_num = 1:length(df_list)
 
-pbaspect(ax1, [1.7 1 1]);
+    df = df_list(case_num);
 
-% 不显示坐标轴，但保留边框
-axis(ax1, 'off');
-set(ax1, 'Visible', 'on');
+    %% -----------------------------------------------------
+    % 两路复RF信号
+    %
+    % Master作为相位参考：
+    % u1 = A1*m1
+    %
+    % Slave：
+    % u2 = A2*m2*exp(jΔphi)
+    %% -----------------------------------------------------
 
-%% ============================================================
-% 14. 左侧功率高低柱状示意图
-% ============================================================
+    u1 = A1 .* m1;
 
-% 单独创建一个窄坐标轴专门放颜色柱
-ax_bar = axes('Position', [0.07 0.18 0.025 0.46]);
+    delta_phi = ...
+        2*pi*df*t + phi0;
 
-bar_data = linspace(display_min_dB, 0, 256)';
-imagesc([0 1], [display_min_dB 0], bar_data);
+    u2 = ...
+        A2 .* m2 .* exp(1j*delta_phi);
 
-set(ax_bar, ...
-    'YDir', 'normal', ...
-    'XTick', [], ...
-    'YTick', [], ...
-    'Box', 'on', ...
-    'LineWidth', 1.0);
+    %% -----------------------------------------------------
+    % 合成
+    %% -----------------------------------------------------
 
-colormap(ax_bar, jet(256));
-caxis(ax_bar, [display_min_dB 0]);
+    u_sum = u1 + u2;
 
-% 上下文字说明
-annotation('textbox', [0.045 0.65 0.08 0.05], ...
-    'String', '功率高', ...
-    'LineStyle', 'none', ...
-    'FontName', 'SimSun', ...
-    'FontSize', 16, ...
-    'FontWeight', 'bold', ...
-    'HorizontalAlignment', 'center', ...
-    'VerticalAlignment', 'middle');
+    % 三路包络
+    env1 = abs(u1);
+    env2 = abs(u2);
 
-annotation('textbox', [0.045 0.10 0.08 0.05], ...
-    'String', '功率低', ...
-    'LineStyle', 'none', ...
-    'FontName', 'SimSun', ...
-    'FontSize', 16, ...
-    'FontWeight', 'bold', ...
-    'HorizontalAlignment', 'center', ...
-    'VerticalAlignment', 'middle');
+    env_sum = abs(u_sum);
 
-%% ============================================================
-% 15. 保存图片
-% ============================================================
+    %% -----------------------------------------------------
+    % 为了像示波器显示RF：
+    %
+    % 示波器在ms时基下看不到922.5MHz周期，
+    % 实际会形成一个“粗带”。
+    %
+    % 因此用 ±Envelope 表示RF上下边界。
+    %% -----------------------------------------------------
 
-output_file = '双辅助端机美化后的平滑块状功率分布_含功率示意柱.png';
-print(gcf, output_file, '-dpng', '-r300');
+    figure( ...
+        'Position',[100 80 1450 850], ...
+        'Name',['df = ',num2str(df),' Hz']);
 
-fprintf('\n图片已经保存为：%s\n', output_file);
+    %% Master
+    subplot(3,1,1);
+
+    fill( ...
+        [t fliplr(t)]*1e3, ...
+        [env1 -fliplr(env1)], ...
+        [0.2 0.8 0.2], ...
+        'EdgeColor','none');
+
+    grid on;
+
+    ylabel('Master / V');
+
+    title( ...
+        ['Master：922.5 MHz，90% OOK']);
+
+    xlim([0 Tsim*1e3]);
+
+    ylim([-1.2 1.2]);
+
+    %% Slave
+    subplot(3,1,2);
+
+    fill( ...
+        [t fliplr(t)]*1e3, ...
+        [env2 -fliplr(env2)], ...
+        [0.2 0.4 1], ...
+        'EdgeColor','none');
+
+    grid on;
+
+    ylabel('Slave / V');
+
+    title( ...
+        ['Slave：频差 = ',num2str(df),' Hz']);
+
+    xlim([0 Tsim*1e3]);
+
+    ylim([-1.2 1.2]);
+
+    %% 合成
+    subplot(3,1,3);
+
+    fill( ...
+        [t fliplr(t)]*1e3, ...
+        [env_sum -fliplr(env_sum)], ...
+        [1 0.25 0.25], ...
+        'EdgeColor','none');
+
+    grid on;
+
+    xlabel('时间 / ms');
+
+    ylabel('合成波 / V');
+
+    title( ...
+       ['两路合成：\Deltaf = ',...
+       num2str(df),' Hz，',...
+       '\Deltat_Q = ',...
+       num2str(delay_query*1e6),...
+       ' us']);
+
+    xlim([0 Tsim*1e3]);
+
+    ylim([-2 2]);
+
+end
+
+%% =========================================================
+% 8. 打印理论拍频结果
+%% =========================================================
+
+fprintf('\n========== 理论结果 ==========\n');
+
+for k = 1:length(df_list)
+
+    df = df_list(k);
+
+    Tbeat = 1/df;
+
+    fprintf('\nΔf = %d Hz\n',df);
+
+    fprintf( ...
+        '拍频周期 = %.3f ms\n',...
+        Tbeat*1e3);
+
+    fprintf( ...
+        '每个Tari相位变化 = %.3f deg\n',...
+        360*df*Tari);
+
+end
+
+%% ---------------------------------------------------------
+% 9. CW时理论最大/最小合成幅度
+%% ---------------------------------------------------------
+
+Emax = A1 + A2;
+
+Emin = abs(A1-A2);
+
+fprintf('\nCW理论最大合成幅度 = %.3f V\n',Emax);
+
+fprintf('CW理论最小合成幅度 = %.3f V\n',Emin);
