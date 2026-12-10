@@ -1,0 +1,512 @@
+{
+  "U3": {
+    "page": "01_UART与免选择合并",
+    "uuid": "25df067513e34734",
+    "primitiveId": "953e9b900fada9bc"
+  },
+  "C20": {
+    "page": "01_UART与免选择合并",
+    "uuid": "25df067513e34734",
+    "primitiveId": "008aa6fc05b3f924"
+  },
+  "C21": {
+    "page": "01_UART与免选择合并",
+    "uuid": "25df067513e34734",
+    "primitiveId": "ce35effb3da2619a"
+  },
+  "R20": {
+    "page": "01_UART与免选择合并",
+    "uuid": "25df067513e34734",
+    "primitiveId": "2d91d565e5249e0f"
+  },
+  "R21": {
+    "page": "01_UART与免选择合并",
+    "uuid": "25df067513e34734",
+    "primitiveId": "412386bca7f0baa4"
+  },
+  "Y1": {
+    "page": "01_UART与免选择合并",
+    "uuid": "25df067513e34734",
+    "primitiveId": "c1c1da149aea3c3e"
+  },
+  "C23": {
+    "page": "01_UART与免选择合并",
+    "uuid": "25df067513e34734",
+    "primitiveId": "73968e0534c5d1e3"
+  },
+  "C24": {
+    "page": "01_UART与免选择合并",
+    "uuid": "25df067513e34734",
+    "primitiveId": "e15f20e72b05e2ac"
+  },
+  "C22": {
+    "page": "01_UART与免选择合并",
+    "uuid": "25df067513e34734",
+    "primitiveId": "413d7e34474d05fc"
+  },
+  "U5": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "bb986b94017b6151"
+  },
+  "J2": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "40c7b167abc3e923"
+  },
+  "Y2": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "4a8ae8d472952ad1"
+  },
+  "R30": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "7872276e0fd5c8b8"
+  },
+  "R31": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "008510ca57e8fcbd"
+  },
+  "C30": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "d012ee7c970f97eb"
+  },
+  "C31": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "84c303d9809c027b"
+  },
+  "D1": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "93dfb21ed617cdc7"
+  },
+  "C32": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "e1374a2eee3ebce2"
+  },
+  "C33": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "73bc71a163394dcc"
+  },
+  "C34": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "010540dc40e9c150"
+  },
+  "C5": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "1c465dfc9614cd46"
+  },
+  "C7": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "dfbe1d8c276c388b"
+  },
+  "USB1": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "568380eea1388ed8"
+  },
+  "USB2": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "62af316c47df5991"
+  },
+  "C8": {
+    "page": "02_USB_Hub与TypeC",
+    "uuid": "8fda2870dd6500a4",
+    "primitiveId": "15d7e6e4526a6e9a"
+  },
+  "U6": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "56b097e4b002a0f5"
+  },
+  "Y3": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "119174cf6d3f72e2"
+  },
+  "C40": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "d063ce9d5d6b16c2"
+  },
+  "C41": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "db689420679b58d2"
+  },
+  "C42": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "ff6e2414eeeb6dbc"
+  },
+  "C43": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "dd3f85bf1df4aaec"
+  },
+  "J5": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "cd0a4571ed12c8b8"
+  },
+  "R40": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "e1785e64ef20e1cd"
+  },
+  "R41": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "a5de4d19ebe25b48"
+  },
+  "C44": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "75d4a5ca6bf9be67"
+  },
+  "R43": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "e7afda59b4cf5dd5"
+  },
+  "R44": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "6040b8879579117d"
+  },
+  "C45": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "36d782ccebc081b6"
+  },
+  "C9": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "a4f0c944ab3cf9ef"
+  },
+  "C14": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "82d87f6bd6781389"
+  },
+  "R2": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "1ceb016c5c4ea6b8"
+  },
+  "R3": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "1750c36eaf65abc3"
+  },
+  "C15": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "7960a7ccdbdfa9d7"
+  },
+  "LED1": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "c9d88fb25f0775b9"
+  },
+  "R5": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "75ce3044c9d391eb"
+  },
+  "LED2": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "1d7751f80dffbad6"
+  },
+  "R6": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "b92881ee37fbb9b5"
+  },
+  "R7": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "9ba162aa4114a931"
+  },
+  "R8": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "5a7884f88c9c1dd8"
+  },
+  "R9": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "2f1001edd327a487"
+  },
+  "R10": {
+    "page": "03_CH9120与网口",
+    "uuid": "c0c330cfad6aae74",
+    "primitiveId": "deb7a448d9b20744"
+  },
+  "U1": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "494e46510791c8ef"
+  },
+  "U2": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "71407b818a936539"
+  },
+  "J1": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "2ac873f68a94148b"
+  },
+  "C10": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "ceda8b8cb4f3c857"
+  },
+  "C12": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "01123a276f623a86"
+  },
+  "C13": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "6f16f3c4569c4934"
+  },
+  "L1": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "319682160cb6d30b"
+  },
+  "R4": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "e9970c3518c5d9ef"
+  },
+  "C3": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "7e458a993d81ec8e"
+  },
+  "C4": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "d5b399453ef0b03a"
+  },
+  "C6": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "172ce74c96e19790"
+  },
+  "C1": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "c6ccc85537dc1555"
+  },
+  "C2": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "120dbc0840a96d8b"
+  },
+  "R1": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "363af4640b0de8ad"
+  },
+  "D2": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "ae6ed2e880423506"
+  },
+  "C11": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "2593af5aac582852"
+  },
+  "F1": {
+    "page": "04_12V电源",
+    "uuid": "44b6fd6a79ad6b51",
+    "primitiveId": "019f4b1eb6a9c4da"
+  },
+  "P1": {
+    "page": "05_30pin端机接口",
+    "uuid": "8c4b32c35dd776aa",
+    "primitiveId": "69768a146c5c4906"
+  },
+  "P2": {
+    "page": "05_30pin端机接口",
+    "uuid": "8c4b32c35dd776aa",
+    "primitiveId": "84ad89077b43301b"
+  },
+  "P3": {
+    "page": "05_30pin端机接口",
+    "uuid": "8c4b32c35dd776aa",
+    "primitiveId": "1945ec10a0e11c3d"
+  },
+  "H1": {
+    "page": "05_30pin端机接口",
+    "uuid": "8c4b32c35dd776aa",
+    "primitiveId": "7ca7fe3bd51b1e8d"
+  },
+  "U4": {
+    "page": "06_USB5V与Hub电源",
+    "uuid": "20a33710b0753241",
+    "primitiveId": "b5de4d1c1772d488"
+  },
+  "C16": {
+    "page": "06_USB5V与Hub电源",
+    "uuid": "20a33710b0753241",
+    "primitiveId": "4c84375dcbf0fbc6"
+  },
+  "L2": {
+    "page": "06_USB5V与Hub电源",
+    "uuid": "20a33710b0753241",
+    "primitiveId": "f4b072be459ed103"
+  },
+  "R11": {
+    "page": "06_USB5V与Hub电源",
+    "uuid": "20a33710b0753241",
+    "primitiveId": "be1579bf88254368"
+  },
+  "C17": {
+    "page": "06_USB5V与Hub电源",
+    "uuid": "20a33710b0753241",
+    "primitiveId": "ee8fd0ab6d08d2cd"
+  },
+  "C18": {
+    "page": "06_USB5V与Hub电源",
+    "uuid": "20a33710b0753241",
+    "primitiveId": "81ac9c3775b3a6cb"
+  },
+  "C19": {
+    "page": "06_USB5V与Hub电源",
+    "uuid": "20a33710b0753241",
+    "primitiveId": "d765ab58dc78094c"
+  },
+  "R12": {
+    "page": "06_USB5V与Hub电源",
+    "uuid": "20a33710b0753241",
+    "primitiveId": "737199454234a738"
+  },
+  "U7": {
+    "page": "06_USB5V与Hub电源",
+    "uuid": "20a33710b0753241",
+    "primitiveId": "a78dc29981c9b4c4"
+  },
+  "C25": {
+    "page": "06_USB5V与Hub电源",
+    "uuid": "20a33710b0753241",
+    "primitiveId": "d652da4ec69fcec4"
+  },
+  "C26": {
+    "page": "06_USB5V与Hub电源",
+    "uuid": "20a33710b0753241",
+    "primitiveId": "92ee21e1ac0b907b"
+  },
+  "C27": {
+    "page": "06_USB5V与Hub电源",
+    "uuid": "20a33710b0753241",
+    "primitiveId": "cc12b270c19885b9"
+  },
+  "J6": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "edb9c81d4b813c3d"
+  },
+  "R80": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "edaec0b6f0ba029b"
+  },
+  "R81": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "8427bca55000459c"
+  },
+  "R82": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "7e829f5b30767c75"
+  },
+  "R83": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "b63f1a711610f7c1"
+  },
+  "C80": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "534b8c4210ff2d0e"
+  },
+  "C81": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "59a9e638489577c5"
+  },
+  "C82": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "dc6f6cbb56d63c03"
+  },
+  "R84": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "97df4d2c08ecf603"
+  },
+  "C83": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "5b0531c1224bd2c9"
+  },
+  "R85": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "1f2943fe76957e30"
+  },
+  "R86": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "5ee801257eb47797"
+  },
+  "FB1": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "53fd794365621d70"
+  },
+  "C84": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "a950413a9a6190a9"
+  },
+  "C85": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "5d3e3599c3a2b15f"
+  },
+  "C86": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "1f05f3feaf5b52a7"
+  },
+  "R13": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "e3cb8bd88ff738d2"
+  },
+  "U8": {
+    "page": "08_W5500网口",
+    "uuid": "e40bf829c0405670",
+    "primitiveId": "be9cdc369525a007"
+  }
+}

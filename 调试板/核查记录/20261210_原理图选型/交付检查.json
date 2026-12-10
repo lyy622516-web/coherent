@@ -1,0 +1,12 @@
+{
+  "date": "2026-12-10",
+  "component_count": 126,
+  "schematic_pages": 8,
+  "0603_canonical_count": 82,
+  "erc": {
+    "warn": 19
+  },
+  "original_component_unique_ids_preserved": true,
+  "pcb_updated": false,
+  "warnings_not_cleared": true
+}

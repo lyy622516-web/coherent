@@ -1,0 +1,3 @@
+
+{"ok":true,"value":{"success":true,"saved":true,"nets":["USB_UP_DP","USB_UP_DM","HUB_DN1_DP","HUB_DN1_DM","HUB_DN2_DP","HUB_DN2_DM","HUB_DN3_DP","HUB_DN3_DM"],"job":{"jobId":"autoroute-1"}},"logs":[],"durationMs":831}
+

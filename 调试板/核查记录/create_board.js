@@ -1,0 +1,10 @@
+const ready=await eda.dmt_Project.waitForReady('C:/Users/ASUS/Desktop/coherent/调试板/调试板.eprj3',10000);
+if(!ready) throw new Error('目标工程未就绪');
+const old=await eda.dmt_Board.getAllBoardsInfo();
+if(old.length) return {success:true,created:false,boards:old};
+const name=await eda.dmt_Board.createBoard();
+if(!name) throw new Error('创建板子失败');
+if(!await eda.dmt_Project.waitForReady()) throw new Error('创建后工程未就绪');
+const boards=await eda.dmt_Board.getAllBoardsInfo();
+if(!boards.length || !boards[0].schematic?.uuid || !boards[0].pcb?.uuid) throw new Error('板子文档不完整');
+return {success:true,created:true,boards,schematics:await eda.dmt_Schematic.getAllSchematicsInfo()};

@@ -1,0 +1,3 @@
+
+{"ok":true,"value":{"ok":true,"input":{"kind":"file","bytes":280407,"records":892,"bom":false,"crlf":true,"path":"C:/Users/ASUS/Desktop/coherent/调试板/核查记录/20261210_原理图选型/correction_hub_validate.esch2"},"docs":[{"index":0,"uuid":"8fda2870dd6500a4","docType":"SCH_PAGE","records":892,"atoms":891,"deleted":false,"startLine":1}],"summary":{"error":0,"warning":145,"info":172,"byCode":{"SCHEMA_REQUIRED":145,"CRLF_DETECTED":1,"REF_UNVERIFIABLE":171}},"problems":[{"severity":"warning","code":"SCHEMA_REQUIRED","message":"缺少必填字段 \"schematic\"","expected":"该字段必填（类型里没有 ? 或 | undefined）","field":"schematic","docIndex":0,"docUuid":"8fda2870dd6500a4","docType":"SCH_PAGE","recordIndex":1,"fileLine":2,"offset":176,"type":"META","id":"META"}]},"logs":[],"durationMs":186}
+

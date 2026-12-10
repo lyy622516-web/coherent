@@ -1,0 +1,1766 @@
+[
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U3",
+    "pin": "3",
+    "net": "USB_UART_TX",
+    "line": [
+      195,
+      525,
+      160,
+      525
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U3",
+    "pin": "4",
+    "net": "PF0_TX0",
+    "line": [
+      195,
+      515,
+      160,
+      515
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U3",
+    "pin": "6",
+    "net": "_3V3",
+    "line": [
+      195,
+      495,
+      160,
+      495
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U3",
+    "pin": "7",
+    "net": "HUB_DN3_DP",
+    "line": [
+      195,
+      485,
+      160,
+      485
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U3",
+    "pin": "8",
+    "net": "HUB_DN3_DM",
+    "line": [
+      195,
+      475,
+      160,
+      475
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U3",
+    "pin": "9",
+    "net": "UART_XI",
+    "line": [
+      195,
+      465,
+      160,
+      465
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U3",
+    "pin": "10",
+    "net": "UART_XO",
+    "line": [
+      195,
+      455,
+      160,
+      455
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U3",
+    "pin": "19",
+    "net": "GND",
+    "line": [
+      305,
+      535,
+      340,
+      535
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U3",
+    "pin": "20",
+    "net": "_3V3",
+    "line": [
+      305,
+      545,
+      340,
+      545
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U3",
+    "pin": "13",
+    "net": "_3V3",
+    "line": [
+      305,
+      475,
+      340,
+      475
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U3",
+    "pin": "12",
+    "net": "GND",
+    "line": [
+      305,
+      465,
+      340,
+      465
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U3",
+    "pin": "11",
+    "net": "GND",
+    "line": [
+      305,
+      455,
+      340,
+      455
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U4",
+    "pin": "1",
+    "net": "USB_UART_TX",
+    "line": [
+      610,
+      510,
+      575,
+      510
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U4",
+    "pin": "2",
+    "net": "ETH_UART_TX",
+    "line": [
+      610,
+      500,
+      575,
+      500
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U4",
+    "pin": "3",
+    "net": "GND",
+    "line": [
+      610,
+      490,
+      575,
+      490
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U4",
+    "pin": "4",
+    "net": "PF1_RX0",
+    "line": [
+      690,
+      490,
+      725,
+      490
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U4",
+    "pin": "5",
+    "net": "_3V3",
+    "line": [
+      690,
+      510,
+      725,
+      510
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "C20",
+    "pin": "1",
+    "net": "_3V3",
+    "line": [
+      230,
+      250,
+      195,
+      250
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "C20",
+    "pin": "2",
+    "net": "GND",
+    "line": [
+      270,
+      250,
+      305,
+      250
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "C21",
+    "pin": "1",
+    "net": "_3V3",
+    "line": [
+      630,
+      250,
+      595,
+      250
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "C21",
+    "pin": "2",
+    "net": "GND",
+    "line": [
+      670,
+      250,
+      705,
+      250
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "R20",
+    "pin": "2",
+    "net": "USB_UART_TX",
+    "line": [
+      470,
+      350,
+      505,
+      350
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "R20",
+    "pin": "1",
+    "net": "_3V3",
+    "line": [
+      430,
+      350,
+      395,
+      350
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "R21",
+    "pin": "2",
+    "net": "ETH_UART_TX",
+    "line": [
+      770,
+      350,
+      805,
+      350
+    ]
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "R21",
+    "pin": "1",
+    "net": "_3V3",
+    "line": [
+      730,
+      350,
+      695,
+      350
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "25",
+    "net": "GND",
+    "line": [
+      550,
+      570,
+      550,
+      605
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "24",
+    "net": "HUB_PWREN_N",
+    "line": [
+      620,
+      550,
+      655,
+      550
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "20",
+    "net": "_3V3",
+    "line": [
+      620,
+      510,
+      655,
+      510
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "19",
+    "net": "_3V3",
+    "line": [
+      620,
+      500,
+      655,
+      500
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "18",
+    "net": "_3V3",
+    "line": [
+      620,
+      490,
+      655,
+      490
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "16",
+    "net": "HUB_RESET_N",
+    "line": [
+      620,
+      470,
+      655,
+      470
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "15",
+    "net": "USB_UP_DP",
+    "line": [
+      620,
+      460,
+      655,
+      460
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "14",
+    "net": "USB_UP_DM",
+    "line": [
+      620,
+      450,
+      655,
+      450
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "12",
+    "net": "HUB_DN1_DP",
+    "line": [
+      480,
+      440,
+      445,
+      440
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "11",
+    "net": "HUB_DN1_DM",
+    "line": [
+      480,
+      450,
+      445,
+      450
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "10",
+    "net": "HUB_DN2_DP",
+    "line": [
+      480,
+      460,
+      445,
+      460
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "9",
+    "net": "HUB_DN2_DM",
+    "line": [
+      480,
+      470,
+      445,
+      470
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "8",
+    "net": "HUB_DN3_DP",
+    "line": [
+      480,
+      480,
+      445,
+      480
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "7",
+    "net": "HUB_DN3_DM",
+    "line": [
+      480,
+      490,
+      445,
+      490
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "6",
+    "net": "HUB_DN4_DP",
+    "line": [
+      480,
+      500,
+      445,
+      500
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "5",
+    "net": "HUB_DN4_DM",
+    "line": [
+      480,
+      510,
+      445,
+      510
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "4",
+    "net": "HUB_XI",
+    "line": [
+      480,
+      520,
+      445,
+      520
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "3",
+    "net": "HUB_XO",
+    "line": [
+      480,
+      530,
+      445,
+      530
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "pin": "1",
+    "net": "HUB_OVCUR_N",
+    "line": [
+      480,
+      550,
+      445,
+      550
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "pin": "A1B12",
+    "net": "GND",
+    "line": [
+      165,
+      555,
+      130,
+      555
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "pin": "A4B9",
+    "net": "PC_VBUS",
+    "line": [
+      165,
+      545,
+      130,
+      545
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "pin": "A5",
+    "net": "USB_UP_CC1",
+    "line": [
+      165,
+      525,
+      130,
+      525
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "pin": "B7",
+    "net": "USB_UP_DM",
+    "line": [
+      165,
+      515,
+      130,
+      515
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "pin": "A6",
+    "net": "USB_UP_DP",
+    "line": [
+      165,
+      505,
+      130,
+      505
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "pin": "A7",
+    "net": "USB_UP_DM",
+    "line": [
+      165,
+      495,
+      130,
+      495
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "pin": "B6",
+    "net": "USB_UP_DP",
+    "line": [
+      165,
+      485,
+      130,
+      485
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "pin": "B5",
+    "net": "USB_UP_CC2",
+    "line": [
+      165,
+      465,
+      130,
+      465
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "pin": "B4A9",
+    "net": "PC_VBUS",
+    "line": [
+      165,
+      455,
+      130,
+      455
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "pin": "B1A12",
+    "net": "GND",
+    "line": [
+      165,
+      445,
+      130,
+      445
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "pin": "4",
+    "net": "GND",
+    "line": [
+      235,
+      475,
+      270,
+      475
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "pin": "3",
+    "net": "GND",
+    "line": [
+      235,
+      465,
+      270,
+      465
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "pin": "2",
+    "net": "GND",
+    "line": [
+      235,
+      455,
+      270,
+      455
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "pin": "1",
+    "net": "GND",
+    "line": [
+      235,
+      445,
+      270,
+      445
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "pin": "A1B12",
+    "net": "GND",
+    "line": [
+      915,
+      705,
+      880,
+      705
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "pin": "A4B9",
+    "net": "USB1_5V",
+    "line": [
+      915,
+      695,
+      880,
+      695
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "pin": "A5",
+    "net": "HUB_DN1_CC1",
+    "line": [
+      915,
+      675,
+      880,
+      675
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "pin": "B7",
+    "net": "HUB_DN1_DM",
+    "line": [
+      915,
+      665,
+      880,
+      665
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "pin": "A6",
+    "net": "HUB_DN1_DP",
+    "line": [
+      915,
+      655,
+      880,
+      655
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "pin": "A7",
+    "net": "HUB_DN1_DM",
+    "line": [
+      915,
+      645,
+      880,
+      645
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "pin": "B6",
+    "net": "HUB_DN1_DP",
+    "line": [
+      915,
+      635,
+      880,
+      635
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "pin": "B5",
+    "net": "HUB_DN1_CC2",
+    "line": [
+      915,
+      615,
+      880,
+      615
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "pin": "B4A9",
+    "net": "USB1_5V",
+    "line": [
+      915,
+      605,
+      880,
+      605
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "pin": "B1A12",
+    "net": "GND",
+    "line": [
+      915,
+      595,
+      880,
+      595
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "pin": "4",
+    "net": "GND",
+    "line": [
+      985,
+      625,
+      1020,
+      625
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "pin": "3",
+    "net": "GND",
+    "line": [
+      985,
+      615,
+      1020,
+      615
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "pin": "2",
+    "net": "GND",
+    "line": [
+      985,
+      605,
+      1020,
+      605
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "pin": "1",
+    "net": "GND",
+    "line": [
+      985,
+      595,
+      1020,
+      595
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "pin": "A1B12",
+    "net": "GND",
+    "line": [
+      915,
+      405,
+      880,
+      405
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "pin": "A4B9",
+    "net": "USB2_5V",
+    "line": [
+      915,
+      395,
+      880,
+      395
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "pin": "A5",
+    "net": "HUB_DN2_CC1",
+    "line": [
+      915,
+      375,
+      880,
+      375
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "pin": "B7",
+    "net": "HUB_DN2_DM",
+    "line": [
+      915,
+      365,
+      880,
+      365
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "pin": "A6",
+    "net": "HUB_DN2_DP",
+    "line": [
+      915,
+      355,
+      880,
+      355
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "pin": "A7",
+    "net": "HUB_DN2_DM",
+    "line": [
+      915,
+      345,
+      880,
+      345
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "pin": "B6",
+    "net": "HUB_DN2_DP",
+    "line": [
+      915,
+      335,
+      880,
+      335
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "pin": "B5",
+    "net": "HUB_DN2_CC2",
+    "line": [
+      915,
+      315,
+      880,
+      315
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "pin": "B4A9",
+    "net": "USB2_5V",
+    "line": [
+      915,
+      305,
+      880,
+      305
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "pin": "B1A12",
+    "net": "GND",
+    "line": [
+      915,
+      295,
+      880,
+      295
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "pin": "4",
+    "net": "GND",
+    "line": [
+      985,
+      325,
+      1020,
+      325
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "pin": "3",
+    "net": "GND",
+    "line": [
+      985,
+      315,
+      1020,
+      315
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "pin": "2",
+    "net": "GND",
+    "line": [
+      985,
+      305,
+      1020,
+      305
+    ]
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "pin": "1",
+    "net": "GND",
+    "line": [
+      985,
+      295,
+      1020,
+      295
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "3",
+    "net": "CH_VCC",
+    "line": [
+      390,
+      430,
+      390,
+      395
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "4",
+    "net": "CH_VCC",
+    "line": [
+      400,
+      430,
+      400,
+      395
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "5",
+    "net": "_3V3",
+    "line": [
+      410,
+      430,
+      410,
+      395
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "6",
+    "net": "PF0_TX0",
+    "line": [
+      420,
+      430,
+      420,
+      395
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "7",
+    "net": "ETH_UART_TX",
+    "line": [
+      430,
+      430,
+      430,
+      395
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "8",
+    "net": "CH_RXP",
+    "line": [
+      470,
+      475,
+      505,
+      475
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "9",
+    "net": "CH_RXN",
+    "line": [
+      470,
+      485,
+      505,
+      485
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "10",
+    "net": "CH_TXP",
+    "line": [
+      470,
+      495,
+      505,
+      495
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "11",
+    "net": "CH_TXN",
+    "line": [
+      470,
+      505,
+      505,
+      505
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "14",
+    "net": "CH_ACT",
+    "line": [
+      470,
+      535,
+      505,
+      535
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "15",
+    "net": "CH_LINK",
+    "line": [
+      430,
+      575,
+      430,
+      610
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "16",
+    "net": "CH_RSTI_N",
+    "line": [
+      420,
+      575,
+      420,
+      610
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "17",
+    "net": "CH_RUN",
+    "line": [
+      410,
+      575,
+      410,
+      610
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "18",
+    "net": "CH_XO",
+    "line": [
+      400,
+      575,
+      400,
+      610
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "19",
+    "net": "CH_XI",
+    "line": [
+      390,
+      575,
+      390,
+      610
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "20",
+    "net": "CH_VREF",
+    "line": [
+      380,
+      575,
+      380,
+      610
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "22",
+    "net": "CH_VCC",
+    "line": [
+      325,
+      535,
+      290,
+      535
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "27",
+    "net": "CH_FACTORY_RESET",
+    "line": [
+      325,
+      485,
+      290,
+      485
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "U6",
+    "pin": "29",
+    "net": "GND",
+    "line": [
+      355,
+      430,
+      355,
+      395
+    ]
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "U1",
+    "pin": "1",
+    "net": "BUCK_BS",
+    "line": [
+      260,
+      510,
+      225,
+      510
+    ]
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "U1",
+    "pin": "2",
+    "net": "GND",
+    "line": [
+      260,
+      500,
+      225,
+      500
+    ]
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "U1",
+    "pin": "3",
+    "net": "BUCK_FB",
+    "line": [
+      260,
+      490,
+      225,
+      490
+    ]
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "U1",
+    "pin": "4",
+    "net": "DC_IN",
+    "line": [
+      340,
+      490,
+      375,
+      490
+    ]
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "U1",
+    "pin": "5",
+    "net": "DC_IN",
+    "line": [
+      340,
+      500,
+      375,
+      500
+    ]
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "U1",
+    "pin": "6",
+    "net": "BUCK_SW",
+    "line": [
+      340,
+      510,
+      375,
+      510
+    ]
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "U2",
+    "pin": "1",
+    "net": "PRE_3V3",
+    "line": [
+      700,
+      510,
+      665,
+      510
+    ]
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "U2",
+    "pin": "2",
+    "net": "GND",
+    "line": [
+      700,
+      500,
+      665,
+      500
+    ]
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "U2",
+    "pin": "3",
+    "net": "PRE_3V3",
+    "line": [
+      700,
+      490,
+      665,
+      490
+    ]
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "U2",
+    "pin": "5",
+    "net": "_3V3",
+    "line": [
+      800,
+      510,
+      835,
+      510
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "1",
+    "net": "GND",
+    "line": [
+      535,
+      645,
+      500,
+      645
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "2",
+    "net": "GND",
+    "line": [
+      535,
+      635,
+      500,
+      635
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "3",
+    "net": "GND",
+    "line": [
+      535,
+      625,
+      500,
+      625
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "4",
+    "net": "DC_IN",
+    "line": [
+      535,
+      615,
+      500,
+      615
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "5",
+    "net": "DC_IN",
+    "line": [
+      535,
+      605,
+      500,
+      605
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "6",
+    "net": "DC_IN",
+    "line": [
+      535,
+      595,
+      500,
+      595
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "7",
+    "net": "DC_IN",
+    "line": [
+      535,
+      585,
+      500,
+      585
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "8",
+    "net": "GD_SWDIO",
+    "line": [
+      535,
+      575,
+      500,
+      575
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "9",
+    "net": "GD_SWCLK",
+    "line": [
+      535,
+      565,
+      500,
+      565
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "10",
+    "net": "PE5",
+    "line": [
+      535,
+      555,
+      500,
+      555
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "11",
+    "net": "PE1",
+    "line": [
+      535,
+      545,
+      500,
+      545
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "12",
+    "net": "PC7",
+    "line": [
+      535,
+      535,
+      500,
+      535
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "13",
+    "net": "SWDIO",
+    "line": [
+      535,
+      525,
+      500,
+      525
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "14",
+    "net": "SWCLK",
+    "line": [
+      535,
+      515,
+      500,
+      515
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "15",
+    "net": "GD_TX",
+    "line": [
+      535,
+      505,
+      500,
+      505
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "16",
+    "net": "GD_RX",
+    "line": [
+      535,
+      495,
+      500,
+      495
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "17",
+    "net": "SPI_CS",
+    "line": [
+      535,
+      485,
+      500,
+      485
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "18",
+    "net": "SPI_MOSI",
+    "line": [
+      535,
+      475,
+      500,
+      475
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "19",
+    "net": "SPI_MISO",
+    "line": [
+      535,
+      465,
+      500,
+      465
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "20",
+    "net": "SPI_CLK",
+    "line": [
+      535,
+      455,
+      500,
+      455
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "21",
+    "net": "LINKLED",
+    "line": [
+      535,
+      445,
+      500,
+      445
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "22",
+    "net": "GND",
+    "line": [
+      535,
+      435,
+      500,
+      435
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "23",
+    "net": "RXN",
+    "line": [
+      535,
+      425,
+      500,
+      425
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "24",
+    "net": "RXP",
+    "line": [
+      535,
+      415,
+      500,
+      415
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "25",
+    "net": "TXN",
+    "line": [
+      535,
+      405,
+      500,
+      405
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "26",
+    "net": "TXP",
+    "line": [
+      535,
+      395,
+      500,
+      395
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "27",
+    "net": "GND",
+    "line": [
+      535,
+      385,
+      500,
+      385
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "28",
+    "net": "ACTLED",
+    "line": [
+      535,
+      375,
+      500,
+      375
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "29",
+    "net": "PF0_TX0",
+    "line": [
+      535,
+      365,
+      500,
+      365
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "30",
+    "net": "PF1_RX0",
+    "line": [
+      535,
+      355,
+      500,
+      355
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "31",
+    "net": "GND",
+    "line": [
+      565,
+      335,
+      565,
+      300
+    ]
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "pin": "32",
+    "net": "GND",
+    "line": [
+      565,
+      665,
+      565,
+      700
+    ]
+  }
+]

@@ -1,0 +1,242 @@
+[
+  {
+    "page": "05_30pin端机接口",
+    "id": "C5175205",
+    "designator": "P2",
+    "x": 850,
+    "y": 650,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "GND",
+      "2": "SWCLK",
+      "3": "SWDIO",
+      "4": "_3V3"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "05_30pin端机接口",
+    "id": "C5175205",
+    "designator": "P3",
+    "x": 850,
+    "y": 450,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "GND",
+      "2": "GD_SWCLK",
+      "3": "GD_SWDIO",
+      "4": "_3V3"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "05_30pin端机接口",
+    "id": "C725944",
+    "designator": "H1",
+    "x": 200,
+    "y": 500,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "PF0_TX0",
+      "2": "PF1_RX0",
+      "3": "SPI_CS",
+      "4": "SPI_MOSI",
+      "5": "SPI_MISO",
+      "6": "SPI_CLK",
+      "7": "PC7",
+      "8": "PE1",
+      "9": "PE5",
+      "10": "GD_TX",
+      "11": "GD_RX",
+      "12": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "03_CH9120与网口",
+    "id": "C318884",
+    "designator": "S1",
+    "x": 180,
+    "y": 550,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "CH_RSTI_N",
+      "2": "CH_RSTI_N",
+      "3": "GND",
+      "4": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "03_CH9120与网口",
+    "id": "C318884",
+    "designator": "S2",
+    "x": 180,
+    "y": 680,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "CH_FACTORY_RESET",
+      "2": "CH_FACTORY_RESET",
+      "3": "GND",
+      "4": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "03_CH9120与网口",
+    "id": "C23179",
+    "designator": "R43",
+    "x": 750,
+    "y": 450,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "CH_LINK_K",
+      "2": "CH_LINK"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "03_CH9120与网口",
+    "id": "C23179",
+    "designator": "R44",
+    "x": 950,
+    "y": 450,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "CH_ACT_K",
+      "2": "CH_ACT"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "03_CH9120与网口",
+    "id": "C173229",
+    "designator": "C45",
+    "x": 900,
+    "y": 180,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "CHASSIS_C",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C173229",
+    "designator": "C86",
+    "x": 950,
+    "y": 150,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "CHASSIS_W",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "id": "C7519",
+    "designator": "D1",
+    "x": 200,
+    "y": 250,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_UP_DP",
+      "2": "GND",
+      "3": "USB_UP_DM",
+      "4": "USB_UP_DM",
+      "5": "PC_VBUS",
+      "6": "USB_UP_DP"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "id": "C7519",
+    "designator": "D2",
+    "x": 750,
+    "y": 650,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "HUB_DN1_DP",
+      "2": "GND",
+      "3": "HUB_DN1_DM",
+      "4": "HUB_DN1_DM",
+      "5": "USB1_5V",
+      "6": "HUB_DN1_DP"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "id": "C7519",
+    "designator": "D3",
+    "x": 750,
+    "y": 350,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "HUB_DN2_DP",
+      "2": "GND",
+      "3": "HUB_DN2_DM",
+      "4": "HUB_DN2_DM",
+      "5": "USB2_5V",
+      "6": "HUB_DN2_DP"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "id": "C14663",
+    "designator": "C32",
+    "x": 200,
+    "y": 150,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "PC_VBUS",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "id": "C14663",
+    "designator": "C33",
+    "x": 550,
+    "y": 150,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB1_5V",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "id": "C14663",
+    "designator": "C34",
+    "x": 900,
+    "y": 150,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB2_5V",
+      "2": "GND"
+    },
+    "noConnect": []
+  }
+]

@@ -1,0 +1,3 @@
+
+{"ok":true,"value":{"ok":true,"input":{"kind":"file","bytes":142641,"records":439,"bom":false,"crlf":true,"path":"C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\核查记录\\20261210_原理图选型/correct_group_0.esch2"},"docs":[{"index":0,"uuid":"25df067513e34734","docType":"SCH_PAGE","records":439,"atoms":438,"deleted":false,"startLine":1}],"summary":{"error":0,"warning":90,"info":99,"byCode":{"SCHEMA_REQUIRED":90,"CRLF_DETECTED":1,"REF_UNVERIFIABLE":98}},"problems":[{"severity":"warning","code":"SCHEMA_REQUIRED","message":"缺少必填字段 \"schematic\"","expected":"该字段必填（类型里没有 ? 或 | undefined）","field":"schematic","docIndex":0,"docUuid":"25df067513e34734","docType":"SCH_PAGE","recordIndex":1,"fileLine":2,"offset":176,"type":"META","id":"META"}]},"logs":[],"durationMs":169}
+

@@ -1,0 +1,7 @@
+const t=await eda.dmt_EditorControl.openDocument('c0c330cfad6aae74');if(!t||!await eda.dmt_EditorControl.waitForDocumentReady(t,20000))throw new Error('图页未就绪');
+let sync=await eda.sch_Document.waitForAllDocsConsistent({timeoutMs:20000});if(!sync.ok)throw new Error(JSON.stringify(sync));
+const c=await eda.sch_PrimitiveComponent.get('56b097e4b002a0f5');if(!c)throw new Error('器件不存在');const pins=await c.getAllPins();const states=[];
+for(const n of ['17','26','28']){const p=pins.find(x=>x.getState_PinNumber()===n);if(!p)throw new Error('找不到引脚');states.push({pin:n,before:p.getState_NoConnected()});const ap=p.toAsync();ap.setState_NoConnected(true);await ap.done();}
+const after=await (await eda.sch_PrimitiveComponent.get('56b097e4b002a0f5')).getAllPins();for(const r of states){r.after=after.find(x=>x.getState_PinNumber()===r.pin)?.getState_NoConnected();if(r.after!==true)throw new Error('NoConnect未生效:'+r.pin);}
+sync=await eda.sch_Document.waitForAllDocsConsistent({timeoutMs:20000});if(!sync.ok)throw new Error(JSON.stringify(sync));const erc=await eda.sch_Drc.check(true,false,true);if(!Array.isArray(erc))throw new Error('ERC无有效结果');
+const persist=await eda.sch_SourceDocument.waitForPersistReady({projectId:'f1467b23d936ce61a8db456c3aadad78ed15b13ff1683baed4886a4b7f9dde82',timeoutMs:30000});if(!persist.ok)throw new Error(JSON.stringify(persist));return {success:true,states,erc,ercPassed:erc.length===0,persist};

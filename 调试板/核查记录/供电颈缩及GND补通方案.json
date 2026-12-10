@@ -1,0 +1,823 @@
+{
+  "status": "SPECIFIC_SUPPLY_NECK_AND_GND_COMPLETION_REQUIRES_EDA_DRC",
+  "units": "mm",
+  "changes": [
+    {
+      "target": "D2.2",
+      "oldPoint": [
+        33.851000000000006,
+        69.5001
+      ],
+      "newPoint": [
+        34.601000000000006,
+        69.5001
+      ]
+    },
+    {
+      "target": "D3.2",
+      "oldPoint": [
+        58.851000000000006,
+        69.5001
+      ],
+      "newPoint": [
+        59.601000000000006,
+        69.5001
+      ]
+    },
+    {
+      "target": "C42.2",
+      "oldPoint": [
+        77.0002,
+        50.9001
+      ],
+      "newPoint": [
+        78.06086017177982,
+        49.83943982822018
+      ]
+    }
+  ],
+  "unresolvedPads": [],
+  "acceptedForImport": false,
+  "source": "whole_isolated_model01.json",
+  "additionalObstacleCandidate": "USB扇出间距修正版.json",
+  "previousEvidencePreserved": "GND补线候选.json",
+  "notes": [
+    "只缩指定±3mm窗口内供电短段；窗口外原宽保留，replacementTracks按真实源ID拆分。",
+    "USB1/2口右侧VBUS via各向右移.2mm；Bottom短横段.4064mm上移到y68.8，主供电未缩。",
+    "C42附近_3V3 Top局部.3mm路径向y49.0改道，释放普通GND pad外孔。",
+    "三个GND via均在普通焊盘外；.17异网铜/.31孔边按离线模型与GND revision02/UART修正候选核查，仍需隔离EDA DRC及重铺plane。",
+    "groundTracks/groundVias为本次三个补充，不重复包含GND revision02的25via/26stub。"
+  ],
+  "removeTrackIds": [
+    "19a231e541d25f25",
+    "e51967714111baab",
+    "8b87d23cc03d5d61",
+    "db303be56bf95974",
+    "f9ab4d7ab76199a0",
+    "520b97027074de66",
+    "7bfba21c58d6f5f9"
+  ],
+  "replacementTracks": [
+    {
+      "id": "19a231e541d25f25_neck_0",
+      "width": 1.016,
+      "layer": 1,
+      "net": "_3V3",
+      "path": [
+        [
+          83.10520082,
+          55.63000049999999
+        ],
+        [
+          83.10008780000936,
+          55.65021889996295
+        ],
+        [
+          82.2000896,
+          55.6502189
+        ],
+        [
+          80.00020000003077,
+          53.45032930003077
+        ]
+      ],
+      "pads": [
+        [
+          "C11",
+          "e15"
+        ],
+        [
+          "U2",
+          "e14"
+        ],
+        [
+          "C12",
+          "e15"
+        ],
+        [
+          "R20",
+          "e8"
+        ],
+        [
+          "R21",
+          "e8"
+        ],
+        [
+          "C22",
+          "e15"
+        ],
+        [
+          "U4",
+          "e14"
+        ],
+        [
+          "FB1",
+          "e7"
+        ],
+        [
+          "P2",
+          "e18"
+        ],
+        [
+          "P3",
+          "e18"
+        ],
+        [
+          "J6",
+          "e36"
+        ],
+        [
+          "J6",
+          "e39"
+        ],
+        [
+          "J5",
+          "e36"
+        ],
+        [
+          "J5",
+          "e32"
+        ],
+        [
+          "J5",
+          "e31"
+        ],
+        [
+          "C42",
+          "e15"
+        ],
+        [
+          "U6",
+          "e35"
+        ],
+        [
+          "R40",
+          "e8"
+        ],
+        [
+          "R41",
+          "e8"
+        ],
+        [
+          "J5",
+          "e39"
+        ],
+        [
+          "C21",
+          "e15"
+        ],
+        [
+          "U3",
+          "e59"
+        ],
+        [
+          "U3",
+          "e66"
+        ],
+        [
+          "C20",
+          "e15"
+        ],
+        [
+          "U3",
+          "e54"
+        ]
+      ],
+      "sourceTrackId": "19a231e541d25f25"
+    },
+    {
+      "id": "19a231e541d25f25_neck_1",
+      "width": 0.3,
+      "layer": 1,
+      "net": "_3V3",
+      "path": [
+        [
+          80.00020000003077,
+          53.45032930003077
+        ],
+        [
+          78.85009630001343,
+          52.30022560001344
+        ],
+        [
+          78.85009629999999,
+          50.9502283
+        ],
+        [
+          78.8500963,
+          49.0
+        ],
+        [
+          75.6001028,
+          49.0
+        ],
+        [
+          75.6001028,
+          50.9002284
+        ]
+      ],
+      "pads": [
+        [
+          "C11",
+          "e15"
+        ],
+        [
+          "U2",
+          "e14"
+        ],
+        [
+          "C12",
+          "e15"
+        ],
+        [
+          "R20",
+          "e8"
+        ],
+        [
+          "R21",
+          "e8"
+        ],
+        [
+          "C22",
+          "e15"
+        ],
+        [
+          "U4",
+          "e14"
+        ],
+        [
+          "FB1",
+          "e7"
+        ],
+        [
+          "P2",
+          "e18"
+        ],
+        [
+          "P3",
+          "e18"
+        ],
+        [
+          "J6",
+          "e36"
+        ],
+        [
+          "J6",
+          "e39"
+        ],
+        [
+          "J5",
+          "e36"
+        ],
+        [
+          "J5",
+          "e32"
+        ],
+        [
+          "J5",
+          "e31"
+        ],
+        [
+          "C42",
+          "e15"
+        ],
+        [
+          "U6",
+          "e35"
+        ],
+        [
+          "R40",
+          "e8"
+        ],
+        [
+          "R41",
+          "e8"
+        ],
+        [
+          "J5",
+          "e39"
+        ],
+        [
+          "C21",
+          "e15"
+        ],
+        [
+          "U3",
+          "e59"
+        ],
+        [
+          "U3",
+          "e66"
+        ],
+        [
+          "C20",
+          "e15"
+        ],
+        [
+          "U3",
+          "e54"
+        ]
+      ],
+      "sourceTrackId": "19a231e541d25f25"
+    },
+    {
+      "id": "520b97027074de66_via_move",
+      "width": 0.406,
+      "layer": 1,
+      "net": "USB1_5V",
+      "path": [
+        [
+          36.14920126,
+          69.50009976
+        ],
+        [
+          35.7001826,
+          69.5001912
+        ],
+        [
+          35.500183,
+          69.7001908
+        ],
+        [
+          35.4002,
+          69.7002
+        ]
+      ],
+      "pads": [
+        [
+          "C33",
+          "e15"
+        ],
+        [
+          "D2",
+          "e11"
+        ],
+        [
+          "C76",
+          "e15"
+        ],
+        [
+          "U9",
+          "e18"
+        ]
+      ],
+      "sourceTrackId": "520b97027074de66"
+    },
+    {
+      "id": "e51967714111baab_neck_0",
+      "width": 0.4064,
+      "layer": 2,
+      "net": "USB1_5V",
+      "path": [
+        [
+          35.4002,
+          69.7002
+        ],
+        [
+          35.4002,
+          68.8
+        ],
+        [
+          33.2,
+          68.8
+        ],
+        [
+          32.7001886,
+          69.4501913
+        ]
+      ],
+      "pads": [],
+      "sourceTrackId": "e51967714111baab"
+    },
+    {
+      "id": "8b87d23cc03d5d61_neck_0",
+      "width": 1.016,
+      "layer": 2,
+      "net": "USB1_5V",
+      "path": [
+        [
+          39.100175799999995,
+          69.7001908
+        ],
+        [
+          36.85099999999999,
+          69.7001908
+        ]
+      ],
+      "pads": [],
+      "sourceTrackId": "8b87d23cc03d5d61"
+    },
+    {
+      "id": "8b87d23cc03d5d61_neck_1",
+      "width": 0.4064,
+      "layer": 2,
+      "net": "USB1_5V",
+      "path": [
+        [
+          36.85099999999999,
+          69.7001908
+        ],
+        [
+          35.4002,
+          69.7002
+        ]
+      ],
+      "pads": [],
+      "sourceTrackId": "8b87d23cc03d5d61"
+    },
+    {
+      "id": "7bfba21c58d6f5f9_via_move",
+      "width": 0.406,
+      "layer": 1,
+      "net": "USB2_5V",
+      "path": [
+        [
+          61.14919952,
+          69.50009976
+        ],
+        [
+          60.70013259999999,
+          69.5001912
+        ],
+        [
+          60.500133,
+          69.7001908
+        ],
+        [
+          60.4001,
+          69.7002
+        ]
+      ],
+      "pads": [
+        [
+          "C34",
+          "e15"
+        ],
+        [
+          "D3",
+          "e11"
+        ],
+        [
+          "C77",
+          "e15"
+        ],
+        [
+          "U10",
+          "e18"
+        ]
+      ],
+      "sourceTrackId": "7bfba21c58d6f5f9"
+    },
+    {
+      "id": "db303be56bf95974_neck_0",
+      "width": 0.4064,
+      "layer": 2,
+      "net": "USB2_5V",
+      "path": [
+        [
+          60.4002,
+          69.7002
+        ],
+        [
+          60.4002,
+          68.8
+        ],
+        [
+          58.2,
+          68.8
+        ],
+        [
+          57.7001886,
+          69.4501913
+        ]
+      ],
+      "pads": [],
+      "sourceTrackId": "db303be56bf95974"
+    },
+    {
+      "id": "f9ab4d7ab76199a0_neck_0",
+      "width": 1.016,
+      "layer": 2,
+      "net": "USB2_5V",
+      "path": [
+        [
+          64.15012569999999,
+          69.7001908
+        ],
+        [
+          61.85099999999999,
+          69.7001908
+        ]
+      ],
+      "pads": [],
+      "sourceTrackId": "f9ab4d7ab76199a0"
+    },
+    {
+      "id": "f9ab4d7ab76199a0_neck_1",
+      "width": 0.4064,
+      "layer": 2,
+      "net": "USB2_5V",
+      "path": [
+        [
+          61.85099999999999,
+          69.7001908
+        ],
+        [
+          60.4001,
+          69.7002
+        ]
+      ],
+      "pads": [],
+      "sourceTrackId": "f9ab4d7ab76199a0"
+    }
+  ],
+  "widthOverrides": [
+    {
+      "sourceTrackId": "19a231e541d25f25",
+      "net": "_3V3",
+      "oldWidth": 1.016,
+      "localNewWidth": 0.3,
+      "window": [
+        74.0002,
+        47.9001,
+        80.0002,
+        53.9001
+      ]
+    },
+    {
+      "sourceTrackId": "e51967714111baab",
+      "net": "USB1_5V",
+      "oldWidth": 1.016,
+      "localNewWidth": 0.4064,
+      "window": [
+        30.851,
+        66.5001,
+        36.851,
+        72.5001
+      ]
+    },
+    {
+      "sourceTrackId": "8b87d23cc03d5d61",
+      "net": "USB1_5V",
+      "oldWidth": 1.016,
+      "localNewWidth": 0.4064,
+      "window": [
+        30.851,
+        66.5001,
+        36.851,
+        72.5001
+      ]
+    },
+    {
+      "sourceTrackId": "db303be56bf95974",
+      "net": "USB2_5V",
+      "oldWidth": 1.016,
+      "localNewWidth": 0.4064,
+      "window": [
+        55.851,
+        66.5001,
+        61.851,
+        72.5001
+      ]
+    },
+    {
+      "sourceTrackId": "f9ab4d7ab76199a0",
+      "net": "USB2_5V",
+      "oldWidth": 1.016,
+      "localNewWidth": 0.4064,
+      "window": [
+        55.851,
+        66.5001,
+        61.851,
+        72.5001
+      ]
+    }
+  ],
+  "viaMoves": [
+    {
+      "id": "a5f5ae7db02bc589",
+      "net": "USB1_5V",
+      "oldLocation": [
+        35.2002,
+        69.7002
+      ],
+      "newLocation": [
+        35.4002,
+        69.7002
+      ],
+      "size": [
+        0.610108,
+        0.305054
+      ],
+      "minimumForeignCopperClearance": 0.2145501483119199,
+      "minimumViaHoleEdgeClearance": 0.5188423160932648
+    },
+    {
+      "id": "aab251a059d43854",
+      "net": "USB2_5V",
+      "oldLocation": [
+        60.2001,
+        69.7002
+      ],
+      "newLocation": [
+        60.4001,
+        69.7002
+      ],
+      "size": [
+        0.610108,
+        0.305054
+      ],
+      "minimumForeignCopperClearance": 0.2144531451866041,
+      "minimumViaHoleEdgeClearance": 0.5187453107752469
+    }
+  ],
+  "baseGroundRevision": "GND补线候选_revision02.json",
+  "groundTracks": [
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          33.851000000000006,
+          69.5001
+        ],
+        [
+          34.601000000000006,
+          69.5001
+        ]
+      ],
+      "targetPad": "D2.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          58.851000000000006,
+          69.5001
+        ],
+        [
+          59.601000000000006,
+          69.5001
+        ]
+      ],
+      "targetPad": "D3.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          77.0002,
+          50.9001
+        ],
+        [
+          78.06086017177982,
+          49.83943982822018
+        ]
+      ],
+      "targetPad": "C42.2"
+    }
+  ],
+  "groundVias": [
+    {
+      "net": "GND",
+      "point": [
+        34.601000000000006,
+        69.5001
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "D2.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.06149372618745019,
+      "foreignCopperClearance": 0.17230343968783954,
+      "holeEdgeClearance": 0.5192097299318184
+    },
+    {
+      "net": "GND",
+      "point": [
+        59.601000000000006,
+        69.5001
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "D3.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.06149372618745019,
+      "foreignCopperClearance": 0.17230343968783954,
+      "holeEdgeClearance": 0.5191127268065027
+    },
+    {
+      "net": "GND",
+      "point": [
+        78.06086017177982,
+        49.83943982822018
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C42.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.7472772631396082,
+      "foreignCopperClearance": 0.21684871971675126,
+      "holeEdgeClearance": 2.2405774170570103
+    }
+  ],
+  "supplyGeometryAudit": [
+    {
+      "id": "19a231e541d25f25_neck_0",
+      "sourceTrackId": "19a231e541d25f25",
+      "net": "_3V3",
+      "layer": 1,
+      "minimumForeignCopperClearance": 0.41798155214196603
+    },
+    {
+      "id": "19a231e541d25f25_neck_1",
+      "sourceTrackId": "19a231e541d25f25",
+      "net": "_3V3",
+      "layer": 1,
+      "minimumForeignCopperClearance": 0.3342361282201639
+    },
+    {
+      "id": "520b97027074de66_via_move",
+      "sourceTrackId": "520b97027074de66",
+      "net": "USB1_5V",
+      "layer": 1,
+      "minimumForeignCopperClearance": 0.2720007040111767
+    },
+    {
+      "id": "e51967714111baab_neck_0",
+      "sourceTrackId": "e51967714111baab",
+      "net": "USB1_5V",
+      "layer": 2,
+      "minimumForeignCopperClearance": 0.19190000000000398
+    },
+    {
+      "id": "8b87d23cc03d5d61_neck_0",
+      "sourceTrackId": "8b87d23cc03d5d61",
+      "net": "USB1_5V",
+      "layer": 2,
+      "minimumForeignCopperClearance": 0.6438755169597141
+    },
+    {
+      "id": "8b87d23cc03d5d61_neck_1",
+      "sourceTrackId": "8b87d23cc03d5d61",
+      "net": "USB1_5V",
+      "layer": 2,
+      "minimumForeignCopperClearance": 0.316281397485776
+    },
+    {
+      "id": "7bfba21c58d6f5f9_via_move",
+      "sourceTrackId": "7bfba21c58d6f5f9",
+      "net": "USB2_5V",
+      "layer": 1,
+      "minimumForeignCopperClearance": 0.2720007040102814
+    },
+    {
+      "id": "db303be56bf95974_neck_0",
+      "sourceTrackId": "db303be56bf95974",
+      "net": "USB2_5V",
+      "layer": 2,
+      "minimumForeignCopperClearance": 0.19190000000000398
+    },
+    {
+      "id": "f9ab4d7ab76199a0_neck_0",
+      "sourceTrackId": "f9ab4d7ab76199a0",
+      "net": "USB2_5V",
+      "layer": 2,
+      "minimumForeignCopperClearance": 0.6438755169597141
+    },
+    {
+      "id": "f9ab4d7ab76199a0_neck_1",
+      "sourceTrackId": "f9ab4d7ab76199a0",
+      "net": "USB2_5V",
+      "layer": 2,
+      "minimumForeignCopperClearance": 0.31618439436481743
+    }
+  ],
+  "minimumSupplyForeignCopperClearance": 0.19190000000000398,
+  "sourceSHA256": "0b3f83368d74a8e3f2d8482f58bd34a4843dc6b7cbd0e106fe5686ad483beec7",
+  "schemaNotes": "Use removeTrackIds + replacementTracks + viaMoves; append groundTracks/groundVias to GND revision02. widthOverrides is descriptive, do not apply twice.",
+  "counts": {
+    "removeTrackIds": 7,
+    "replacementTracks": 10,
+    "viaMoves": 2,
+    "groundTracks": 3,
+    "groundVias": 3
+  }
+}

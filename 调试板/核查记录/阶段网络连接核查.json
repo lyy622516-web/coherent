@@ -1,0 +1,12 @@
+{
+  "scope": "仅验证阶段原理图147个已规划引脚的网络归属；不代表整板功能/ERC/DRC通过",
+  "plannedPins": 147,
+  "checkedPins": 147,
+  "mismatches": [],
+  "sharedUart": {
+    "usbTx": "USB_UART_TX",
+    "ethTx": "ETH_UART_TX",
+    "gateOutput": "PF1_RX0",
+    "terminalRx": "PF1_RX0"
+  }
+}

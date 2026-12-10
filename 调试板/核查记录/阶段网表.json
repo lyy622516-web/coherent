@@ -1,0 +1,2860 @@
+{
+  "version": "2.0.0",
+  "projectId": "f1467b23d936ce61a8db456c3aadad78ed15b13ff1683baed4886a4b7f9dde82",
+  "components": {
+    "gge1": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "9556b0f68c160824",
+        "Footprint": "dfbccf181892739a",
+        "PCB Layer": "Default",
+        "Name": "CH341T",
+        "Designator": "U3",
+        "Symbol": "6808a5ce54686c3f",
+        "Unique ID": "gge1",
+        "LCSC Part Name": "USB总线转接芯片CH341",
+        "Supplier Part": "C23971",
+        "Manufacturer": "WCH(沁恒)",
+        "Manufacturer Part": "CH341T",
+        "Supplier Footprint": "SSOP-20-208mil",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CH341T/24711.html",
+        "Supplier": "LCSC",
+        "3D Model": "3e68f31b404d46d596fbe252d5600678",
+        "3D Model Title": "SSOP-20_L7.3-W5.3-H2.0-LS8.0-P0.65",
+        "3D Model Transform": "287.401,307.086,0,0,0,0,0.0005,0,0",
+        "Applications Function": "USB转UART",
+        "USB Protocol": "USB 2.0",
+        "Number of Channels": "-",
+        "Voltage - Supply": "5V；3.3V",
+        "Data Rate": "2Mbps",
+        "Operating Temperature": "-20℃~+70℃",
+        "Current - Supply": "30mA",
+        "Quiescent Supply Current": "-",
+        "Features": "可编程波特率；硬件流控支持；上电复位",
+        "Description": "应用功能:USB转UART;USB协议版本:USB 2.0;通道数:-;数据速率:2Mbps;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I2",
+        "DeviceName": "CH341T",
+        "FootprintName": "SSOP-20_L7.5-W5.2-P0.65-LS8.0-BL"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "ACT#",
+          "number": "1",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "ROV#",
+          "number": "2",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "TXD",
+          "number": "3",
+          "net": "USB_UART_TX",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        },
+        "4": {
+          "name": "RXD",
+          "number": "4",
+          "net": "PF0_TX0",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "4"
+          }
+        },
+        "5": {
+          "name": "INT#",
+          "number": "5",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "5"
+          }
+        },
+        "6": {
+          "name": "V3",
+          "number": "6",
+          "net": "_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "6"
+          }
+        },
+        "7": {
+          "name": "UD+",
+          "number": "7",
+          "net": "HUB_DN3_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "7"
+          }
+        },
+        "8": {
+          "name": "UD-",
+          "number": "8",
+          "net": "HUB_DN3_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "8"
+          }
+        },
+        "9": {
+          "name": "XI",
+          "number": "9",
+          "net": "UART_XI",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "9"
+          }
+        },
+        "10": {
+          "name": "XO",
+          "number": "10",
+          "net": "UART_XO",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "10"
+          }
+        },
+        "11": {
+          "name": "GND",
+          "number": "11",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "11"
+          }
+        },
+        "12": {
+          "name": "GND",
+          "number": "12",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "12"
+          }
+        },
+        "13": {
+          "name": "VCC",
+          "number": "13",
+          "net": "_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "13"
+          }
+        },
+        "14": {
+          "name": "NC",
+          "number": "14",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "14"
+          }
+        },
+        "15": {
+          "name": "SDA",
+          "number": "15",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "15"
+          }
+        },
+        "16": {
+          "name": "SCL",
+          "number": "16",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "16"
+          }
+        },
+        "17": {
+          "name": "RDY#",
+          "number": "17",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "17"
+          }
+        },
+        "18": {
+          "name": "TNOW",
+          "number": "18",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "18"
+          }
+        },
+        "19": {
+          "name": "TEN#",
+          "number": "19",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "19"
+          }
+        },
+        "20": {
+          "name": "VCC",
+          "number": "20",
+          "net": "_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "20"
+          }
+        }
+      }
+    },
+    "gge2": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "62aaadf699765e34",
+        "Footprint": "5764e83745a08814",
+        "PCB Layer": "Default",
+        "Symbol": "a8e50a3a9c9dd8da",
+        "Designator": "U4",
+        "Unique ID": "gge2",
+        "LCSC Part Name": "单路 2 输入正与门",
+        "Supplier Part": "C7666",
+        "Manufacturer": "TI(德州仪器)",
+        "Manufacturer Part": "SN74LVC1G08DBVR",
+        "Supplier Footprint": "SOT-23-5",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://www.ti.com/cn/lit/ds/symlink/sn74lvc1g08.pdf",
+        "Supplier": "LCSC",
+        "3D Model": "0a2a1b8f50944f73965918ad6e5fe167",
+        "3D Model Title": "SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95",
+        "3D Model Transform": "114.173,109.636,0,180,0,0,0,0,0",
+        "Logic Type": "与门",
+        "Number of Gates": "1",
+        "Voltage - Supply": "1.65V~5.5V",
+        "Quiescent Current": "10uA",
+        "Current - Output Low(IOL)": "32mA",
+        "Current - Output High(IOH)": "32mA",
+        "Input Logic Level - High": "2V；1.7V",
+        "Input Logic Level - Low": "800mV；700mV",
+        "Output Logic Level - High": "1.9V；2.3V；1.2V；3.8V",
+        "Output Logic Level - Low": "550mV；300mV；450mV",
+        "Series": "74LVC系列",
+        "Propagation Delay": "4ns@5V,50pF",
+        "Operating Temperature": "-40℃~+125℃",
+        "Inputs per Gates": "2",
+        "Features": "局部关断模式；过压容忍输入；带电插入保护；后驱动保护",
+        "Name": "={Manufacturer Part}",
+        "Description": "逻辑类型:与门;门电路数量:1;工作电压:1.65V~5.5V;静态电流(Iq):10uA;传播延迟(tpd):4ns@5V,50pF;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I3",
+        "DeviceName": "SN74LVC1G08DBVR",
+        "FootprintName": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "A",
+          "number": "1",
+          "net": "USB_UART_TX",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "B",
+          "number": "2",
+          "net": "ETH_UART_TX",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "GND",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        },
+        "4": {
+          "name": "Y",
+          "number": "4",
+          "net": "PF1_RX0",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "4"
+          }
+        },
+        "5": {
+          "name": "VCC",
+          "number": "5",
+          "net": "_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "5"
+          }
+        }
+      }
+    },
+    "gge3": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "2d5275409561ff57",
+        "Footprint": "3c7333fdc6a9fc7e",
+        "PCB Layer": "Default",
+        "Name": "CC0603KRX7R9BB104",
+        "Designator": "C20",
+        "Symbol": "6e7118731ad2f227",
+        "Unique ID": "gge3",
+        "LCSC Part Name": "100nF ±10% 50V",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+        "Supplier": "LCSC",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "100nF",
+        "Tolerance": "±10%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "X7R",
+        "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I4",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "FootprintName": "C0603"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "gge4": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "2d5275409561ff57",
+        "Footprint": "3c7333fdc6a9fc7e",
+        "PCB Layer": "Default",
+        "Name": "CC0603KRX7R9BB104",
+        "Designator": "C21",
+        "Symbol": "6e7118731ad2f227",
+        "Unique ID": "gge4",
+        "LCSC Part Name": "100nF ±10% 50V",
+        "Supplier Part": "C14663",
+        "Manufacturer": "YAGEO(国巨)",
+        "Manufacturer Part": "CC0603KRX7R9BB104",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CC0603KRX7R9BB104/15331.html",
+        "Supplier": "LCSC",
+        "3D Model": "ac125912035d415993ca9572d50418b1",
+        "3D Model Title": "C0603_L1.6-W0.8-H0.8",
+        "3D Model Transform": "62.992,31.496,0,0,0,0,0,0,0",
+        "Value": "100nF",
+        "Tolerance": "±10%",
+        "Voltage Rating": "50V",
+        "Temperature Coefficient": "X7R",
+        "Description": "容值:100nF;精度:±10%;额定电压:50V;温度系数:X7R;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I5",
+        "DeviceName": "CC0603KRX7R9BB104",
+        "FootprintName": "C0603"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "gge5": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "00fb5ffff8d9b256",
+        "Footprint": "215fe3831adad688",
+        "PCB Layer": "Default",
+        "Symbol": "7cdd84b0391cb286",
+        "Designator": "R20",
+        "Unique ID": "gge5",
+        "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+        "Supplier Part": "C25804",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF1002T5E",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+        "Supplier": "LCSC",
+        "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+        "3D Model Title": "R0603",
+        "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+        "Type": "厚膜电阻",
+        "Value": "10kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "100mW",
+        "Voltage-Supply(Max)": "75V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Name": "={Value}",
+        "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I6",
+        "DeviceName": "0603WAF1002T5E",
+        "FootprintName": "R0603"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "USB_UART_TX",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "gge6": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "00fb5ffff8d9b256",
+        "Footprint": "215fe3831adad688",
+        "PCB Layer": "Default",
+        "Symbol": "7cdd84b0391cb286",
+        "Designator": "R21",
+        "Unique ID": "gge6",
+        "LCSC Part Name": "厚膜电阻 10kΩ ±1% 100mW",
+        "Supplier Part": "C25804",
+        "Manufacturer": "UNI-ROYAL(厚声)",
+        "Manufacturer Part": "0603WAF1002T5E",
+        "Supplier Footprint": "0603",
+        "JLCPCB Part Class": "Basic Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/0603WAF1002T5E/26547.html",
+        "Supplier": "LCSC",
+        "3D Model": "fc143cca1e79419f9cd78b61e9279f08",
+        "3D Model Title": "R0603",
+        "3D Model Transform": "31.8897,63.7794,0,90,0,0,0,0,0",
+        "Type": "厚膜电阻",
+        "Value": "10kΩ",
+        "Tolerance": "±1%",
+        "Power(Watts)": "100mW",
+        "Voltage-Supply(Max)": "75V",
+        "Temperature Coefficient": "±100ppm/℃",
+        "Operating Temperature": "-55℃~+155℃",
+        "Name": "={Value}",
+        "Description": "电阻类型:厚膜电阻;阻值:10kΩ;精度:±1%;功率:100mW;工作电压:75V;温度系数:±100ppm/℃;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$1I7",
+        "DeviceName": "0603WAF1002T5E",
+        "FootprintName": "R0603"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "ETH_UART_TX",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        }
+      }
+    },
+    "gge7": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "af04d6242cb23d3a",
+        "Footprint": "47fa4d3148ca23a2",
+        "PCB Layer": "Default",
+        "Name": "CH334F_C5187527",
+        "Designator": "U5",
+        "Symbol": "1f59c85b03862d92",
+        "Unique ID": "gge7",
+        "LCSC Part Name": "4端口USB HUB控制器芯片，支持USB2.0协议，多模式工作",
+        "Supplier Part": "C5187527",
+        "Manufacturer": "WCH(沁恒)",
+        "Manufacturer Part": "CH334F",
+        "Supplier Footprint": "QFN-24(4x4)",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CH334F/5860925.html",
+        "Supplier": "LCSC",
+        "3D Model": "7b2eaf4dfde34f7bad043e7c87d4c3c5",
+        "3D Model Title": "QFN-24_L4.0-W4.0-P0.50-BL-EP2.8",
+        "3D Model Transform": "158.267,158.267,0,0,0,0,0,0,0",
+        "type": "集线器",
+        "USB Protocol": "USB 2.0",
+        "Data Rate": "480Mbps",
+        "Voltage - Supply": "5V；3.3V",
+        "Operating Temperature": "-40℃~+85℃",
+        "Memory Interface": "I2C",
+        "Current - Supply": "85mA",
+        "Quiescent Supply Current": "0.4mA",
+        "Number of Channels": "4",
+        "Features": "端口状态监测；内部稳压器；端口电源开关控制；ESD保护；低功耗模式；上电复位；过流保护",
+        "Description": "CH334和CH335是符合USB2.0协议规范的4端口USBHUB控制器芯片，上行端口支持USB2.0高速和全速，下行端口支持USB2.0高速480Mbps、全速12Mbps和低速1.5Mbps。",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I2",
+        "DeviceName": "CH334F_C5187527",
+        "FootprintName": "QFN-24_L4.0-W4.0-P0.50-BL-EP2.8"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "OVCUR#",
+          "number": "1",
+          "net": "HUB_OVCUR_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "NC.",
+          "number": "2",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "XO",
+          "number": "3",
+          "net": "HUB_XO",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        },
+        "4": {
+          "name": "XI",
+          "number": "4",
+          "net": "HUB_XI",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "4"
+          }
+        },
+        "5": {
+          "name": "DM4",
+          "number": "5",
+          "net": "HUB_DN4_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "5"
+          }
+        },
+        "6": {
+          "name": "DP4",
+          "number": "6",
+          "net": "HUB_DN4_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "6"
+          }
+        },
+        "7": {
+          "name": "DM3",
+          "number": "7",
+          "net": "HUB_DN3_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "7"
+          }
+        },
+        "8": {
+          "name": "DP3",
+          "number": "8",
+          "net": "HUB_DN3_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "8"
+          }
+        },
+        "9": {
+          "name": "DM2",
+          "number": "9",
+          "net": "HUB_DN2_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "9"
+          }
+        },
+        "10": {
+          "name": "DP2",
+          "number": "10",
+          "net": "HUB_DN2_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "10"
+          }
+        },
+        "11": {
+          "name": "DM1",
+          "number": "11",
+          "net": "HUB_DN1_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "11"
+          }
+        },
+        "12": {
+          "name": "DP1",
+          "number": "12",
+          "net": "HUB_DN1_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "12"
+          }
+        },
+        "13": {
+          "name": "LED3/SCL",
+          "number": "13",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "13"
+          }
+        },
+        "14": {
+          "name": "DMU",
+          "number": "14",
+          "net": "USB_UP_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "14"
+          }
+        },
+        "15": {
+          "name": "DPU",
+          "number": "15",
+          "net": "USB_UP_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "15"
+          }
+        },
+        "16": {
+          "name": "RESET#/CDP",
+          "number": "16",
+          "net": "HUB_RESET_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "16"
+          }
+        },
+        "17": {
+          "name": "NC",
+          "number": "17",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "17"
+          }
+        },
+        "18": {
+          "name": "PSELF",
+          "number": "18",
+          "net": "_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "18"
+          }
+        },
+        "19": {
+          "name": "V5",
+          "number": "19",
+          "net": "_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "19"
+          }
+        },
+        "20": {
+          "name": "VDD33",
+          "number": "20",
+          "net": "_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "20"
+          }
+        },
+        "21": {
+          "name": "LED4/SDA",
+          "number": "21",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "21"
+          }
+        },
+        "22": {
+          "name": "LED1",
+          "number": "22",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "22"
+          }
+        },
+        "23": {
+          "name": "LED2",
+          "number": "23",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "23"
+          }
+        },
+        "24": {
+          "name": "PWREN#",
+          "number": "24",
+          "net": "HUB_PWREN_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "24"
+          }
+        },
+        "25": {
+          "name": "GND",
+          "number": "25",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "25"
+          }
+        }
+      }
+    },
+    "gge8": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "a589d4b8e8392425",
+        "Footprint": "594d78a49b5605c9",
+        "PCB Layer": "Default",
+        "Symbol": "7f973dd83f14a91d",
+        "Designator": "J2",
+        "Unique ID": "gge8",
+        "LCSC Part Name": "Type-C 母 卧贴",
+        "Supplier Part": "C165948",
+        "Manufacturer": "韩国韩荣",
+        "Manufacturer Part": "TYPE-C-31-M-12",
+        "Supplier Footprint": "SMD",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/177331.html",
+        "Supplier": "LCSC",
+        "3D Model": "2a22bb5af8894b85972aeeacf9cd92d0",
+        "3D Model Title": "USB-C_SMD-TYPE-C-31-M-12_1",
+        "3D Model Transform": "351.9678,311.023,0,180,0,0,0,-43.307,-33.465",
+        "Connector Type": "Type-C",
+        "Protocol Standard": "-",
+        "Gender": "母",
+        "Mounting Type": "卧贴",
+        "Number of Contacts": "16P",
+        "Number of Ports": "1",
+        "Current Rating-Power": "5A",
+        "Voltage Rating": "20V",
+        "Connect-Disconnect Life": "1万次",
+        "Length": "7.35mm",
+        "Operating Temperature": "-30℃~+80℃",
+        "Name": "={Manufacturer Part}",
+        "Description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I3",
+        "DeviceName": "TYPE-C-31-M-12",
+        "FootprintName": "USB-C_SMD-TYPE-C-31-M-12_1"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "EH",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "EH",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "EH",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        },
+        "4": {
+          "name": "EH",
+          "number": "4",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "4"
+          }
+        },
+        "A1B12": {
+          "name": "GND",
+          "number": "A1B12",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A1B12"
+          }
+        },
+        "A4B9": {
+          "name": "VBUS",
+          "number": "A4B9",
+          "net": "PC_VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A4B9"
+          }
+        },
+        "B8": {
+          "name": "SBU2",
+          "number": "B8",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B8"
+          }
+        },
+        "A5": {
+          "name": "CC1",
+          "number": "A5",
+          "net": "USB_UP_CC1",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A5"
+          }
+        },
+        "B7": {
+          "name": "DN2",
+          "number": "B7",
+          "net": "USB_UP_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B7"
+          }
+        },
+        "A6": {
+          "name": "DP1",
+          "number": "A6",
+          "net": "USB_UP_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A6"
+          }
+        },
+        "A7": {
+          "name": "DN1",
+          "number": "A7",
+          "net": "USB_UP_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A7"
+          }
+        },
+        "B6": {
+          "name": "DP2",
+          "number": "B6",
+          "net": "USB_UP_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B6"
+          }
+        },
+        "A8": {
+          "name": "SBU1",
+          "number": "A8",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A8"
+          }
+        },
+        "B5": {
+          "name": "CC2",
+          "number": "B5",
+          "net": "USB_UP_CC2",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B5"
+          }
+        },
+        "B4A9": {
+          "name": "VBUS",
+          "number": "B4A9",
+          "net": "PC_VBUS",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B4A9"
+          }
+        },
+        "B1A12": {
+          "name": "GND",
+          "number": "B1A12",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B1A12"
+          }
+        }
+      }
+    },
+    "gge9": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "a589d4b8e8392425",
+        "Footprint": "594d78a49b5605c9",
+        "PCB Layer": "Default",
+        "Symbol": "7f973dd83f14a91d",
+        "Designator": "J3",
+        "Unique ID": "gge9",
+        "LCSC Part Name": "Type-C 母 卧贴",
+        "Supplier Part": "C165948",
+        "Manufacturer": "韩国韩荣",
+        "Manufacturer Part": "TYPE-C-31-M-12",
+        "Supplier Footprint": "SMD",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/177331.html",
+        "Supplier": "LCSC",
+        "3D Model": "2a22bb5af8894b85972aeeacf9cd92d0",
+        "3D Model Title": "USB-C_SMD-TYPE-C-31-M-12_1",
+        "3D Model Transform": "351.9678,311.023,0,180,0,0,0,-43.307,-33.465",
+        "Connector Type": "Type-C",
+        "Protocol Standard": "-",
+        "Gender": "母",
+        "Mounting Type": "卧贴",
+        "Number of Contacts": "16P",
+        "Number of Ports": "1",
+        "Current Rating-Power": "5A",
+        "Voltage Rating": "20V",
+        "Connect-Disconnect Life": "1万次",
+        "Length": "7.35mm",
+        "Operating Temperature": "-30℃~+80℃",
+        "Name": "={Manufacturer Part}",
+        "Description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I4",
+        "DeviceName": "TYPE-C-31-M-12",
+        "FootprintName": "USB-C_SMD-TYPE-C-31-M-12_1"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "EH",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "EH",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "EH",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        },
+        "4": {
+          "name": "EH",
+          "number": "4",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "4"
+          }
+        },
+        "A1B12": {
+          "name": "GND",
+          "number": "A1B12",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A1B12"
+          }
+        },
+        "A4B9": {
+          "name": "VBUS",
+          "number": "A4B9",
+          "net": "USB1_5V",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A4B9"
+          }
+        },
+        "B8": {
+          "name": "SBU2",
+          "number": "B8",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B8"
+          }
+        },
+        "A5": {
+          "name": "CC1",
+          "number": "A5",
+          "net": "HUB_DN1_CC1",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A5"
+          }
+        },
+        "B7": {
+          "name": "DN2",
+          "number": "B7",
+          "net": "HUB_DN1_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B7"
+          }
+        },
+        "A6": {
+          "name": "DP1",
+          "number": "A6",
+          "net": "HUB_DN1_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A6"
+          }
+        },
+        "A7": {
+          "name": "DN1",
+          "number": "A7",
+          "net": "HUB_DN1_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A7"
+          }
+        },
+        "B6": {
+          "name": "DP2",
+          "number": "B6",
+          "net": "HUB_DN1_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B6"
+          }
+        },
+        "A8": {
+          "name": "SBU1",
+          "number": "A8",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A8"
+          }
+        },
+        "B5": {
+          "name": "CC2",
+          "number": "B5",
+          "net": "HUB_DN1_CC2",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B5"
+          }
+        },
+        "B4A9": {
+          "name": "VBUS",
+          "number": "B4A9",
+          "net": "USB1_5V",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B4A9"
+          }
+        },
+        "B1A12": {
+          "name": "GND",
+          "number": "B1A12",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B1A12"
+          }
+        }
+      }
+    },
+    "gge10": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "a589d4b8e8392425",
+        "Footprint": "594d78a49b5605c9",
+        "PCB Layer": "Default",
+        "Symbol": "7f973dd83f14a91d",
+        "Designator": "J4",
+        "Unique ID": "gge10",
+        "LCSC Part Name": "Type-C 母 卧贴",
+        "Supplier Part": "C165948",
+        "Manufacturer": "韩国韩荣",
+        "Manufacturer Part": "TYPE-C-31-M-12",
+        "Supplier Footprint": "SMD",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/TYPE-C-31-M-12/177331.html",
+        "Supplier": "LCSC",
+        "3D Model": "2a22bb5af8894b85972aeeacf9cd92d0",
+        "3D Model Title": "USB-C_SMD-TYPE-C-31-M-12_1",
+        "3D Model Transform": "351.9678,311.023,0,180,0,0,0,-43.307,-33.465",
+        "Connector Type": "Type-C",
+        "Protocol Standard": "-",
+        "Gender": "母",
+        "Mounting Type": "卧贴",
+        "Number of Contacts": "16P",
+        "Number of Ports": "1",
+        "Current Rating-Power": "5A",
+        "Voltage Rating": "20V",
+        "Connect-Disconnect Life": "1万次",
+        "Length": "7.35mm",
+        "Operating Temperature": "-30℃~+80℃",
+        "Name": "={Manufacturer Part}",
+        "Description": "连接器类型:Type-C;协议标准:-;公母:母;安装方式:卧贴;触点数量:16P;端口数量:1;额定电流 - 电源:5A;工作温度:-30℃~+80℃;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$2I5",
+        "DeviceName": "TYPE-C-31-M-12",
+        "FootprintName": "USB-C_SMD-TYPE-C-31-M-12_1"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "EH",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "EH",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "EH",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        },
+        "4": {
+          "name": "EH",
+          "number": "4",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "4"
+          }
+        },
+        "A1B12": {
+          "name": "GND",
+          "number": "A1B12",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A1B12"
+          }
+        },
+        "A4B9": {
+          "name": "VBUS",
+          "number": "A4B9",
+          "net": "USB2_5V",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A4B9"
+          }
+        },
+        "B8": {
+          "name": "SBU2",
+          "number": "B8",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B8"
+          }
+        },
+        "A5": {
+          "name": "CC1",
+          "number": "A5",
+          "net": "HUB_DN2_CC1",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A5"
+          }
+        },
+        "B7": {
+          "name": "DN2",
+          "number": "B7",
+          "net": "HUB_DN2_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B7"
+          }
+        },
+        "A6": {
+          "name": "DP1",
+          "number": "A6",
+          "net": "HUB_DN2_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A6"
+          }
+        },
+        "A7": {
+          "name": "DN1",
+          "number": "A7",
+          "net": "HUB_DN2_DM",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A7"
+          }
+        },
+        "B6": {
+          "name": "DP2",
+          "number": "B6",
+          "net": "HUB_DN2_DP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B6"
+          }
+        },
+        "A8": {
+          "name": "SBU1",
+          "number": "A8",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "A8"
+          }
+        },
+        "B5": {
+          "name": "CC2",
+          "number": "B5",
+          "net": "HUB_DN2_CC2",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B5"
+          }
+        },
+        "B4A9": {
+          "name": "VBUS",
+          "number": "B4A9",
+          "net": "USB2_5V",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B4A9"
+          }
+        },
+        "B1A12": {
+          "name": "GND",
+          "number": "B1A12",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "B1A12"
+          }
+        }
+      }
+    },
+    "gge11": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "ca74f14facbb7024",
+        "Footprint": "6fe166b628ea76a5",
+        "PCB Layer": "Default",
+        "Name": "CH9120",
+        "Designator": "U6",
+        "Symbol": "5b730954ac3e2d81",
+        "Unique ID": "gge11",
+        "LCSC Part Name": "网络串口透传芯片 CH9120 停产",
+        "Supplier Part": "C2681747",
+        "Manufacturer": "WCH(沁恒)",
+        "Manufacturer Part": "CH9120",
+        "Supplier Footprint": "QFN-28-EP(4x4)",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/CH9120/2775453.html",
+        "Supplier": "LCSC",
+        "3D Model": "c78da966bbfe496093d1497d2f4d66af",
+        "3D Model Title": "WQFN-28_L4.0-W4.0-H0.9-P0.40-BL-EP",
+        "3D Model Transform": "157.48,157.48,0,90,0,0,0,0,0",
+        "MAC Interface": "MDI",
+        "Voltage - Supply": "3.3V",
+        "Integrated PHY": "是",
+        "Operating Temperature": "-40℃~+85℃",
+        "Communication Interface": "UART",
+        "Memory Space": "-",
+        "Ethernet Speed Standards": "-",
+        "Features": "-",
+        "Description": "CH9120是一款网络串口透传芯片。内部集成TCP/IP协议栈，可实现网络数据包和串口数据的双向透明传输，具有TCP CLIENT、TCP SERVER、UDP CLIENT、UDP SERVER 4种工作模式。串口波特率最高可支持到921600bps。可通过上位机软件或者串口命令轻松配置，方便快捷。",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$3I2",
+        "DeviceName": "CH9120",
+        "FootprintName": "WQFN-28_L4.0-W4.0-P0.40-BL-EP"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "NC",
+          "number": "1",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "NC",
+          "number": "2",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "VCC",
+          "number": "3",
+          "net": "CH_VCC",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        },
+        "4": {
+          "name": "VCC",
+          "number": "4",
+          "net": "CH_VCC",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "4"
+          }
+        },
+        "5": {
+          "name": "VDD",
+          "number": "5",
+          "net": "_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "5"
+          }
+        },
+        "6": {
+          "name": "RXD",
+          "number": "6",
+          "net": "PF0_TX0",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "6"
+          }
+        },
+        "7": {
+          "name": "TXD",
+          "number": "7",
+          "net": "ETH_UART_TX",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "7"
+          }
+        },
+        "8": {
+          "name": "RXP",
+          "number": "8",
+          "net": "CH_RXP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "8"
+          }
+        },
+        "9": {
+          "name": "RXN",
+          "number": "9",
+          "net": "CH_RXN",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "9"
+          }
+        },
+        "10": {
+          "name": "TXP",
+          "number": "10",
+          "net": "CH_TXP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "10"
+          }
+        },
+        "11": {
+          "name": "TXN",
+          "number": "11",
+          "net": "CH_TXN",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "11"
+          }
+        },
+        "12": {
+          "name": "NC",
+          "number": "12",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "12"
+          }
+        },
+        "13": {
+          "name": "NC",
+          "number": "13",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "13"
+          }
+        },
+        "14": {
+          "name": "ACT",
+          "number": "14",
+          "net": "CH_ACT",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "14"
+          }
+        },
+        "15": {
+          "name": "LINK",
+          "number": "15",
+          "net": "CH_LINK",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "15"
+          }
+        },
+        "16": {
+          "name": "RSTI",
+          "number": "16",
+          "net": "CH_RSTI_N",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "16"
+          }
+        },
+        "17": {
+          "name": "RUN",
+          "number": "17",
+          "net": "CH_RUN",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "17"
+          }
+        },
+        "18": {
+          "name": "XO",
+          "number": "18",
+          "net": "CH_XO",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "18"
+          }
+        },
+        "19": {
+          "name": "XI",
+          "number": "19",
+          "net": "CH_XI",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "19"
+          }
+        },
+        "20": {
+          "name": "VREF",
+          "number": "20",
+          "net": "CH_VREF",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "20"
+          }
+        },
+        "21": {
+          "name": "NC",
+          "number": "21",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "21"
+          }
+        },
+        "22": {
+          "name": "VCC",
+          "number": "22",
+          "net": "CH_VCC",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "22"
+          }
+        },
+        "23": {
+          "name": "CFGEN",
+          "number": "23",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "23"
+          }
+        },
+        "24": {
+          "name": "NC",
+          "number": "24",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "24"
+          }
+        },
+        "25": {
+          "name": "RS485DIR",
+          "number": "25",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "25"
+          }
+        },
+        "26": {
+          "name": "CFG0",
+          "number": "26",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "26"
+          }
+        },
+        "27": {
+          "name": "RSET",
+          "number": "27",
+          "net": "CH_FACTORY_RESET",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "27"
+          }
+        },
+        "28": {
+          "name": "TXPCS",
+          "number": "28",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "28"
+          }
+        },
+        "29": {
+          "name": "EP",
+          "number": "29",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "29"
+          }
+        }
+      }
+    },
+    "gge12": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "3fae81218b7c87cb",
+        "Footprint": "7f3e946bbb8bd858",
+        "PCB Layer": "Default",
+        "Symbol": "45c137e61915f2ba",
+        "Designator": "U1",
+        "Unique ID": "gge12",
+        "LCSC Part Name": "降压型 2A 4.5V~18V",
+        "Supplier Part": "C88474",
+        "Manufacturer": "Silergy(矽力杰)",
+        "Manufacturer Part": "SY8120B1ABC",
+        "Supplier Footprint": "SOT-23-6",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/SY8120B1ABC/89654.html",
+        "Supplier": "LCSC",
+        "3D Model": "18da8f6c14a34920b3e136b5c401a119",
+        "3D Model Title": "SOT-23-6_L2.9-W1.6-H1.5-LS2.8-P0.95",
+        "3D Model Transform": "110.236,113.364,0,90,0,0,0.0005,0.0005,0",
+        "Function": "降压型",
+        "Voltage - Supply": "4.5V~18V",
+        "Output Voltage": "-",
+        "Output Current": "2A",
+        "Frequency - Switching": "500kHz",
+        "Operating Temperature": "-40℃~+85℃@(TA)",
+        "Synchronous Rectifier": "是",
+        "Number of Outputs": "1",
+        "Topology": "降压式",
+        "Quiescent Current": "400uA",
+        "Switch tube (built-in/external)": "内置",
+        "Output Type": "可调",
+        "Features": "逐波限流；过流保护",
+        "Name": "={Manufacturer Part}",
+        "Description": "功能类型:降压型;工作电压:4.5V~18V;输出电压:-;输出电流:2A;输出类型:可调;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$4I2",
+        "DeviceName": "SY8120B1ABC",
+        "FootprintName": "SOT-23-6_L2.9-W1.6-P0.95-LS2.8-BL"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "BS",
+          "number": "1",
+          "net": "BUCK_BS",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "GND",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "FB",
+          "number": "3",
+          "net": "BUCK_FB",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        },
+        "4": {
+          "name": "EN",
+          "number": "4",
+          "net": "DC_IN",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "4"
+          }
+        },
+        "5": {
+          "name": "IN",
+          "number": "5",
+          "net": "DC_IN",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "5"
+          }
+        },
+        "6": {
+          "name": "LX",
+          "number": "6",
+          "net": "BUCK_SW",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "6"
+          }
+        }
+      }
+    },
+    "gge13": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "2452c11b845d657b",
+        "Footprint": "5764e83745a08814",
+        "PCB Layer": "Default",
+        "Symbol": "6550c26749b0d4ef",
+        "Designator": "U2",
+        "Unique ID": "gge13",
+        "LCSC Part Name": "3.3V 300mA 5.5V",
+        "Supplier Part": "C92402",
+        "Manufacturer": "SGMICRO(圣邦微)",
+        "Manufacturer Part": "SGM2036-3.3YN5G/TR",
+        "Supplier Footprint": "SOT-23-5",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "https://item.szlcsc.com/datasheet/SGM2036-3.3YN5G%252FTR/93595.html",
+        "Supplier": "LCSC",
+        "3D Model": "0a2a1b8f50944f73965918ad6e5fe167",
+        "3D Model Title": "SOT-23-5_L2.9-W1.6-H1.1-LS2.8-P0.95",
+        "3D Model Transform": "114.173,109.636,0,180,0,0,0,0,0",
+        "Output Configuration": "正极",
+        "Voltage - Supply": "5.5V",
+        "Output Voltage": "3.3V",
+        "Output Current": "300mA",
+        "Power Supply Rejection Ratio (PSRR)": "80dB@(217Hz)",
+        "Voltage Dropout": "190mV@(300mA)",
+        "standby current": "20uA",
+        "Noise": "100uVrms",
+        "Features": "热关断；使能控制；短路保护；噪声旁路端子；输出放电",
+        "Operating Temperature": "-40℃~+85℃",
+        "Output Type": "固定",
+        "Number of Outputs": "1",
+        "Name": "={Manufacturer Part}",
+        "Description": "输出极性:正极;工作电压:5.5V;输出电压:3.3V;输出电流:300mA;电源纹波抑制比(PSRR):80dB@(217Hz);输出类型:固定;",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$4I3",
+        "DeviceName": "SGM2036-3.3YN5G/TR",
+        "FootprintName": "SOT-23-5_L3.0-W1.7-P0.95-LS2.8-BR"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "IN",
+          "number": "1",
+          "net": "PRE_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "GND",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "EN",
+          "number": "3",
+          "net": "PRE_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        },
+        "4": {
+          "name": "BP/FB",
+          "number": "4",
+          "net": "",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "4"
+          }
+        },
+        "5": {
+          "name": "OUT",
+          "number": "5",
+          "net": "_3V3",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "5"
+          }
+        }
+      }
+    },
+    "gge14": {
+      "props": {
+        "Add into BOM": "yes",
+        "Convert to PCB": "yes",
+        "Device": "63b9f72ceae675a2",
+        "Footprint": "d71c13498816a1e0",
+        "PCB Layer": "Default",
+        "Symbol": "e3aa8bdd069bd31e",
+        "Designator": "P1",
+        "Unique ID": "gge14",
+        "LCSC Part Name": "0.5TBQP-30P-1",
+        "Supplier Part": "C3975120",
+        "Manufacturer": "",
+        "Manufacturer Part": "0.5TBQP-30P-1",
+        "Supplier Footprint": "FPC-30P-0.5mm",
+        "JLCPCB Part Class": "Extended Part",
+        "Datasheet": "",
+        "Supplier": "LCSC",
+        "3D Model": "53cccaea9aea4e89990259a6f7e4d5fe",
+        "3D Model Title": "FPC-SMD_30P-P0.50_0.5TBQS-30P-1",
+        "3D Model Transform": "842.51808,214.5665,0,0,0,0,-0.001,-51.77,0",
+        "Name": "={Manufacturer Part}",
+        "Description": "",
+        "Reuse Block": "",
+        "Group ID": "",
+        "Channel ID": "$5I2",
+        "DeviceName": "0.5TBQP-30P-1",
+        "FootprintName": "FPC-SMD_30P-P0.50_0.5TBQS-30P-1"
+      },
+      "altLibs": {
+        "devices": [],
+        "footprints": []
+      },
+      "pinInfoMap": {
+        "1": {
+          "name": "1",
+          "number": "1",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "1"
+          }
+        },
+        "2": {
+          "name": "2",
+          "number": "2",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "2"
+          }
+        },
+        "3": {
+          "name": "3",
+          "number": "3",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "3"
+          }
+        },
+        "4": {
+          "name": "4",
+          "number": "4",
+          "net": "DC_IN",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "4"
+          }
+        },
+        "5": {
+          "name": "5",
+          "number": "5",
+          "net": "DC_IN",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "5"
+          }
+        },
+        "6": {
+          "name": "6",
+          "number": "6",
+          "net": "DC_IN",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "6"
+          }
+        },
+        "7": {
+          "name": "7",
+          "number": "7",
+          "net": "DC_IN",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "7"
+          }
+        },
+        "8": {
+          "name": "8",
+          "number": "8",
+          "net": "GD_SWDIO",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "8"
+          }
+        },
+        "9": {
+          "name": "9",
+          "number": "9",
+          "net": "GD_SWCLK",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "9"
+          }
+        },
+        "10": {
+          "name": "10",
+          "number": "10",
+          "net": "PE5",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "10"
+          }
+        },
+        "11": {
+          "name": "11",
+          "number": "11",
+          "net": "PE1",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "11"
+          }
+        },
+        "12": {
+          "name": "12",
+          "number": "12",
+          "net": "PC7",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "12"
+          }
+        },
+        "13": {
+          "name": "13",
+          "number": "13",
+          "net": "SWDIO",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "13"
+          }
+        },
+        "14": {
+          "name": "14",
+          "number": "14",
+          "net": "SWCLK",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "14"
+          }
+        },
+        "15": {
+          "name": "15",
+          "number": "15",
+          "net": "GD_TX",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "15"
+          }
+        },
+        "16": {
+          "name": "16",
+          "number": "16",
+          "net": "GD_RX",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "16"
+          }
+        },
+        "17": {
+          "name": "17",
+          "number": "17",
+          "net": "SPI_CS",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "17"
+          }
+        },
+        "18": {
+          "name": "18",
+          "number": "18",
+          "net": "SPI_MOSI",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "18"
+          }
+        },
+        "19": {
+          "name": "19",
+          "number": "19",
+          "net": "SPI_MISO",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "19"
+          }
+        },
+        "20": {
+          "name": "20",
+          "number": "20",
+          "net": "SPI_CLK",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "20"
+          }
+        },
+        "21": {
+          "name": "21",
+          "number": "21",
+          "net": "LINKLED",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "21"
+          }
+        },
+        "22": {
+          "name": "22",
+          "number": "22",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "22"
+          }
+        },
+        "23": {
+          "name": "23",
+          "number": "23",
+          "net": "RXN",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "23"
+          }
+        },
+        "24": {
+          "name": "24",
+          "number": "24",
+          "net": "RXP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "24"
+          }
+        },
+        "25": {
+          "name": "25",
+          "number": "25",
+          "net": "TXN",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "25"
+          }
+        },
+        "26": {
+          "name": "26",
+          "number": "26",
+          "net": "TXP",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "26"
+          }
+        },
+        "27": {
+          "name": "27",
+          "number": "27",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "27"
+          }
+        },
+        "28": {
+          "name": "28",
+          "number": "28",
+          "net": "ACTLED",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "28"
+          }
+        },
+        "29": {
+          "name": "29",
+          "number": "29",
+          "net": "PF0_TX0",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "29"
+          }
+        },
+        "30": {
+          "name": "30",
+          "number": "30",
+          "net": "PF1_RX0",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "30"
+          }
+        },
+        "31": {
+          "name": "31",
+          "number": "31",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "31"
+          }
+        },
+        "32": {
+          "name": "32",
+          "number": "32",
+          "net": "GND",
+          "pinClass": "",
+          "pinDifferentialPairClass": "",
+          "props": {
+            "Pin Number": "32"
+          }
+        }
+      }
+    }
+  },
+  "designRule": {
+    "trackPhysics": {
+      "copperThickness1oz": {
+        "name": "copperThickness1oz",
+        "isDefault": true,
+        "unit": "mm",
+        "strokeValue": {
+          "common": {
+            "min": 0.127,
+            "max": 2.54,
+            "default": 0.254
+          }
+        }
+      },
+      "copperThickness2oz": {
+        "name": "copperThickness2oz",
+        "isDefault": false,
+        "unit": "mm",
+        "strokeValue": {
+          "common": {
+            "min": 0.203,
+            "max": 2.54,
+            "default": 0.254
+          }
+        }
+      }
+    },
+    "netRule": {
+      "USB_UART_TX": {
+        "net": "USB_UART_TX",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PF0_TX0": {
+        "net": "PF0_TX0",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "_3V3": {
+        "net": "_3V3",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_DN3_DP": {
+        "net": "HUB_DN3_DP",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_DN3_DM": {
+        "net": "HUB_DN3_DM",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "UART_XI": {
+        "net": "UART_XI",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "UART_XO": {
+        "net": "UART_XO",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "GND": {
+        "net": "GND",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "ETH_UART_TX": {
+        "net": "ETH_UART_TX",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PF1_RX0": {
+        "net": "PF1_RX0",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_PWREN_N": {
+        "net": "HUB_PWREN_N",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_RESET_N": {
+        "net": "HUB_RESET_N",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "USB_UP_DP": {
+        "net": "USB_UP_DP",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "USB_UP_DM": {
+        "net": "USB_UP_DM",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_DN1_DP": {
+        "net": "HUB_DN1_DP",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_DN1_DM": {
+        "net": "HUB_DN1_DM",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_DN2_DP": {
+        "net": "HUB_DN2_DP",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_DN2_DM": {
+        "net": "HUB_DN2_DM",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_DN4_DP": {
+        "net": "HUB_DN4_DP",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_DN4_DM": {
+        "net": "HUB_DN4_DM",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_XI": {
+        "net": "HUB_XI",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_XO": {
+        "net": "HUB_XO",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_OVCUR_N": {
+        "net": "HUB_OVCUR_N",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PC_VBUS": {
+        "net": "PC_VBUS",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "USB_UP_CC1": {
+        "net": "USB_UP_CC1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "USB_UP_CC2": {
+        "net": "USB_UP_CC2",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "USB1_5V": {
+        "net": "USB1_5V",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_DN1_CC1": {
+        "net": "HUB_DN1_CC1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_DN1_CC2": {
+        "net": "HUB_DN1_CC2",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "USB2_5V": {
+        "net": "USB2_5V",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_DN2_CC1": {
+        "net": "HUB_DN2_CC1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "HUB_DN2_CC2": {
+        "net": "HUB_DN2_CC2",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CH_VCC": {
+        "net": "CH_VCC",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CH_RXP": {
+        "net": "CH_RXP",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CH_RXN": {
+        "net": "CH_RXN",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CH_TXP": {
+        "net": "CH_TXP",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CH_TXN": {
+        "net": "CH_TXN",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CH_ACT": {
+        "net": "CH_ACT",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CH_LINK": {
+        "net": "CH_LINK",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CH_RSTI_N": {
+        "net": "CH_RSTI_N",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CH_RUN": {
+        "net": "CH_RUN",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CH_XO": {
+        "net": "CH_XO",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CH_XI": {
+        "net": "CH_XI",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CH_VREF": {
+        "net": "CH_VREF",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "CH_FACTORY_RESET": {
+        "net": "CH_FACTORY_RESET",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "BUCK_BS": {
+        "net": "BUCK_BS",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "BUCK_FB": {
+        "net": "BUCK_FB",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "DC_IN": {
+        "net": "DC_IN",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "BUCK_SW": {
+        "net": "BUCK_SW",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PRE_3V3": {
+        "net": "PRE_3V3",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "GD_SWDIO": {
+        "net": "GD_SWDIO",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "GD_SWCLK": {
+        "net": "GD_SWCLK",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PE5": {
+        "net": "PE5",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PE1": {
+        "net": "PE1",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "PC7": {
+        "net": "PC7",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SWDIO": {
+        "net": "SWDIO",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SWCLK": {
+        "net": "SWCLK",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "GD_TX": {
+        "net": "GD_TX",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "GD_RX": {
+        "net": "GD_RX",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SPI_CS": {
+        "net": "SPI_CS",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SPI_MOSI": {
+        "net": "SPI_MOSI",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SPI_MISO": {
+        "net": "SPI_MISO",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "SPI_CLK": {
+        "net": "SPI_CLK",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "LINKLED": {
+        "net": "LINKLED",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "RXN": {
+        "net": "RXN",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "RXP": {
+        "net": "RXP",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "TXN": {
+        "net": "TXN",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "TXP": {
+        "net": "TXP",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      },
+      "ACTLED": {
+        "net": "ACTLED",
+        "ruleMap": {
+          "TrackPhysics": ""
+        }
+      }
+    }
+  },
+  "differentialPair": {},
+  "netClass": {},
+  "equalLengthNetGroup": {},
+  "differentialPairGroups": {}
+}

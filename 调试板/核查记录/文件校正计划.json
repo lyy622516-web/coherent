@@ -1,0 +1,20 @@
+[
+  {
+    "source": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\sch\\Schematic1\\01_UART与免选择合并.esch2",
+    "candidate": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\核查记录\\文件校正候选_UART.esch2",
+    "changes": 1,
+    "name": "UART"
+  },
+  {
+    "source": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\sch\\Schematic1\\03_CH9120与网口.esch2",
+    "candidate": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\核查记录\\文件校正候选_CH9120.esch2",
+    "changes": 2,
+    "name": "CH9120"
+  },
+  {
+    "source": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\sch\\Schematic1\\04_12V电源.esch2",
+    "candidate": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\核查记录\\文件校正候选_POWER.esch2",
+    "changes": 1,
+    "name": "POWER"
+  }
+]

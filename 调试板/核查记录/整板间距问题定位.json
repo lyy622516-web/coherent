@@ -1,0 +1,327 @@
+[
+  {
+    "violation": {
+      "ruleName": "copperThickness1oz",
+      "errorType": "Safe Spacing",
+      "layerIds": [
+        2
+      ],
+      "position": {
+        "x": 1497.3526660812354,
+        "y": 1108.9413339187647
+      },
+      "obj1": "eded17792cb6a519",
+      "obj1Type": "Track",
+      "obj2": "ef4a73f63f289277",
+      "obj2Type": "Via",
+      "explanation": "copperThickness1oz",
+      "minDistance": 0.5369914577782858,
+      "clearance": 0.59843,
+      "globalIndex": "err915"
+    },
+    "track": null,
+    "via": {
+      "id": "ef4a73f63f289277",
+      "location": [
+        37.7,
+        28.5
+      ],
+      "size": [
+        0.6100000000000001,
+        0.30500127000254007
+      ],
+      "net": "HUB_DN3_DP"
+    }
+  },
+  {
+    "violation": {
+      "ruleName": "copperThickness1oz",
+      "errorType": "Safe Spacing",
+      "layerIds": [
+        2
+      ],
+      "position": {
+        "x": 2430.4367332183792,
+        "y": 355.09129712596837
+      },
+      "obj1": "b529b0d8b4731512",
+      "obj1Type": "Track",
+      "obj2": "16b41313d0670a57",
+      "obj2Type": "Via",
+      "explanation": "copperThickness1oz",
+      "minDistance": 0.5488789707378453,
+      "clearance": 0.59843,
+      "globalIndex": "err916"
+    },
+    "track": {
+      "id": "b529b0d8b4731512",
+      "width": 0.27,
+      "layer": 2,
+      "net": "RXN",
+      "path": [
+        [
+          61.524998729997456,
+          7.400000000000001
+        ],
+        [
+          61.63880111760224,
+          9.999999999999998
+        ],
+        [
+          61.63880111760224,
+          12.087482854965712
+        ],
+        [
+          68.78880111760225,
+          19.23748285496571
+        ],
+        [
+          68.78880111760225,
+          24.137663195326393
+        ],
+        [
+          75.7147523495047,
+          27.19323088646178
+        ],
+        [
+          74.80000000000003,
+          28.500000000000007
+        ]
+      ],
+      "pads": []
+    },
+    "via": {
+      "id": "16b41313d0670a57",
+      "location": [
+        62.175,
+        9
+      ],
+      "size": [
+        0.6100000000000001,
+        0.30500127000254007
+      ],
+      "net": "RXP"
+    }
+  },
+  {
+    "violation": {
+      "ruleName": "copperThickness1oz",
+      "errorType": "Safe Spacing",
+      "layerIds": [
+        1,
+        12
+      ],
+      "position": {
+        "x": 243.1343,
+        "y": 2457.67715
+      },
+      "obj1": "ae617c77cef65ae7",
+      "obj1Type": "Track",
+      "obj2": "6135a5d151f9f306e55",
+      "obj2Type": "Slot Region",
+      "explanation": "copperThickness1oz",
+      "minDistance": 0.9773100000000227,
+      "clearance": 1.1811,
+      "globalIndex": "err917"
+    },
+    "track": null,
+    "via": null
+  },
+  {
+    "violation": {
+      "ruleName": "copperThickness1oz",
+      "errorType": "Safe Spacing",
+      "layerIds": [
+        1,
+        12
+      ],
+      "position": {
+        "x": 255.3163115881609,
+        "y": 2462.0346829374066
+      },
+      "obj1": "42c0da8690e64fb5",
+      "obj1Type": "Track",
+      "obj2": "6135a5d151f9f306e55",
+      "obj2Type": "Slot Region",
+      "explanation": "copperThickness1oz",
+      "minDistance": 1.0009768265099952,
+      "clearance": 1.1811,
+      "globalIndex": "err918"
+    },
+    "track": null,
+    "via": null
+  },
+  {
+    "violation": {
+      "ruleName": "copperThickness1oz",
+      "errorType": "Safe Spacing",
+      "layerIds": [
+        1,
+        12
+      ],
+      "position": {
+        "x": 255.3163115881609,
+        "y": 2462.0346829374066
+      },
+      "obj1": "36c496dad8f74cc6",
+      "obj1Type": "Track",
+      "obj2": "6135a5d151f9f306e55",
+      "obj2Type": "Slot Region",
+      "explanation": "copperThickness1oz",
+      "minDistance": 1.0009768265099952,
+      "clearance": 1.1811,
+      "globalIndex": "err919"
+    },
+    "track": null,
+    "via": null
+  },
+  {
+    "violation": {
+      "ruleName": "copperThickness1oz",
+      "errorType": "Safe Spacing",
+      "layerIds": [
+        1,
+        12
+      ],
+      "position": {
+        "x": 243.13429999999997,
+        "y": 2266.73585
+      },
+      "obj1": "cff108b2516f3faf",
+      "obj1Type": "Track",
+      "obj2": "6135a5d151f9f306e56",
+      "obj2Type": "Slot Region",
+      "explanation": "copperThickness1oz",
+      "minDistance": 0.9780300000000522,
+      "clearance": 1.1811,
+      "globalIndex": "err920"
+    },
+    "track": null,
+    "via": null
+  },
+  {
+    "violation": {
+      "ruleName": "copperThickness1oz",
+      "errorType": "Safe Spacing",
+      "layerIds": [
+        1,
+        12
+      ],
+      "position": {
+        "x": 254.0495448814159,
+        "y": 2262.603802882734
+      },
+      "obj1": "998a2854744bbc82",
+      "obj1Type": "Track",
+      "obj2": "6135a5d151f9f306e56",
+      "obj2Type": "Slot Region",
+      "explanation": "copperThickness1oz",
+      "minDistance": 0.878686318626079,
+      "clearance": 1.1811,
+      "globalIndex": "err921"
+    },
+    "track": null,
+    "via": null
+  },
+  {
+    "violation": {
+      "ruleName": "copperThickness1oz",
+      "errorType": "Safe Spacing",
+      "layerIds": [
+        1,
+        12
+      ],
+      "position": {
+        "x": 254.0495448814159,
+        "y": 2262.603802882734
+      },
+      "obj1": "2493c5a71aab591d",
+      "obj1Type": "Track",
+      "obj2": "6135a5d151f9f306e56",
+      "obj2Type": "Slot Region",
+      "explanation": "copperThickness1oz",
+      "minDistance": 0.878686318626079,
+      "clearance": 1.1811,
+      "globalIndex": "err922"
+    },
+    "track": {
+      "id": "2493c5a71aab591d",
+      "width": 0.203,
+      "layer": 1,
+      "net": "PC_VBUS",
+      "path": [
+        [
+          7.444099919999999,
+          57.59980098
+        ],
+        [
+          7.4502391,
+          57.600215
+        ],
+        [
+          6.5502409,
+          57.600215
+        ],
+        [
+          6.400241199999999,
+          57.750214699999994
+        ],
+        [
+          4.800244399999999,
+          57.750214699999994
+        ],
+        [
+          4.5002450000000005,
+          58.0502141
+        ],
+        [
+          4.5002450000000005,
+          61.1502079
+        ]
+      ],
+      "pads": [
+        [
+          "C32",
+          "e15"
+        ],
+        [
+          "D1",
+          "e11"
+        ],
+        [
+          "R74",
+          "e8"
+        ],
+        [
+          "Q1",
+          "e13"
+        ]
+      ]
+    },
+    "via": null
+  },
+  {
+    "violation": {
+      "ruleName": "copperThickness1oz",
+      "errorType": "Safe Spacing",
+      "layerIds": [
+        2,
+        12
+      ],
+      "position": {
+        "x": 3471.4220957483217,
+        "y": 2440.7843449160514
+      },
+      "obj1": "d0ccb71f18acf5c1",
+      "obj1Type": "Track",
+      "obj2": "83a8434d198dd8cbe27",
+      "obj2Type": "Slot Region",
+      "explanation": "copperThickness1oz",
+      "minDistance": 0.871564943463219,
+      "clearance": 1.1811,
+      "globalIndex": "err923"
+    },
+    "track": null,
+    "via": null
+  }
+]

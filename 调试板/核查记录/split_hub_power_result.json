@@ -1,0 +1,3 @@
+
+{"ok":true,"value":{"success":true,"results":[{"designator":"U5","pin":"18","net":"HUB_3V3","line":[620,490,655,490],"wireId":"1f5d58c353208f25"},{"designator":"U5","pin":"19","net":"HUB_3V3","line":[620,500,655,500],"wireId":"22936928df36efd0"},{"designator":"U5","pin":"20","net":"HUB_3V3","line":[620,510,655,510],"wireId":"cf62e1f0b9fcd948"},{"designator":"C30","pin":"1","net":"HUB_3V3","line":[430,250,395,250],"wireId":"86d4e6e9143049b9"},{"designator":"C31","pin":"1","net":"HUB_3V3","line":[630,250,595,250],"wireId":"aa8f2e9911dc1cfd"}],"persist":{"ok":true,"value":{"waitedMs":1021,"pendingDocs":[]}}},"logs":[],"durationMs":1869}
+

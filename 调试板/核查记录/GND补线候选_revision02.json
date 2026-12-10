@@ -1,0 +1,1706 @@
+{
+  "status": "REVISION02_NO_ORDINARY_VIA_IN_PAD_REQUIRES_EDA_DRC",
+  "units": "mm",
+  "tracks": [
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          60.0001,
+          65.0
+        ],
+        [
+          60.531359204458994,
+          65.14235047480639
+        ]
+      ],
+      "targetPad": "U10.13"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          59.75020000000001,
+          64.0526
+        ],
+        [
+          59.75020000000001,
+          65.2526
+        ]
+      ],
+      "targetPad": "U10.3"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          76.8002,
+          58.700100000000006
+        ],
+        [
+          77.5002,
+          58.700100000000006
+        ]
+      ],
+      "targetPad": "C44.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          74.1002,
+          58.9501
+        ],
+        [
+          75.1002,
+          59.9501
+        ],
+        [
+          75.3502,
+          61.1151635094611
+        ]
+      ],
+      "targetPad": "Y3.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          40.9701,
+          61.4002
+        ],
+        [
+          40.71128095489748,
+          62.366125826289064
+        ]
+      ],
+      "targetPad": "Y2.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          39.2701,
+          59.2
+        ],
+        [
+          38.4201,
+          59.2
+        ]
+      ],
+      "targetPad": "Y2.4"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          42.7,
+          64.0501
+        ],
+        [
+          42.881173331571766,
+          63.37395192159765
+        ]
+      ],
+      "targetPad": "U11.3"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          67.3001,
+          54.2001
+        ],
+        [
+          67.48127333157177,
+          54.87624807840235
+        ]
+      ],
+      "targetPad": "C41.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          67.8001,
+          57.4001
+        ],
+        [
+          67.61892666842823,
+          56.72395192159765
+        ]
+      ],
+      "targetPad": "C43.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          36.600100000000005,
+          16.3
+        ],
+        [
+          37.276248078402354,
+          16.481173331571764
+        ]
+      ],
+      "targetPad": "C10.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          33.300200000000004,
+          17.0
+        ],
+        [
+          31.741354273188016,
+          17.9
+        ]
+      ],
+      "targetPad": "U2.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          30.5001,
+          70.3001
+        ],
+        [
+          30.5001,
+          71.0001
+        ]
+      ],
+      "targetPad": "C76.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          55.500099999999996,
+          70.3001
+        ],
+        [
+          55.500099999999996,
+          71.0001
+        ]
+      ],
+      "targetPad": "C77.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          39.3535,
+          65.5001
+        ],
+        [
+          39.53467333157176,
+          66.17624807840235
+        ]
+      ],
+      "targetPad": "R70.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          26.1501,
+          58.950100000000006
+        ],
+        [
+          26.292450474806383,
+          59.481359204459
+        ]
+      ],
+      "targetPad": "Q2.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          30.1001,
+          58.0001
+        ],
+        [
+          29.8501,
+          56.93528543427733
+        ],
+        [
+          29.900100000000002,
+          56.58528543427733
+        ],
+        [
+          30.1001,
+          56.33528543427733
+        ],
+        [
+          30.7471476127563,
+          55.58528543427733
+        ]
+      ],
+      "targetPad": "C30.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          72.9001,
+          49.7001
+        ],
+        [
+          72.22395192159765,
+          49.88127333157176
+        ]
+      ],
+      "targetPad": "C40.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          63.300200000000004,
+          20.95
+        ],
+        [
+          63.44255047480639,
+          21.481259204458986
+        ]
+      ],
+      "targetPad": "U4.3"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          67.0001,
+          18.7
+        ],
+        [
+          66.32395192159765,
+          18.518826668428236
+        ]
+      ],
+      "targetPad": "C84.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          34.5001,
+          54.1001
+        ],
+        [
+          33.823951921597654,
+          54.28127333157176
+        ]
+      ],
+      "targetPad": "C31.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          39.4001,
+          53.700100000000006
+        ],
+        [
+          39.7501,
+          54.30631778264911
+        ]
+      ],
+      "targetPad": "C68.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          76.5002,
+          23.7
+        ],
+        [
+          77.20020000000001,
+          23.7
+        ]
+      ],
+      "targetPad": "C82.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          35.0001,
+          65.0
+        ],
+        [
+          34.4001,
+          64.8
+        ]
+      ],
+      "targetPad": "U9.13"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          35.0001,
+          65.0
+        ],
+        [
+          34.75020000000001,
+          64.0526
+        ]
+      ],
+      "targetPad": "U9.13",
+      "connectTo": "U9.3",
+      "foreignCopperClearance": 0.19161922118698624,
+      "role": "unresolved_pad_short_to_local_GND"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          59.75020000000001,
+          65.94760000000001
+        ],
+        [
+          59.75020000000001,
+          65.2526
+        ]
+      ],
+      "targetPad": "U10.10",
+      "connectTo": "U10.3",
+      "foreignCopperClearance": 0.26823903987807535,
+      "role": "unresolved_pad_short_to_local_GND"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          34.75020000000001,
+          65.94760000000001
+        ],
+        [
+          35.0001,
+          65.0
+        ]
+      ],
+      "targetPad": "U9.10",
+      "connectTo": "U9.13",
+      "foreignCopperClearance": 0.1916368365985873,
+      "role": "unresolved_pad_short_to_local_GND"
+    }
+  ],
+  "vias": [
+    {
+      "net": "GND",
+      "point": [
+        60.531359204458994,
+        65.14235047480639
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U10.13",
+      "insideEP": true,
+      "ordinaryPadHoleClearance": 0.4075276897747773,
+      "foreignCopperClearance": 0.22514797480639004,
+      "holeEdgeClearance": 1.6737211571437502
+    },
+    {
+      "net": "GND",
+      "point": [
+        59.75020000000001,
+        65.2526
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U10.3",
+      "insideEP": true,
+      "ordinaryPadHoleClearance": 0.2900469900939839,
+      "foreignCopperClearance": 0.27176547571994236,
+      "holeEdgeClearance": 1.1797210195613326
+    },
+    {
+      "net": "GND",
+      "point": [
+        77.5002,
+        58.700100000000006
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C44.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.09749999999999659,
+      "foreignCopperClearance": 0.1965815014791342,
+      "holeEdgeClearance": 0.5012538962415096
+    },
+    {
+      "net": "GND",
+      "point": [
+        75.3502,
+        61.1151635094611
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "Y3.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.3975237998475905,
+      "foreignCopperClearance": 0.24502379984758704,
+      "holeEdgeClearance": 1.2974858115864694
+    },
+    {
+      "net": "GND",
+      "point": [
+        40.71128095489748,
+        62.366125826289064
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "Y2.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.11344962613665643,
+      "foreignCopperClearance": 0.3275781737109398,
+      "holeEdgeClearance": 0.709413997471263
+    },
+    {
+      "net": "GND",
+      "point": [
+        38.4201,
+        59.2
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "Y2.4",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.0974872999745955,
+      "foreignCopperClearance": 0.17342160577486548,
+      "holeEdgeClearance": 1.0239934610630863
+    },
+    {
+      "net": "GND",
+      "point": [
+        42.881173331571766,
+        63.37395192159765
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U11.3",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.22368617847855177,
+      "foreignCopperClearance": 0.2365276939935611,
+      "holeEdgeClearance": 0.819310590993264
+    },
+    {
+      "net": "GND",
+      "point": [
+        67.48127333157177,
+        54.87624807840235
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C41.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.07364807840234278,
+      "foreignCopperClearance": 0.33061190179899036,
+      "holeEdgeClearance": 1.9869079604324191
+    },
+    {
+      "net": "GND",
+      "point": [
+        67.61892666842823,
+        56.72395192159765
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C43.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.07364807840234278,
+      "foreignCopperClearance": 0.30880606842821123,
+      "holeEdgeClearance": 3.3049496885463103
+    },
+    {
+      "net": "GND",
+      "point": [
+        37.276248078402354,
+        16.481173331571764
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C10.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.12362267835154483,
+      "foreignCopperClearance": 0.22437483157176352,
+      "holeEdgeClearance": 3.7803442835031222
+    },
+    {
+      "net": "GND",
+      "point": [
+        31.741354273188016,
+        17.9
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U2.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.3388558733912141,
+      "foreignCopperClearance": 0.1863558733912143,
+      "holeEdgeClearance": 0.9952173650515657
+    },
+    {
+      "net": "GND",
+      "point": [
+        30.5001,
+        71.0001
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C76.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.09749999999999659,
+      "foreignCopperClearance": 0.726168322870889,
+      "holeEdgeClearance": 1.403927962718219
+    },
+    {
+      "net": "GND",
+      "point": [
+        55.500099999999996,
+        71.0001
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C77.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.09749999999999659,
+      "foreignCopperClearance": 0.7261683228708924,
+      "holeEdgeClearance": 1.4038935359413836
+    },
+    {
+      "net": "GND",
+      "point": [
+        39.53467333157176,
+        66.17624807840235
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "R70.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.09164401439421965,
+      "foreignCopperClearance": 0.1999870424870647,
+      "holeEdgeClearance": 1.0991673232424477
+    },
+    {
+      "net": "GND",
+      "point": [
+        26.292450474806383,
+        59.481359204459
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "Q2.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.07879730453519329,
+      "foreignCopperClearance": 0.5746460044589979,
+      "holeEdgeClearance": 1.5229628940994004
+    },
+    {
+      "net": "GND",
+      "point": [
+        30.7471476127563,
+        55.58528543427733
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C30.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 1.8278480506142942,
+      "foreignCopperClearance": 0.18535407893400765,
+      "holeEdgeClearance": 1.0135765103880765
+    },
+    {
+      "net": "GND",
+      "point": [
+        72.22395192159765,
+        49.88127333157176
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C40.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.07364807840234278,
+      "foreignCopperClearance": 0.5446561551098629,
+      "holeEdgeClearance": 1.1856398279270446
+    },
+    {
+      "net": "GND",
+      "point": [
+        63.44255047480639,
+        21.481259204458986
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U4.3",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.07879730453518617,
+      "foreignCopperClearance": 0.3525035959379418,
+      "holeEdgeClearance": 1.429885536033814
+    },
+    {
+      "net": "GND",
+      "point": [
+        66.32395192159765,
+        18.518826668428236
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C84.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.07364807840234278,
+      "foreignCopperClearance": 0.32496503157176093,
+      "holeEdgeClearance": 1.432906554254834
+    },
+    {
+      "net": "GND",
+      "point": [
+        35.0001,
+        59.012800000000006
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U5.25",
+      "insideEP": true,
+      "ordinaryPadHoleClearance": 1.4784429931967022,
+      "foreignCopperClearance": 1.3261064112140346,
+      "holeEdgeClearance": 0.4021067811865489
+    },
+    {
+      "net": "GND",
+      "point": [
+        33.823951921597654,
+        54.28127333157176
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C31.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.07364807840234278,
+      "foreignCopperClearance": 0.5446561551098646,
+      "holeEdgeClearance": 3.8097619292098113
+    },
+    {
+      "net": "GND",
+      "point": [
+        39.7501,
+        54.30631778264911
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C68.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.05369238259829956,
+      "foreignCopperClearance": 0.24990000000000143,
+      "holeEdgeClearance": 1.090007199220378
+    },
+    {
+      "net": "GND",
+      "point": [
+        73.0001,
+        55.0001
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U6.29",
+      "insideEP": true,
+      "ordinaryPadHoleClearance": 1.447499999999991,
+      "foreignCopperClearance": 1.2949999999999875,
+      "holeEdgeClearance": 0.4021067811865539
+    },
+    {
+      "net": "GND",
+      "point": [
+        77.20020000000001,
+        23.7
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C82.2",
+      "insideEP": false,
+      "ordinaryPadHoleClearance": 0.14747459994920575,
+      "foreignCopperClearance": 1.2906818570120497,
+      "holeEdgeClearance": 2.6202136073548896
+    },
+    {
+      "net": "GND",
+      "point": [
+        34.4001,
+        64.8
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U9.13",
+      "insideEP": true,
+      "ordinaryPadHoleClearance": 0.3430190916192427,
+      "foreignCopperClearance": 0.1907027845479517,
+      "holeEdgeClearance": 0.32767179564568993
+    }
+  ],
+  "changes": [
+    {
+      "target": "U10.13",
+      "oldPoint": [
+        60.531359204458994,
+        65.14235047480639
+      ],
+      "newPoint": [
+        60.531359204458994,
+        65.14235047480639
+      ]
+    },
+    {
+      "target": "U10.3",
+      "oldPoint": [
+        59.75020000000001,
+        65.2526
+      ],
+      "newPoint": [
+        59.75020000000001,
+        65.2526
+      ]
+    },
+    {
+      "target": "C44.2",
+      "oldPoint": [
+        76.8002,
+        58.700100000000006
+      ],
+      "newPoint": [
+        77.5002,
+        58.700100000000006
+      ]
+    },
+    {
+      "target": "Y3.2",
+      "oldPoint": [
+        74.1002,
+        58.9501
+      ],
+      "newPoint": [
+        75.3502,
+        61.1151635094611
+      ]
+    },
+    {
+      "target": "Y2.2",
+      "oldPoint": [
+        40.9701,
+        61.4002
+      ],
+      "newPoint": [
+        40.71128095489748,
+        62.366125826289064
+      ]
+    },
+    {
+      "target": "Y2.4",
+      "oldPoint": [
+        38.79378602791856,
+        59.475
+      ],
+      "newPoint": [
+        38.4201,
+        59.2
+      ]
+    },
+    {
+      "target": "U11.3",
+      "oldPoint": [
+        42.881173331571766,
+        63.37395192159765
+      ],
+      "newPoint": [
+        42.881173331571766,
+        63.37395192159765
+      ]
+    },
+    {
+      "target": "C41.2",
+      "oldPoint": [
+        67.3001,
+        54.2001
+      ],
+      "newPoint": [
+        67.48127333157177,
+        54.87624807840235
+      ]
+    },
+    {
+      "target": "C43.2",
+      "oldPoint": [
+        67.8001,
+        57.4001
+      ],
+      "newPoint": [
+        67.61892666842823,
+        56.72395192159765
+      ]
+    },
+    {
+      "target": "C10.2",
+      "oldPoint": [
+        37.131359204458995,
+        16.442350474806386
+      ],
+      "newPoint": [
+        37.276248078402354,
+        16.481173331571764
+      ]
+    },
+    {
+      "target": "U2.2",
+      "oldPoint": [
+        31.741354273188016,
+        17.9
+      ],
+      "newPoint": [
+        31.741354273188016,
+        17.9
+      ]
+    },
+    {
+      "target": "C76.2",
+      "oldPoint": [
+        30.5001,
+        71.0001
+      ],
+      "newPoint": [
+        30.5001,
+        71.0001
+      ]
+    },
+    {
+      "target": "C77.2",
+      "oldPoint": [
+        55.500099999999996,
+        71.0001
+      ],
+      "newPoint": [
+        55.500099999999996,
+        71.0001
+      ]
+    },
+    {
+      "target": "R70.2",
+      "oldPoint": [
+        39.3535,
+        66.0501
+      ],
+      "newPoint": [
+        39.53467333157176,
+        66.17624807840235
+      ]
+    },
+    {
+      "target": "Q2.2",
+      "oldPoint": [
+        26.681359204458985,
+        59.09245047480639
+      ],
+      "newPoint": [
+        26.292450474806383,
+        59.481359204459
+      ]
+    },
+    {
+      "target": "C30.2",
+      "oldPoint": [
+        30.1001,
+        58.0001
+      ],
+      "newPoint": [
+        30.7471476127563,
+        55.58528543427733
+      ]
+    },
+    {
+      "target": "C40.2",
+      "oldPoint": [
+        72.9001,
+        49.7001
+      ],
+      "newPoint": [
+        72.22395192159765,
+        49.88127333157176
+      ]
+    },
+    {
+      "target": "U4.3",
+      "oldPoint": [
+        63.8502,
+        20.95
+      ],
+      "newPoint": [
+        63.44255047480639,
+        21.481259204458986
+      ]
+    },
+    {
+      "target": "C84.2",
+      "oldPoint": [
+        66.46884079554101,
+        18.557649525193614
+      ],
+      "newPoint": [
+        66.32395192159765,
+        18.518826668428236
+      ]
+    },
+    {
+      "target": "U5.25",
+      "oldPoint": [
+        35.0001,
+        59.012800000000006
+      ],
+      "newPoint": [
+        35.0001,
+        59.012800000000006
+      ]
+    },
+    {
+      "target": "C31.2",
+      "oldPoint": [
+        34.5001,
+        54.1001
+      ],
+      "newPoint": [
+        33.823951921597654,
+        54.28127333157176
+      ]
+    },
+    {
+      "target": "C68.2",
+      "oldPoint": [
+        39.4001,
+        53.700100000000006
+      ],
+      "newPoint": [
+        39.7501,
+        54.30631778264911
+      ]
+    },
+    {
+      "target": "U6.29",
+      "oldPoint": [
+        73.0001,
+        55.0001
+      ],
+      "newPoint": [
+        73.0001,
+        55.0001
+      ]
+    },
+    {
+      "target": "C82.2",
+      "oldPoint": [
+        76.5002,
+        23.7
+      ],
+      "newPoint": [
+        77.20020000000001,
+        23.7
+      ]
+    },
+    {
+      "target": "U9.13",
+      "oldPoint": [
+        34.4001,
+        64.8
+      ],
+      "newPoint": [
+        34.4001,
+        64.8
+      ]
+    }
+  ],
+  "unresolvedPads": [
+    "D2.2",
+    "D3.2",
+    "C42.2"
+  ],
+  "acceptedForImport": false,
+  "source": "whole_isolated_model01.json",
+  "additionalObstacleCandidate": "USB扇出间距修正版.json",
+  "previousEvidencePreserved": "GND补线候选.json",
+  "notes": [
+    "普通SMD焊盘外孔边对pad铜至少.05mm；EP内via保留。",
+    "via异网两层铜≥.17mm，孔边对实际via孔及保守TH pad孔包络≥.31mm。",
+    "现模型未含Bottom plane多边形；新增via需实际重铺GND确认，未宣称全部rats已消除。",
+    "优先.4至1.8mm外邻via，困难处继续至2.5mm和Top局部A*；不改电路。",
+    "D2/D3/C42剩余问题需局部供电铜重布，不改变电路；本revision未修改异网铜。相关原始track/via ID已记录localReworkRequired以便root最小范围处理。"
+  ],
+  "localReworkRequired": [
+    {
+      "target": "D2.2",
+      "blockingNet": "USB1_5V",
+      "tracksForLocalRework": [
+        {
+          "id": "967d397171c6ace1",
+          "layer": 1,
+          "width": 0.203,
+          "path": [
+            [
+              33.7501992,
+              65.94759988
+            ],
+            [
+              33.75018649999999,
+              66.35019750000001
+            ],
+            [
+              32.1001898,
+              68.0001942
+            ],
+            [
+              32.000189999999996,
+              68.0001942
+            ],
+            [
+              31.7001906,
+              68.3001936
+            ],
+            [
+              31.7001906,
+              69.5001912
+            ],
+            [
+              31.900190199999997,
+              69.7001908
+            ],
+            [
+              31.900190199999997,
+              70.30018959999998
+            ]
+          ]
+        },
+        {
+          "id": "520b97027074de66",
+          "layer": 1,
+          "width": 0.406,
+          "path": [
+            [
+              36.14920126,
+              69.50009976
+            ],
+            [
+              35.7001826,
+              69.5001912
+            ],
+            [
+              35.500183,
+              69.7001908
+            ],
+            [
+              35.2001836,
+              69.7001908
+            ]
+          ]
+        },
+        {
+          "id": "e51967714111baab",
+          "layer": 2,
+          "width": 1.016,
+          "path": [
+            [
+              35.2001836,
+              69.7001908
+            ],
+            [
+              34.500185,
+              69.7001908
+            ],
+            [
+              34.25018549999999,
+              69.4501913
+            ],
+            [
+              32.700188600000004,
+              69.4501913
+            ]
+          ]
+        },
+        {
+          "id": "cbeb187018f7ed07",
+          "layer": 1,
+          "width": 0.61,
+          "path": [
+            [
+              32.65018869999999,
+              69.4501913
+            ],
+            [
+              32.4001892,
+              69.7001908
+            ],
+            [
+              32.4001892,
+              69.80019060000001
+            ],
+            [
+              31.900190199999997,
+              70.30018959999998
+            ]
+          ]
+        },
+        {
+          "id": "8b87d23cc03d5d61",
+          "layer": 2,
+          "width": 1.016,
+          "path": [
+            [
+              39.100175799999995,
+              69.7001908
+            ],
+            [
+              35.2001836,
+              69.7001908
+            ]
+          ]
+        },
+        {
+          "id": "e6d8bb2eaeaf2b86",
+          "layer": 1,
+          "width": 0.203,
+          "path": [
+            [
+              32.599800179999995,
+              72.55599916
+            ],
+            [
+              32.6001888,
+              72.55018510000001
+            ],
+            [
+              32.6001888,
+              71.00018819999998
+            ],
+            [
+              31.900190199999997,
+              70.30018959999998
+            ]
+          ]
+        }
+      ],
+      "viasForLocalRework": [
+        {
+          "id": "a5f5ae7db02bc589",
+          "location": [
+            35.2002,
+            69.7002
+          ],
+          "size": [
+            0.610108,
+            0.305054
+          ]
+        },
+        {
+          "id": "b27a27c781c0eafd",
+          "location": [
+            32.6502,
+            69.4502
+          ],
+          "size": [
+            0.610108,
+            0.305054
+          ]
+        }
+      ],
+      "reason": "No .61/.305 via outside ordinary pads with .17 foreign copper and .31 hole edge plus legal Top stub found through 2.5mm search and local A-star; local supply routing encloses the GND escape.",
+      "proposedNext": "Root may reroute supply copper in this box; preserve USB pair and endpoint connectivity, then repeat ground candidate search. No supply mutation performed."
+    },
+    {
+      "target": "D3.2",
+      "blockingNet": "USB2_5V",
+      "tracksForLocalRework": [
+        {
+          "id": "195fdc20e92cbaaa",
+          "layer": 1,
+          "width": 0.203,
+          "path": [
+            [
+              58.750136499999996,
+              65.95019829999998
+            ],
+            [
+              58.750136499999996,
+              66.35019750000001
+            ],
+            [
+              57.100139799999994,
+              68.0001942
+            ],
+            [
+              57.000139999999995,
+              68.0001942
+            ],
+            [
+              56.700140600000005,
+              68.3001936
+            ],
+            [
+              56.700140600000005,
+              69.5001912
+            ],
+            [
+              56.900140199999996,
+              69.7001908
+            ],
+            [
+              56.900140199999996,
+              70.30018959999998
+            ]
+          ]
+        },
+        {
+          "id": "7bfba21c58d6f5f9",
+          "layer": 1,
+          "width": 0.406,
+          "path": [
+            [
+              61.14919952,
+              69.50009976
+            ],
+            [
+              60.70013259999999,
+              69.5001912
+            ],
+            [
+              60.500133,
+              69.7001908
+            ],
+            [
+              60.20013359999999,
+              69.7001908
+            ]
+          ]
+        },
+        {
+          "id": "db303be56bf95974",
+          "layer": 2,
+          "width": 1.016,
+          "path": [
+            [
+              60.20013359999999,
+              69.7001908
+            ],
+            [
+              59.50013499999999,
+              69.7001908
+            ],
+            [
+              59.2501355,
+              69.4501913
+            ],
+            [
+              57.700138599999995,
+              69.4501913
+            ]
+          ]
+        },
+        {
+          "id": "bb278814ac22b38a",
+          "layer": 1,
+          "width": 0.61,
+          "path": [
+            [
+              57.6501387,
+              69.4501913
+            ],
+            [
+              57.4001392,
+              69.7001908
+            ],
+            [
+              57.4001392,
+              69.80019060000001
+            ],
+            [
+              56.900140199999996,
+              70.30018959999998
+            ]
+          ]
+        },
+        {
+          "id": "f9ab4d7ab76199a0",
+          "layer": 2,
+          "width": 1.016,
+          "path": [
+            [
+              64.15012569999999,
+              69.7001908
+            ],
+            [
+              60.20013359999999,
+              69.7001908
+            ]
+          ]
+        },
+        {
+          "id": "aef0f916b50cf19d",
+          "layer": 1,
+          "width": 0.203,
+          "path": [
+            [
+              57.59980098,
+              72.55599916
+            ],
+            [
+              57.6001388,
+              72.55018510000001
+            ],
+            [
+              57.6001388,
+              71.00018819999998
+            ],
+            [
+              56.900140199999996,
+              70.30018959999998
+            ]
+          ]
+        }
+      ],
+      "viasForLocalRework": [
+        {
+          "id": "aab251a059d43854",
+          "location": [
+            60.2001,
+            69.7002
+          ],
+          "size": [
+            0.610108,
+            0.305054
+          ]
+        },
+        {
+          "id": "1c995400c174f0e0",
+          "location": [
+            57.6501,
+            69.4502
+          ],
+          "size": [
+            0.610108,
+            0.305054
+          ]
+        }
+      ],
+      "reason": "No .61/.305 via outside ordinary pads with .17 foreign copper and .31 hole edge plus legal Top stub found through 2.5mm search and local A-star; local supply routing encloses the GND escape.",
+      "proposedNext": "Root may reroute supply copper in this box; preserve USB pair and endpoint connectivity, then repeat ground candidate search. No supply mutation performed."
+    },
+    {
+      "target": "C42.2",
+      "blockingNet": "_3V3",
+      "tracksForLocalRework": [
+        {
+          "id": "a30904f1b9faa94c",
+          "layer": 1,
+          "width": 0.203,
+          "path": [
+            [
+              79.9000942,
+              53.70022279999999
+            ],
+            [
+              77.8500983,
+              51.65022689999999
+            ],
+            [
+              76.3501013,
+              51.65022689999999
+            ],
+            [
+              75.6001028,
+              50.90022839999999
+            ]
+          ]
+        },
+        {
+          "id": "58a0160e49450597",
+          "layer": 2,
+          "width": 1.016,
+          "path": [
+            [
+              72.0501099,
+              51.7502267
+            ],
+            [
+              73.500107,
+              51.7502267
+            ],
+            [
+              74.8001044,
+              50.4502293
+            ]
+          ]
+        },
+        {
+          "id": "6652af09a8e05f3a",
+          "layer": 1,
+          "width": 0.61,
+          "path": [
+            [
+              74.8001044,
+              50.4502293
+            ],
+            [
+              75.00010400000001,
+              50.4502293
+            ]
+          ]
+        },
+        {
+          "id": "b7d972da911a1c65",
+          "layer": 1,
+          "width": 0.61,
+          "path": [
+            [
+              74.8001044,
+              50.4502293
+            ],
+            [
+              75.00010400000001,
+              50.4502293
+            ],
+            [
+              75.05010389999998,
+              50.4002294
+            ],
+            [
+              75.10010379999999,
+              50.4002294
+            ],
+            [
+              75.6001028,
+              50.90022839999999
+            ]
+          ]
+        },
+        {
+          "id": "19a231e541d25f25",
+          "layer": 1,
+          "width": 1.016,
+          "path": [
+            [
+              83.10520082,
+              55.63000049999999
+            ],
+            [
+              83.1000878,
+              55.6502189
+            ],
+            [
+              82.2000896,
+              55.6502189
+            ],
+            [
+              78.85009629999999,
+              52.3002256
+            ],
+            [
+              78.85009629999999,
+              50.9502283
+            ],
+            [
+              77.65009869999999,
+              49.750230699999996
+            ],
+            [
+              76.15010169999998,
+              49.750230699999996
+            ],
+            [
+              75.6001028,
+              50.3002296
+            ],
+            [
+              75.6001028,
+              50.90022839999999
+            ]
+          ]
+        }
+      ],
+      "viasForLocalRework": [
+        {
+          "id": "2526e433781bcb15",
+          "location": [
+            74.8001,
+            50.4502
+          ],
+          "size": [
+            0.610108,
+            0.305054
+          ]
+        }
+      ],
+      "reason": "No .61/.305 via outside ordinary pads with .17 foreign copper and .31 hole edge plus legal Top stub found through 2.5mm search and local A-star; local supply routing encloses the GND escape.",
+      "proposedNext": "Root may reroute supply copper in this box; preserve USB pair and endpoint connectivity, then repeat ground candidate search. No supply mutation performed."
+    }
+  ],
+  "checks": {
+    "ordinaryViaInPadCount": 0,
+    "ordinaryPadHoleEdgeMinimum": 0.05369238259829956,
+    "newViaCount": 25,
+    "trackCount": 26,
+    "allViaForeignCopperMinimum": 0.17342160577486548,
+    "allViaHoleEdgeMinimum": 0.32767179564568993
+  }
+}

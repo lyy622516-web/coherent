@@ -1,0 +1,3 @@
+const ids=['C22878','C31850','C57269','C52306','C69335','C311983','C15578','C2861545','C7827','C25952','C122538','C426100','C37429','C264054','C85049','C23185','C23138','C22859','C97896','C1589','C21122','C19330','C25803','C23162'];
+const results=await Promise.allSettled(ids.map(async id=>{const device=await eda.lib_Device.getByLcscIds(id);if(!device?.uuid)throw new Error('无器件:'+id);const geometry=await eda.lib_Symbol.getGeometry(device.symbol.uuid,device.symbol.libraryUuid);if(!geometry)throw new Error('无符号:'+id);return {id,device,geometry};}));
+return {success:results.every(r=>r.status==='fulfilled'),results};

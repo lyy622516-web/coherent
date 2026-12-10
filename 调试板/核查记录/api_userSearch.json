@@ -1,0 +1,3 @@
+
+{"ok":true,"value":{"query":"user","total":5,"matches":[{"name":"ILIB_ExtendLibraryUserIndex","comment":"外部库用户索引","visibility":"public"},{"name":"ISYS_UserInfo","comment":"用户信息","visibility":"public"},{"name":"PCB_RayTracerEngine","comment":"PCB & 封装 / 光线追踪引擎类","visibility":"public","matchedMethods":["pauseRender"]},{"name":"SYS_Environment","comment":"系统 / 运行环境类","visibility":"public","matchedMethods":["getUserInfo"]},{"name":"SYS_Storage","comment":"系统 / 存储类","visibility":"public","matchedMethods":["getExtensionAllUserConfigs","setExtensionAllUserConfigs","clearExtensionAllUserConfigs","getExtensionUserConfig","setExtensionUserConfig","deleteExtensionUserConfig"]}]},"logs":[],"durationMs":208}
+

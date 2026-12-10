@@ -1,0 +1,26 @@
+[
+  {
+    "source": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\sch\\Schematic1\\01_UART与免选择合并.esch2",
+    "candidate": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\核查记录\\文件校正候选_UART.esch2",
+    "changes": 1,
+    "name": "UART",
+    "beforeSha256": "80082ce4038587f56bef1f84d98ae56ab46d00da487d0999c45a7bab22b56f18",
+    "afterSha256": "f00a9f29716d02a03b48343cd4d85496bedaf61425da048028c2aba5472e9838"
+  },
+  {
+    "source": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\sch\\Schematic1\\03_CH9120与网口.esch2",
+    "candidate": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\核查记录\\文件校正候选_CH9120.esch2",
+    "changes": 2,
+    "name": "CH9120",
+    "beforeSha256": "fc692a1c20f211afbb0aa3ff9715209b0d69d0818e3d0d63f624f3052abe9e7a",
+    "afterSha256": "54b21246bdc6926a272dee42ecc79557a75de2e7a30dcd8dfc4dd4b328dc861a"
+  },
+  {
+    "source": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\sch\\Schematic1\\04_12V电源.esch2",
+    "candidate": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\核查记录\\文件校正候选_POWER.esch2",
+    "changes": 1,
+    "name": "POWER",
+    "beforeSha256": "3478821d2b5be3119f16cd6e82ae6151e133e917a0ed69e39397ae6971ef15b3",
+    "afterSha256": "1ae69d3fdb19030e857d78aebdd69bca90a22d0395f86d18c510ef4a409171d7"
+  }
+]

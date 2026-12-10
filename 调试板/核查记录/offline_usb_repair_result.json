@@ -1,0 +1,91 @@
+{
+  "message": {
+    "type": "result",
+    "jobId": "offline-usb-repair",
+    "routes": {
+      "segs": [],
+      "vias": [],
+      "pours": [],
+      "report": {
+        "board": "board",
+        "grid": 1,
+        "layers": [
+          {
+            "id": 1,
+            "name": "Top Layer",
+            "use": "signal"
+          },
+          {
+            "id": 2,
+            "name": "Bottom Layer",
+            "use": "signal"
+          }
+        ],
+        "pairs": {},
+        "failed": [
+          "HUB_DN3_DP"
+        ],
+        "autoCal": {
+          "unit": "mm->mil",
+          "clr": 6,
+          "padClr": 6,
+          "neck": 4,
+          "viaD": 24.015748031496063,
+          "viaH": 12.007874015748031,
+          "edgeExemptPads": 0
+        },
+        "imported": {
+          "wires": 9,
+          "skipped": 0
+        },
+        "epVias": 0,
+        "sealed": [],
+        "sealedMs": 2,
+        "reserved": 2,
+        "decaps": [],
+        "decapFails": [],
+        "planeFails": [],
+        "rips": 52,
+        "stitchPairs": 0,
+        "stitchFill": 0,
+        "deadlineHit": false,
+        "open": [
+          "HUB_DN3_DP(2)"
+        ],
+        "planeOpen": [],
+        "violations": 0,
+        "violationList": [],
+        "classes": {
+          "HUB_DN3_DP": {
+            "widths": {
+              "7.874015748031496": 57,
+              "5.905511811023622": 128,
+              "15.354330708661418": 1294
+            },
+            "min": 5.905511811023622
+          }
+        },
+        "seconds": 4.4,
+        "segs": 0,
+        "vias": 0,
+        "length": 0
+      }
+    },
+    "logCount": 13
+  },
+  "logs": [
+    "   3.1 grid 3943 x 3155 pitch 1.0000 routing layers 1,2 nets 86 pairs 0 width tiers 4/5/5.9055118/10.62992125984252/15.354330708661418",
+    "   3.1 auto-cal: mm->mil clr 6/6 neck 4 via 24.015748031496063/12.007874015748031 minPadGap 7.9 ",
+    "   3.2 existing copper kept: wires 9 skipped 0",
+    "   3.2 sealed precheck: none (2ms)",
+    "   3.5 thermal pad vias 0 reserved pin escapes 2",
+    "   3.5 decoupling: bound 0 failed ",
+    "   3.5 local nets 0 failed ",
+    "   3.5 pairs done, edges 0 failed 0 pair states 0",
+    "   3.5 net HUB_DN3_DP open after first pass",
+    "   4.0 pf early stop at pass 22 overlaps 0 best 4",
+    "   4.4 cluster HUB_DN3_DP no solution",
+    "   4.4 net round 0 open HUB_DN3_DP",
+    "   4.4 segs 0 vias 0 len 0 violations 0 open HUB_DN3_DP(2) planeOpen - expanded 468546 -> routes.json"
+  ]
+}

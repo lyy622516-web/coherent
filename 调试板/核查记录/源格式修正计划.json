@@ -1,0 +1,35 @@
+{
+  "timestamp": 1796741793139,
+  "files": [
+    {
+      "file": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\sch\\Schematic1\\03_CH9120与网口.esch2",
+      "candidate": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\核查记录\\校核候选_03_CH9120与网口.esch2",
+      "beforeSha256": "1e768fd30f355d5f2a51e9bb172d56c72cf59e3ff375256d7c8efdae7735e719",
+      "changes": [
+        {
+          "id": "17efdd40a9a4fd8c",
+          "reason": "补齐NO_CONNECT样式，保持yes及原位置"
+        },
+        {
+          "id": "2b185bb62b1b8f2f",
+          "reason": "补齐NO_CONNECT样式，保持yes及原位置"
+        },
+        {
+          "id": "06e993f95f9da71e",
+          "reason": "补齐NO_CONNECT样式，保持yes及原位置"
+        }
+      ]
+    },
+    {
+      "file": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\pcb\\PCB1.epcb2",
+      "candidate": "C:\\Users\\ASUS\\Desktop\\coherent\\调试板\\核查记录\\校核候选_PCB1.epcb2",
+      "beforeSha256": "5078be28dbfde3a7a2819c9c0f0ca5fcd920f660ab0754f8b58dbc0415eba85a",
+      "changes": [
+        {
+          "id": "PREFERENCE",
+          "reason": "保留此前偏好默认值"
+        }
+      ]
+    }
+  ]
+}

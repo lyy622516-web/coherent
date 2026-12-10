@@ -1,0 +1,48 @@
+{
+  "changes": [
+    {
+      "designator": "C80",
+      "x_mm": 76.8,
+      "y_mm": 30,
+      "rotation": 90
+    },
+    {
+      "designator": "C81",
+      "x_mm": 74.8,
+      "y_mm": 30,
+      "rotation": 90
+    },
+    {
+      "designator": "R82",
+      "x_mm": 76.8,
+      "y_mm": 26.7,
+      "rotation": 270
+    },
+    {
+      "designator": "R83",
+      "x_mm": 74.8,
+      "y_mm": 26.7,
+      "rotation": 270
+    },
+    {
+      "designator": "C82",
+      "x_mm": 75.8,
+      "y_mm": 23.7,
+      "rotation": 0
+    },
+    {
+      "designator": "R80",
+      "x_mm": 66,
+      "y_mm": 10,
+      "rotation": 90
+    },
+    {
+      "designator": "R81",
+      "x_mm": 64,
+      "y_mm": 10.1,
+      "rotation": 90
+    }
+  ],
+  "fullBBoxIssues": [],
+  "state": "planning_only"
+}

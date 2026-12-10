@@ -1,0 +1,441 @@
+{
+  "status": "CH_pairs_geometry_verified",
+  "source": "pcb_router_export.json",
+  "units": "mm",
+  "tracks": [
+    {
+      "net": "CH_TXP",
+      "layer": 1,
+      "width": 0.15,
+      "points": [
+        [
+          75.0001,
+          54.6
+        ],
+        [
+          75.65,
+          54.6
+        ],
+        [
+          77.0,
+          54.85
+        ],
+        [
+          77.0,
+          52.4
+        ]
+      ],
+      "role": "QFN_short_fanout"
+    },
+    {
+      "net": "CH_TXN",
+      "layer": 1,
+      "width": 0.15,
+      "points": [
+        [
+          75.0001,
+          55.0001
+        ],
+        [
+          75.65,
+          55.0001
+        ],
+        [
+          77.68502718827992,
+          56.673307606246105
+        ],
+        [
+          77.9,
+          55.4
+        ],
+        [
+          77.9,
+          52.6
+        ]
+      ],
+      "role": "fanout_length_compensated"
+    },
+    {
+      "net": "CH_RXP",
+      "layer": 1,
+      "width": 0.15,
+      "points": [
+        [
+          75.0001,
+          53.800200000000004
+        ],
+        [
+          75.65,
+          53.800200000000004
+        ],
+        [
+          76.2,
+          53.25
+        ]
+      ],
+      "role": "QFN_short_fanout"
+    },
+    {
+      "net": "CH_RXN",
+      "layer": 1,
+      "width": 0.15,
+      "points": [
+        [
+          75.0001,
+          54.2
+        ],
+        [
+          75.65,
+          54.2
+        ],
+        [
+          76.2,
+          54.150000000000006
+        ]
+      ],
+      "role": "QFN_short_fanout"
+    },
+    {
+      "net": "CH_TXP",
+      "layer": 2,
+      "width": 0.27,
+      "points": [
+        [
+          77.0,
+          51.8
+        ],
+        [
+          77.0,
+          50.5
+        ],
+        [
+          79.0,
+          50.5
+        ]
+      ],
+      "role": "coupled_trunk"
+    },
+    {
+      "net": "CH_TXN",
+      "layer": 2,
+      "width": 0.27,
+      "points": [
+        [
+          77.45,
+          51.8
+        ],
+        [
+          77.45,
+          50.95
+        ],
+        [
+          79.0,
+          50.95
+        ]
+      ],
+      "role": "coupled_trunk"
+    },
+    {
+      "net": "CH_TXN",
+      "layer": 2,
+      "width": 0.27,
+      "points": [
+        [
+          77.9,
+          52.6
+        ],
+        [
+          77.45,
+          51.8
+        ]
+      ],
+      "role": "via_to_trunk"
+    },
+    {
+      "net": "CH_TXN",
+      "layer": 2,
+      "width": 0.27,
+      "points": [
+        [
+          79.0,
+          50.95
+        ],
+        [
+          80.5652,
+          51.82
+        ]
+      ],
+      "role": "trunk_to_RJ45"
+    },
+    {
+      "net": "CH_TXP",
+      "layer": 2,
+      "width": 0.27,
+      "points": [
+        [
+          77.0,
+          52.4
+        ],
+        [
+          77.0,
+          51.8
+        ]
+      ],
+      "role": "via_to_trunk"
+    },
+    {
+      "net": "CH_TXP",
+      "layer": 2,
+      "width": 0.27,
+      "points": [
+        [
+          79.0,
+          50.5
+        ],
+        [
+          82.72,
+          50.480000000000004
+        ],
+        [
+          83.1052,
+          50.550000000000004
+        ]
+      ],
+      "role": "trunk_to_RJ45"
+    },
+    {
+      "net": "CH_RXP",
+      "layer": 2,
+      "width": 0.27,
+      "points": [
+        [
+          77.5,
+          53.25
+        ],
+        [
+          79.0,
+          53.25
+        ]
+      ],
+      "role": "coupled_trunk"
+    },
+    {
+      "net": "CH_RXN",
+      "layer": 2,
+      "width": 0.27,
+      "points": [
+        [
+          77.5,
+          53.7
+        ],
+        [
+          79.0,
+          53.7
+        ]
+      ],
+      "role": "coupled_trunk"
+    },
+    {
+      "net": "CH_RXN",
+      "layer": 2,
+      "width": 0.27,
+      "points": [
+        [
+          76.2,
+          54.150000000000006
+        ],
+        [
+          77.75498293233633,
+          54.14945181963865
+        ],
+        [
+          77.5,
+          53.7
+        ]
+      ],
+      "role": "fanout_length_compensated"
+    },
+    {
+      "net": "CH_RXN",
+      "layer": 2,
+      "width": 0.27,
+      "points": [
+        [
+          79.0,
+          53.7
+        ],
+        [
+          80.5652,
+          56.900000000000006
+        ]
+      ],
+      "role": "trunk_to_RJ45"
+    },
+    {
+      "net": "CH_RXP",
+      "layer": 2,
+      "width": 0.27,
+      "points": [
+        [
+          76.2,
+          53.25
+        ],
+        [
+          77.5,
+          53.25
+        ]
+      ],
+      "role": "via_to_trunk"
+    },
+    {
+      "net": "CH_RXP",
+      "layer": 2,
+      "width": 0.27,
+      "points": [
+        [
+          79.0,
+          53.25
+        ],
+        [
+          83.1052,
+          53.09
+        ]
+      ],
+      "role": "trunk_to_RJ45"
+    }
+  ],
+  "vias": [
+    {
+      "net": "CH_TXP",
+      "point": [
+        77.0,
+        52.4
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    {
+      "net": "CH_TXN",
+      "point": [
+        77.9,
+        52.6
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    {
+      "net": "CH_RXP",
+      "point": [
+        76.2,
+        53.25
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ]
+    },
+    {
+      "net": "CH_RXN",
+      "point": [
+        76.2,
+        54.150000000000006
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ]
+    }
+  ],
+  "pairConnected": {
+    "ETH_CH_TX": true,
+    "ETH_CH_RX": true
+  },
+  "lengths": {
+    "CH_TXP": 12.484415456506134,
+    "CH_TXN": 12.48441545650614,
+    "CH_RXP": 8.336175707005022,
+    "CH_RXN": 8.336175707005008
+  },
+  "lengthMismatch": {
+    "ETH_CH_TX": 5.329070518200751e-15,
+    "ETH_CH_RX": 1.4210854715202004e-14
+  },
+  "clearanceAudit": [
+    {
+      "scope": "all tracks, all vias, pads by layer, prohibited regions",
+      "minimumClearances": {
+        "trackPad": 0.18109740971733132,
+        "trackTrack": 0.18000000000000282,
+        "trackVia": 0.1626527226827449,
+        "viaPad": 0.5330131563736029,
+        "viaVia": 0.2900000000000057,
+        "trackProhibited": 4.713352879368261,
+        "viaProhibited": 10.071040154121802
+      }
+    }
+  ],
+  "requirements": {
+    "mainWidth": 0.27,
+    "mainGap": 0.18,
+    "neckWidth": 0.15,
+    "viaDiameter": 0.61,
+    "viaHole": 0.305,
+    "trackPad": 0.1524,
+    "viaPad": 0.1524,
+    "lengthMismatchMax": 0.254,
+    "nominalOriginalGap": 0.1524
+  },
+  "acceptedForImport": true,
+  "notes": [
+    "CH9120两对均已连接；长度统计包括Top扇出和Bottom主路径，每线一个同规格过孔，桶长等效抵消。",
+    "Bottom明确保留耦合主干；TXN在Top扇出区补偿1.5521mm，RXN在Bottom过孔展开区补偿0.6620mm；补偿检查同网自靠近以避免电气捷径。",
+    "TX过孔为避开RX路径向上偏移，Top .15mm展开TXP约4.473mm/TXN约7.287mm，长于最初1至3mm法向建议且局部不耦合；需主代理决定是否接受或重新布局。",
+    "焊盘圆形精确diameter，带弧形非圆pad为convex hull外扩.15mm保守包络，不能漏判弧外突部。",
+    "Bottom近并行/主干间距已增至.18mm；数学最小track-track=.18mm，仍须隔离EDA DRC复核。",
+    "布线为任意角线段，非全部45度；未操作EDA，导入后仍需客户端DRC与底层参考平面审查。"
+  ],
+  "matching": {
+    "ETH_CH_TX": {
+      "shortNet": "CH_TXN",
+      "addedLength": 1.6406356329227574,
+      "method": "ellipse_fanout_detour_with_self_clearance",
+      "layer": 1,
+      "verifiedAgainstOtherNetCopper": true,
+      "verifiedAgainstSameNetShortcut": true
+    },
+    "ETH_CH_RX": {
+      "shortNet": "CH_RXN",
+      "addedLength": 0.6960442887009046,
+      "method": "ellipse_fanout_detour_with_self_clearance",
+      "layer": 2,
+      "verifiedAgainstOtherNetCopper": true,
+      "verifiedAgainstSameNetShortcut": true
+    }
+  },
+  "minimumClearances": {
+    "trackPad": 0.18109740971733132,
+    "trackTrack": 0.18000000000000282,
+    "trackVia": 0.1626527226827449,
+    "viaPad": 0.5330131563736029,
+    "viaVia": 0.2900000000000057,
+    "trackProhibited": 4.713352879368261,
+    "viaProhibited": 10.071040154121802
+  },
+  "drcMarginRevision": {
+    "targetGap": 0.18,
+    "reason": "EDA corner check requires margin",
+    "clientDrcPassed": false
+  }
+}

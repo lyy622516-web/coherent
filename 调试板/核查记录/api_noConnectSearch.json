@@ -1,0 +1,3 @@
+
+{"ok":true,"value":{"query":"noConnect","total":4,"matches":[{"name":"ISCH_SourcePinNoConnectOptions","comment":"设置引脚 No-Connect 属性选项","visibility":"public"},{"name":"ISCH_SourcePinNoConnectResult","comment":"引脚 No-Connect 属性结果","visibility":"public"},{"name":"ISCH_PrimitivePin","comment":"引脚图元","visibility":"public","matchedMethods":["getState_NoConnected","setState_NoConnected"]},{"name":"SCH_SourcePin","comment":"原理图 & 符号 / 源数据引脚类","visibility":"public","matchedMethods":["setNoConnect"]}]},"logs":[],"durationMs":200}
+

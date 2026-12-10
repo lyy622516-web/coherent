@@ -1,0 +1,1001 @@
+{
+  "status": "local_candidates_require_plane_validation",
+  "units": "mm",
+  "tracks": [
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          60.0001,
+          65.0
+        ],
+        [
+          60.531359204458994,
+          65.14235047480639
+        ]
+      ],
+      "targetPad": "U10.13"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          59.75020000000001,
+          64.0526
+        ],
+        [
+          59.75020000000001,
+          65.2526
+        ]
+      ],
+      "targetPad": "U10.3"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          39.2701,
+          59.2
+        ],
+        [
+          38.79378602791856,
+          59.475
+        ]
+      ],
+      "targetPad": "Y2.4"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          42.7,
+          64.0501
+        ],
+        [
+          42.881173331571766,
+          63.37395192159765
+        ]
+      ],
+      "targetPad": "U11.3"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          36.600100000000005,
+          16.3
+        ],
+        [
+          37.131359204458995,
+          16.442350474806386
+        ]
+      ],
+      "targetPad": "C10.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          33.300200000000004,
+          17.0
+        ],
+        [
+          31.741354273188016,
+          17.9
+        ]
+      ],
+      "targetPad": "U2.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          30.5001,
+          70.3001
+        ],
+        [
+          30.5001,
+          71.0001
+        ]
+      ],
+      "targetPad": "C76.2"
+    },
+    {
+      "net": "GND",
+      "layer": 2,
+      "width": 0.2032,
+      "points": [
+        [
+          30.5001,
+          71.0001
+        ],
+        [
+          30.5001,
+          72.82435958851917
+        ]
+      ],
+      "targetPad": "C76.2",
+      "connectTo": "J3.1"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          55.500099999999996,
+          70.3001
+        ],
+        [
+          55.500099999999996,
+          71.0001
+        ]
+      ],
+      "targetPad": "C77.2"
+    },
+    {
+      "net": "GND",
+      "layer": 2,
+      "width": 0.2032,
+      "points": [
+        [
+          55.500099999999996,
+          71.0001
+        ],
+        [
+          55.500099999999996,
+          72.82435958851917
+        ]
+      ],
+      "targetPad": "C77.2",
+      "connectTo": "J4.1"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          39.3535,
+          65.5001
+        ],
+        [
+          39.3535,
+          66.0501
+        ]
+      ],
+      "targetPad": "R70.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          26.1501,
+          58.950100000000006
+        ],
+        [
+          26.681359204458985,
+          59.09245047480639
+        ]
+      ],
+      "targetPad": "Q2.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          63.300200000000004,
+          20.95
+        ],
+        [
+          63.8502,
+          20.95
+        ]
+      ],
+      "targetPad": "U4.3"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          67.0001,
+          18.7
+        ],
+        [
+          66.46884079554101,
+          18.557649525193614
+        ]
+      ],
+      "targetPad": "C84.2"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          35.0001,
+          65.0
+        ],
+        [
+          34.75020000000001,
+          64.0526
+        ]
+      ],
+      "targetPad": "U9.13",
+      "connectTo": "U9.3",
+      "foreignCopperClearance": 0.19161922118698624,
+      "role": "unresolved_pad_short_to_local_GND"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          59.75020000000001,
+          65.94760000000001
+        ],
+        [
+          59.75020000000001,
+          65.2526
+        ]
+      ],
+      "targetPad": "U10.10",
+      "connectTo": "U10.3",
+      "foreignCopperClearance": 0.26823903987807535,
+      "role": "unresolved_pad_short_to_local_GND"
+    },
+    {
+      "net": "GND",
+      "layer": 1,
+      "width": 0.2032,
+      "points": [
+        [
+          34.75020000000001,
+          65.94760000000001
+        ],
+        [
+          35.0001,
+          65.0
+        ]
+      ],
+      "targetPad": "U9.10",
+      "connectTo": "U9.13",
+      "foreignCopperClearance": 0.1916368365985873,
+      "role": "unresolved_pad_short_to_local_GND"
+    }
+  ],
+  "vias": [
+    {
+      "net": "GND",
+      "point": [
+        60.531359204458994,
+        65.14235047480639
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U10.13",
+      "foreignCopperClearance": 0.22514797480639004,
+      "holeEdgeClearance": 1.6737211571437502,
+      "conservativeTHHoleEnvelopeClearance": 8.109422763996408
+    },
+    {
+      "net": "GND",
+      "point": [
+        59.75020000000001,
+        65.2526
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U10.3",
+      "foreignCopperClearance": 0.27176547571994236,
+      "holeEdgeClearance": 1.1797210195613326,
+      "conservativeTHHoleEnvelopeClearance": 8.119843405475935
+    },
+    {
+      "net": "GND",
+      "point": [
+        76.8002,
+        58.700100000000006
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C44.2",
+      "foreignCopperClearance": 0.44338550000000515,
+      "holeEdgeClearance": 0.8262024285422449,
+      "conservativeTHHoleEnvelopeClearance": 2.8845174313032094
+    },
+    {
+      "net": "GND",
+      "point": [
+        74.1002,
+        58.9501
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "Y3.2",
+      "foreignCopperClearance": 0.2435928999999959,
+      "holeEdgeClearance": 0.8657343660171372,
+      "conservativeTHHoleEnvelopeClearance": 5.531308957327073
+    },
+    {
+      "net": "GND",
+      "point": [
+        40.9701,
+        61.4002
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "Y2.2",
+      "foreignCopperClearance": 0.5934906000000026,
+      "holeEdgeClearance": 1.2067185229405732,
+      "conservativeTHHoleEnvelopeClearance": 11.268940841582335
+    },
+    {
+      "net": "GND",
+      "point": [
+        38.79378602791856,
+        59.475
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "Y2.4",
+      "foreignCopperClearance": 0.24320316532444464,
+      "holeEdgeClearance": 1.0165872198365167,
+      "conservativeTHHoleEnvelopeClearance": 13.14685958851917
+    },
+    {
+      "net": "GND",
+      "point": [
+        42.881173331571766,
+        63.37395192159765
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U11.3",
+      "foreignCopperClearance": 0.2365276939935611,
+      "holeEdgeClearance": 0.819310590993264,
+      "conservativeTHHoleEnvelopeClearance": 9.694901756318444
+    },
+    {
+      "net": "GND",
+      "point": [
+        67.3001,
+        54.2001
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C41.2",
+      "foreignCopperClearance": 0.48997839999998405,
+      "holeEdgeClearance": 1.3570310291637853,
+      "conservativeTHHoleEnvelopeClearance": 12.313638242615383
+    },
+    {
+      "net": "GND",
+      "point": [
+        67.8001,
+        57.4001
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C43.2",
+      "foreignCopperClearance": 0.2936139999999839,
+      "holeEdgeClearance": 3.6952083394560233,
+      "conservativeTHHoleEnvelopeClearance": 11.822548991914426
+    },
+    {
+      "net": "GND",
+      "point": [
+        37.131359204458995,
+        16.442350474806386
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C10.2",
+      "foreignCopperClearance": 0.18555197480638516,
+      "holeEdgeClearance": 3.763163559095235,
+      "conservativeTHHoleEnvelopeClearance": 13.003747191648431
+    },
+    {
+      "net": "GND",
+      "point": [
+        31.741354273188016,
+        17.9
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U2.2",
+      "foreignCopperClearance": 0.1863558733912143,
+      "holeEdgeClearance": 0.9952173650515657,
+      "conservativeTHHoleEnvelopeClearance": 14.44977231915048
+    },
+    {
+      "net": "GND",
+      "point": [
+        30.5001,
+        71.0001
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C76.2",
+      "foreignCopperClearance": 0.726168322870889,
+      "holeEdgeClearance": 1.403927962718219,
+      "conservativeTHHoleEnvelopeClearance": 1.6217595885191685
+    },
+    {
+      "net": "GND",
+      "point": [
+        55.500099999999996,
+        71.0001
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C77.2",
+      "foreignCopperClearance": 0.7261683228708924,
+      "holeEdgeClearance": 1.4038935359413836,
+      "conservativeTHHoleEnvelopeClearance": 1.6217595885191685
+    },
+    {
+      "net": "GND",
+      "point": [
+        39.3535,
+        66.0501
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "R70.2",
+      "foreignCopperClearance": 0.19477737157071884,
+      "holeEdgeClearance": 1.2547120102896312,
+      "conservativeTHHoleEnvelopeClearance": 6.571759588519171
+    },
+    {
+      "net": "GND",
+      "point": [
+        26.681359204458985,
+        59.09245047480639
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "Q2.2",
+      "foreignCopperClearance": 0.18573727480639232,
+      "holeEdgeClearance": 1.7149094476501086,
+      "conservativeTHHoleEnvelopeClearance": 13.939935993781898
+    },
+    {
+      "net": "GND",
+      "point": [
+        30.1001,
+        58.0001
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C30.2",
+      "foreignCopperClearance": 0.2829035000000033,
+      "holeEdgeClearance": 0.750189859822034,
+      "conservativeTHHoleEnvelopeClearance": 14.621759588519168
+    },
+    {
+      "net": "GND",
+      "point": [
+        72.9001,
+        49.7001
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C40.2",
+      "foreignCopperClearance": 0.3435066999999776,
+      "holeEdgeClearance": 0.6606458453276227,
+      "conservativeTHHoleEnvelopeClearance": 7.000631171691537
+    },
+    {
+      "net": "GND",
+      "point": [
+        63.8502,
+        20.95
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U4.3",
+      "foreignCopperClearance": 0.19428358927224768,
+      "holeEdgeClearance": 1.7889418997160127,
+      "conservativeTHHoleEnvelopeClearance": 15.800870054911039
+    },
+    {
+      "net": "GND",
+      "point": [
+        66.46884079554101,
+        18.557649525193614
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C84.2",
+      "foreignCopperClearance": 0.2861421748063826,
+      "holeEdgeClearance": 1.2853296533657728,
+      "conservativeTHHoleEnvelopeClearance": 13.200300282307511
+    },
+    {
+      "net": "GND",
+      "point": [
+        35.0001,
+        59.012800000000006
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U5.25",
+      "foreignCopperClearance": 1.3261064112140346,
+      "holeEdgeClearance": 0.4021067811865489,
+      "conservativeTHHoleEnvelopeClearance": 14.099334173452958
+    },
+    {
+      "net": "GND",
+      "point": [
+        34.5001,
+        54.1001
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C31.2",
+      "foreignCopperClearance": 0.608385084776623,
+      "holeEdgeClearance": 4.107699999999994,
+      "conservativeTHHoleEnvelopeClearance": 18.796147260935694
+    },
+    {
+      "net": "GND",
+      "point": [
+        39.4001,
+        53.700100000000006
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C68.2",
+      "foreignCopperClearance": 0.5999000000000025,
+      "holeEdgeClearance": 1.7346986875369395,
+      "conservativeTHHoleEnvelopeClearance": 18.921759588519166
+    },
+    {
+      "net": "GND",
+      "point": [
+        73.0001,
+        55.0001
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U6.29",
+      "foreignCopperClearance": 1.2949999999999875,
+      "holeEdgeClearance": 0.4021067811865539,
+      "conservativeTHHoleEnvelopeClearance": 6.639735008751873
+    },
+    {
+      "net": "GND",
+      "point": [
+        76.5002,
+        23.7
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "C82.2",
+      "foreignCopperClearance": 0.6950254000507955,
+      "holeEdgeClearance": 4.504561384317884,
+      "conservativeTHHoleEnvelopeClearance": 3.2859286802479244
+    },
+    {
+      "net": "GND",
+      "point": [
+        34.4001,
+        64.8
+      ],
+      "diameter": 0.61,
+      "hole": 0.305,
+      "layers": [
+        1,
+        2
+      ],
+      "targetPad": "U9.13",
+      "foreignCopperClearance": 0.1907027845479517,
+      "holeEdgeClearance": 0.32767179564568993,
+      "insideEP": true
+    }
+  ],
+  "targetCount": 33,
+  "details": [
+    {
+      "target": "U10.13",
+      "status": "via_candidate",
+      "point": [
+        60.531359204458994,
+        65.14235047480639
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "U10.3",
+      "status": "via_candidate",
+      "point": [
+        59.75020000000001,
+        65.2526
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "C44.2",
+      "status": "via_candidate",
+      "point": [
+        76.8002,
+        58.700100000000006
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "Y3.2",
+      "status": "via_candidate",
+      "point": [
+        74.1002,
+        58.9501
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "Y2.2",
+      "status": "via_candidate",
+      "point": [
+        40.9701,
+        61.4002
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "Y2.4",
+      "status": "via_candidate",
+      "point": [
+        38.79378602791856,
+        59.475
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "U11.3",
+      "status": "via_candidate",
+      "point": [
+        42.881173331571766,
+        63.37395192159765
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "C41.2",
+      "status": "via_candidate",
+      "point": [
+        67.3001,
+        54.2001
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "C43.2",
+      "status": "via_candidate",
+      "point": [
+        67.8001,
+        57.4001
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "C10.2",
+      "status": "via_candidate",
+      "point": [
+        37.131359204458995,
+        16.442350474806386
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "U2.2",
+      "status": "via_candidate",
+      "point": [
+        31.741354273188016,
+        17.9
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "C76.2",
+      "status": "via_candidate",
+      "point": [
+        30.5001,
+        71.0001
+      ],
+      "bottomExistingConnection": "J3.1",
+      "requiresPlaneRebuild": false
+    },
+    {
+      "target": "C77.2",
+      "status": "via_candidate",
+      "point": [
+        55.500099999999996,
+        71.0001
+      ],
+      "bottomExistingConnection": "J4.1",
+      "requiresPlaneRebuild": false
+    },
+    {
+      "target": "R70.2",
+      "status": "via_candidate",
+      "point": [
+        39.3535,
+        66.0501
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "J5.8",
+      "status": "through_hole_existing",
+      "point": [
+        80.5652,
+        59.440000000000005
+      ]
+    },
+    {
+      "target": "Q2.2",
+      "status": "via_candidate",
+      "point": [
+        26.681359204458985,
+        59.09245047480639
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "C30.2",
+      "status": "via_candidate",
+      "point": [
+        30.1001,
+        58.0001
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "C40.2",
+      "status": "via_candidate",
+      "point": [
+        72.9001,
+        49.7001
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "U4.3",
+      "status": "via_candidate",
+      "point": [
+        63.8502,
+        20.95
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "C84.2",
+      "status": "via_candidate",
+      "point": [
+        66.46884079554101,
+        18.557649525193614
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "U5.25",
+      "status": "via_candidate",
+      "point": [
+        35.0001,
+        59.012800000000006
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "C31.2",
+      "status": "via_candidate",
+      "point": [
+        34.5001,
+        54.1001
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "C68.2",
+      "status": "via_candidate",
+      "point": [
+        39.4001,
+        53.700100000000006
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "U6.29",
+      "status": "via_candidate",
+      "point": [
+        73.0001,
+        55.0001
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "C82.2",
+      "status": "via_candidate",
+      "point": [
+        76.5002,
+        23.7
+      ],
+      "bottomExistingConnection": null,
+      "requiresPlaneRebuild": true
+    },
+    {
+      "target": "J6.8",
+      "status": "through_hole_existing",
+      "point": [
+        80.5652,
+        27.4399
+      ]
+    }
+  ],
+  "unresolvedPads": [
+    "D2.2",
+    "D3.2",
+    "C42.2"
+  ],
+  "acceptedForImport": false,
+  "requiresEdaDrc": true,
+  "source": [
+    "whole_isolated_drc01.json",
+    "whole_isolated_model01.json"
+  ],
+  "rules": {
+    "minimumForeignCopper": 0.17,
+    "minimumHoleEdge": 0.31,
+    "viaDiameter": 0.61,
+    "viaHole": 0.305,
+    "trackWidth": 0.2032
+  },
+  "notes": [
+    "模型fillRegions为空，不能从几何证明Bottom plane导通；候选逐项标明是否明确接到已有Bottom铜。",
+    "全部via/Top stub检查实际两层异网铜与已有孔；需root重铺GND覆铜后查看真实rats，勿直接声称20条全部消除。",
+    "23个rats端点中TH地脚不重复加via；EP内via允许但仍检查异网/孔边。",
+    "原模型未导出TH drill，额外以完整TH焊盘铜外形作为孔外形保守检查.31mm，未据缺失孔径宣称通过。",
+    "后续短Top线可解部分未能单独打via的地脚，连接目标仍须重铺铜核实实际地岛归属。"
+  ],
+  "additionalRejected": []
+}

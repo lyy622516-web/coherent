@@ -1,0 +1,3 @@
+
+{"ok":true,"value":{"query":"differential","total":2,"matches":[{"name":"IPCB_DifferentialPairItem","comment":"差分对属性","visibility":"public"},{"name":"PCB_Drc","comment":"PCB & 封装 / 设计规则检查（DRC）类","visibility":"public","matchedMethods":["createDifferentialPair","deleteDifferentialPair","modifyDifferentialPairName","modifyDifferentialPairPositiveNet","modifyDifferentialPairNegativeNet","getAllDifferentialPairs"]}]},"logs":[],"durationMs":270}
+

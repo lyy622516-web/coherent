@@ -1,0 +1,3 @@
+
+{"ok":true,"value":{"uuid":"fa759a3683ac4148a259f2cc03c96abc","bodyBBox":{"minX":-8.5,"minY":-10.5,"maxX":8.5,"maxY":10.5},"fullBBox":{"minX":-8.5,"minY":-20,"maxX":8.5,"maxY":20},"pins":[{"pinId":"e4","pinNumber":"2","pinName":"2","x":0,"y":20,"rotation":90,"side":"top","length":10,"direction":"Undefined"},{"pinId":"e10","pinNumber":"1","pinName":"1","x":0,"y":-20,"rotation":270,"side":"bottom","length":10,"direction":"Undefined"}],"textAnchors":[]},"logs":[],"durationMs":649}
+

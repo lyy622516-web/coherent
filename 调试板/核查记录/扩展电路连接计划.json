@@ -1,0 +1,919 @@
+[
+  {
+    "page": "04_12V电源",
+    "id": "C57269",
+    "designator": "L1",
+    "x": 500,
+    "y": 500,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "BUCK_SW",
+      "2": "PRE_3V3"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "04_12V电源",
+    "id": "C22878",
+    "designator": "R1",
+    "x": 300,
+    "y": 350,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "PRE_3V3",
+      "2": "BUCK_FB"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "04_12V电源",
+    "id": "C31850",
+    "designator": "R4",
+    "x": 300,
+    "y": 250,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "BUCK_FB",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "04_12V电源",
+    "id": "C14663",
+    "designator": "C3",
+    "x": 100,
+    "y": 450,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "BUCK_BS",
+      "2": "BUCK_SW"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "04_12V电源",
+    "id": "C69335",
+    "designator": "C4",
+    "x": 100,
+    "y": 300,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "DC_IN",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "04_12V电源",
+    "id": "C52306",
+    "designator": "C6",
+    "x": 500,
+    "y": 350,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "PRE_3V3",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "04_12V电源",
+    "id": "C52306",
+    "designator": "C1",
+    "x": 100,
+    "y": 600,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "DC_IN",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "04_12V电源",
+    "id": "C14663",
+    "designator": "C2",
+    "x": 100,
+    "y": 200,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "DC_IN",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "id": "C311983",
+    "designator": "U7",
+    "x": 300,
+    "y": 550,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "GND",
+      "2": "USB_SW",
+      "3": "DC_IN",
+      "4": "USB_FB",
+      "6": "USB_BOOT"
+    },
+    "noConnect": [
+      "5"
+    ]
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "id": "C37429",
+    "designator": "L2",
+    "x": 550,
+    "y": 550,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_SW",
+      "2": "USB_5V"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "id": "C25803",
+    "designator": "R60",
+    "x": 450,
+    "y": 400,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_5V",
+      "2": "USB_FB"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "id": "C25952",
+    "designator": "R61",
+    "x": 650,
+    "y": 400,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_FB",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "id": "C426100",
+    "designator": "C61",
+    "x": 450,
+    "y": 300,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_5V",
+      "2": "USB_FB"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "id": "C14663",
+    "designator": "C60",
+    "x": 100,
+    "y": 550,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_BOOT",
+      "2": "USB_SW"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "id": "C52306",
+    "designator": "C62",
+    "x": 100,
+    "y": 350,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "DC_IN",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "id": "C14663",
+    "designator": "C63",
+    "x": 100,
+    "y": 250,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "DC_IN",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "id": "C52306",
+    "designator": "C64",
+    "x": 700,
+    "y": 650,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_5V",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "id": "C52306",
+    "designator": "C65",
+    "x": 900,
+    "y": 650,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_5V",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "id": "C15578",
+    "designator": "U8",
+    "x": 850,
+    "y": 450,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "GND",
+      "2": "HUB_3V3",
+      "3": "USB_5V",
+      "4": "HUB_3V3"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "id": "C15849",
+    "designator": "C66",
+    "x": 750,
+    "y": 300,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_5V",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "id": "C15849",
+    "designator": "C67",
+    "x": 950,
+    "y": 300,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "HUB_3V3",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "id": "C14663",
+    "designator": "C68",
+    "x": 950,
+    "y": 200,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "HUB_3V3",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C2861545",
+    "designator": "U9",
+    "x": 300,
+    "y": 550,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_5V",
+      "2": "USB_5V",
+      "3": "GND",
+      "4": "USB_PORT_EN",
+      "5": "HUB_OVCUR_N",
+      "8": "USB1_REF",
+      "9": "HUB_DN1_CC1",
+      "10": "GND",
+      "11": "HUB_DN1_CC2",
+      "12": "USB1_5V",
+      "13": "GND"
+    },
+    "noConnect": [
+      "6",
+      "7"
+    ]
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C264054",
+    "designator": "C70",
+    "x": 150,
+    "y": 350,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_5V",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C52306",
+    "designator": "C72",
+    "x": 250,
+    "y": 250,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_5V",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C14663",
+    "designator": "C74",
+    "x": 350,
+    "y": 350,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_5V",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C69335",
+    "designator": "C76",
+    "x": 450,
+    "y": 250,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB1_5V",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C122538",
+    "designator": "R70",
+    "x": 300,
+    "y": 150,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB1_REF",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C2861545",
+    "designator": "U10",
+    "x": 800,
+    "y": 550,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_5V",
+      "2": "USB_5V",
+      "3": "GND",
+      "4": "USB_PORT_EN",
+      "5": "HUB_OVCUR_N",
+      "8": "USB2_REF",
+      "9": "HUB_DN2_CC1",
+      "10": "GND",
+      "11": "HUB_DN2_CC2",
+      "12": "USB2_5V",
+      "13": "GND"
+    },
+    "noConnect": [
+      "6",
+      "7"
+    ]
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C264054",
+    "designator": "C71",
+    "x": 650,
+    "y": 350,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_5V",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C52306",
+    "designator": "C73",
+    "x": 750,
+    "y": 250,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_5V",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C14663",
+    "designator": "C75",
+    "x": 850,
+    "y": 350,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB_5V",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C69335",
+    "designator": "C77",
+    "x": 950,
+    "y": 250,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB2_5V",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C122538",
+    "designator": "R71",
+    "x": 800,
+    "y": 150,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "USB2_REF",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C7827",
+    "designator": "U11",
+    "x": 550,
+    "y": 550,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "2": "HUB_PWREN_N",
+      "3": "GND",
+      "4": "USB_PORT_EN",
+      "5": "HUB_3V3"
+    },
+    "noConnect": [
+      "1"
+    ]
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C14663",
+    "designator": "C78",
+    "x": 550,
+    "y": 150,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "HUB_3V3",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C25804",
+    "designator": "R72",
+    "x": 550,
+    "y": 350,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "HUB_3V3",
+      "2": "HUB_OVCUR_N"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C25804",
+    "designator": "R75",
+    "x": 550,
+    "y": 650,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "HUB_3V3",
+      "2": "HUB_PWREN_N"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C85049",
+    "designator": "Q1",
+    "x": 150,
+    "y": 700,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "PC_VBUS",
+      "2": "GND",
+      "3": "PC_ABSENT"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C85049",
+    "designator": "Q2",
+    "x": 1000,
+    "y": 700,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "PC_ABSENT",
+      "2": "GND",
+      "3": "HUB_RESET_N"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C25803",
+    "designator": "R73",
+    "x": 350,
+    "y": 700,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "HUB_3V3",
+      "2": "PC_ABSENT"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "id": "C25803",
+    "designator": "R74",
+    "x": 800,
+    "y": 700,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "PC_VBUS",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "03_CH9120与网口",
+    "id": "C12074",
+    "designator": "J5",
+    "x": 850,
+    "y": 550,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "CH_TXP",
+      "2": "CH_TXN",
+      "3": "CH_RXP",
+      "4": "_3V3",
+      "5": "_3V3",
+      "6": "CH_RXN",
+      "8": "GND",
+      "9": "_3V3",
+      "10": "CH_LINK_K",
+      "11": "CH_ACT_K",
+      "12": "_3V3",
+      "SH1": "CHASSIS_C",
+      "SH2": "CHASSIS_C"
+    },
+    "noConnect": [
+      "7"
+    ]
+  },
+  {
+    "page": "03_CH9120与网口",
+    "id": "C23162",
+    "designator": "R40",
+    "x": 200,
+    "y": 180,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "_3V3",
+      "2": "CH_FACTORY_RESET"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "03_CH9120与网口",
+    "id": "C25804",
+    "designator": "R41",
+    "x": 400,
+    "y": 180,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "_3V3",
+      "2": "CH_RSTI_N"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "03_CH9120与网口",
+    "id": "C14663",
+    "designator": "C44",
+    "x": 600,
+    "y": 180,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "CH_RSTI_N",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C12074",
+    "designator": "J6",
+    "x": 850,
+    "y": 500,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "TXP",
+      "2": "TXN",
+      "3": "W_RXP_AC",
+      "4": "W_TCT",
+      "5": "W_RCT",
+      "6": "W_RXN_AC",
+      "8": "GND",
+      "9": "_3V3",
+      "10": "W_ACT_K",
+      "11": "W_LINK_K",
+      "12": "_3V3",
+      "SH1": "CHASSIS_W",
+      "SH2": "CHASSIS_W"
+    },
+    "noConnect": [
+      "7"
+    ]
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C23185",
+    "designator": "R80",
+    "x": 150,
+    "y": 650,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "W_3V3A",
+      "2": "TXP"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C23185",
+    "designator": "R81",
+    "x": 350,
+    "y": 650,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "W_3V3A",
+      "2": "TXN"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C23185",
+    "designator": "R82",
+    "x": 150,
+    "y": 500,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "RXP",
+      "2": "W_RCT"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C23185",
+    "designator": "R83",
+    "x": 350,
+    "y": 500,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "RXN",
+      "2": "W_RCT"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C97896",
+    "designator": "C80",
+    "x": 150,
+    "y": 350,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "RXP",
+      "2": "W_RXP_AC"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C97896",
+    "designator": "C81",
+    "x": 350,
+    "y": 350,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "RXN",
+      "2": "W_RXN_AC"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C1589",
+    "designator": "C82",
+    "x": 550,
+    "y": 350,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "W_RCT",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C22859",
+    "designator": "R84",
+    "x": 550,
+    "y": 650,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "W_3V3A",
+      "2": "W_TCT"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C21122",
+    "designator": "C83",
+    "x": 550,
+    "y": 500,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "W_TCT",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C23138",
+    "designator": "R85",
+    "x": 750,
+    "y": 250,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "W_ACT_K",
+      "2": "ACTLED"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C23138",
+    "designator": "R86",
+    "x": 950,
+    "y": 250,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "W_LINK_K",
+      "2": "LINKLED"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C19330",
+    "designator": "FB1",
+    "x": 150,
+    "y": 200,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "_3V3",
+      "2": "W_3V3A"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C14663",
+    "designator": "C84",
+    "x": 350,
+    "y": 200,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "W_3V3A",
+      "2": "GND"
+    },
+    "noConnect": []
+  },
+  {
+    "page": "08_W5500网口",
+    "id": "C15849",
+    "designator": "C85",
+    "x": 550,
+    "y": 200,
+    "rotation": 0,
+    "mirror": false,
+    "nets": {
+      "1": "W_3V3A",
+      "2": "GND"
+    },
+    "noConnect": []
+  }
+]

@@ -1,0 +1,3 @@
+
+{"ok":true,"value":{"query":"path","total":1,"matches":[{"name":"SYS_FileSystem","comment":"系统 / 文件系统交互类","visibility":"public","matchedMethods":["openReadFilePathDialog","openReadFolderPathDialog","existsPathInFileSystem","getEdaPath","getDocumentsPath","getLibrariesPaths","getProjectsPaths"]}]},"logs":[],"durationMs":198}
+

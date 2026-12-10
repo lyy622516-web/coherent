@@ -1,0 +1,3 @@
+
+{"ok":true,"value":{"changed":[{"designator":"C9","mpn":"GRM1885C1H180JA01D","value":"18pF"},{"designator":"C14","mpn":"GRM1885C1H180JA01D","value":"18pF"},{"designator":"C5","mpn":"GQM1885C1H200GB01D","value":"20pF"},{"designator":"C7","mpn":"GQM1885C1H200GB01D","value":"20pF"}],"persist":{"ok":true,"value":{"waitedMs":1416,"pendingDocs":[]}}},"logs":[],"durationMs":7753}
+

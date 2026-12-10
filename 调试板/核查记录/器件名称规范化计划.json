@@ -1,0 +1,638 @@
+[
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "U4",
+    "before": "={Manufacturer Part}",
+    "after": "SN74LVC1G08DBVR"
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "C20",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "C21",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "R20",
+    "before": "={Value}",
+    "after": "10kΩ"
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "R21",
+    "before": "={Value}",
+    "after": "10kΩ"
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "Y1",
+    "before": "1N212000AB0AB",
+    "after": "12MHz"
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "C23",
+    "before": "={Value}",
+    "after": "20pF"
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "C24",
+    "before": "={Value}",
+    "after": "20pF"
+  },
+  {
+    "page": "01_UART与免选择合并",
+    "designator": "C22",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "U5",
+    "before": "CH334F_C5187527",
+    "after": "CH334F"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J2",
+    "before": "={Manufacturer Part}",
+    "after": "TYPE-C-31-M-12"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J3",
+    "before": "={Manufacturer Part}",
+    "after": "TYPE-C-31-M-12"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "J4",
+    "before": "={Manufacturer Part}",
+    "after": "TYPE-C-31-M-12"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "Y2",
+    "before": "1N212000AB0AB",
+    "after": "12MHz"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "R30",
+    "before": "={Value}",
+    "after": "5.1kΩ"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "R31",
+    "before": "={Value}",
+    "after": "5.1kΩ"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "C30",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "C31",
+    "before": "={Value}",
+    "after": "1uF"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "D1",
+    "before": "={Manufacturer Part}",
+    "after": "USBLC6-2SC6"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "D2",
+    "before": "={Manufacturer Part}",
+    "after": "USBLC6-2SC6"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "D3",
+    "before": "={Manufacturer Part}",
+    "after": "USBLC6-2SC6"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "C32",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "C33",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "02_USB_Hub与TypeC",
+    "designator": "C34",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "Y3",
+    "before": "={Value}",
+    "after": "32MHz"
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "C40",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "C41",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "C42",
+    "before": "={Value}",
+    "after": "2.2uF"
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "C43",
+    "before": "={Value}",
+    "after": "1uF"
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "J5",
+    "before": "={Manufacturer Part}",
+    "after": "HR911105A"
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "R40",
+    "before": "={Value}",
+    "after": "4.7kΩ"
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "R41",
+    "before": "={Value}",
+    "after": "10kΩ"
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "C44",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "S1",
+    "before": "={Manufacturer Part}",
+    "after": "TS-1187A-B-A-B"
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "S2",
+    "before": "={Manufacturer Part}",
+    "after": "TS-1187A-B-A-B"
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "R43",
+    "before": "={Value}",
+    "after": "470Ω"
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "R44",
+    "before": "={Value}",
+    "after": "470Ω"
+  },
+  {
+    "page": "03_CH9120与网口",
+    "designator": "C45",
+    "before": "={Value}",
+    "after": "1nF"
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "U1",
+    "before": "={Manufacturer Part}",
+    "after": "SY8120B1ABC"
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "U2",
+    "before": "={Manufacturer Part}",
+    "after": "SGM2036-3.3YN5G/TR"
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "J1",
+    "before": "={Manufacturer Part}",
+    "after": "DC-005C-20A"
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "C10",
+    "before": "={Value}",
+    "after": "1uF"
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "C11",
+    "before": "={Value}",
+    "after": "1uF"
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "C12",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "L1",
+    "before": "={Value}",
+    "after": "4.7uH"
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "R4",
+    "before": "={Value}",
+    "after": "22kΩ"
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "C3",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "C4",
+    "before": "={Value}",
+    "after": "4.7uF"
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "C6",
+    "before": "={Value}",
+    "after": "22uF"
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "C1",
+    "before": "={Value}",
+    "after": "22uF"
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "C2",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "04_12V电源",
+    "designator": "R1",
+    "before": "={Value}",
+    "after": "147kΩ"
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P1",
+    "before": "={Manufacturer Part}",
+    "after": "0.5TBQP-30P-1"
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P2",
+    "before": "={Manufacturer Part}",
+    "after": "HDGC1251WR-4P"
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "P3",
+    "before": "={Manufacturer Part}",
+    "after": "HDGC1251WR-4P"
+  },
+  {
+    "page": "05_30pin端机接口",
+    "designator": "H1",
+    "before": "={Manufacturer Part}",
+    "after": "X6511WV-12H-C60D30"
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "designator": "U7",
+    "before": "={Manufacturer Part}",
+    "after": "TPS54302DDCR"
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "designator": "L2",
+    "before": "={Value}",
+    "after": "10uH"
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "designator": "R60",
+    "before": "0603WAF1003T5E",
+    "after": "100kΩ"
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "designator": "R61",
+    "before": "={Value}",
+    "after": "13.3kΩ"
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "designator": "C61",
+    "before": "GRM1885C1H750JA01D",
+    "after": "75pF"
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "designator": "C60",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "designator": "C62",
+    "before": "={Value}",
+    "after": "22uF"
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "designator": "C63",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "designator": "C64",
+    "before": "={Value}",
+    "after": "22uF"
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "designator": "C65",
+    "before": "={Value}",
+    "after": "22uF"
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "designator": "U8",
+    "before": "={Manufacturer Part}",
+    "after": "TLV1117LV33DCYR"
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "designator": "C66",
+    "before": "={Value}",
+    "after": "1uF"
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "designator": "C67",
+    "before": "={Value}",
+    "after": "1uF"
+  },
+  {
+    "page": "06_USB5V与Hub电源",
+    "designator": "C68",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "U9",
+    "before": "={Manufacturer Part}",
+    "after": "TPS25821DSSR"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "C70",
+    "before": "={Value}",
+    "after": "150uF"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "C72",
+    "before": "={Value}",
+    "after": "22uF"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "C74",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "C76",
+    "before": "={Value}",
+    "after": "4.7uF"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "R70",
+    "before": "={Value}",
+    "after": "100kΩ"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "U10",
+    "before": "={Manufacturer Part}",
+    "after": "TPS25821DSSR"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "C71",
+    "before": "={Value}",
+    "after": "150uF"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "C73",
+    "before": "={Value}",
+    "after": "22uF"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "C75",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "C77",
+    "before": "={Value}",
+    "after": "4.7uF"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "R71",
+    "before": "={Value}",
+    "after": "100kΩ"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "U11",
+    "before": "={Manufacturer Part}",
+    "after": "SN74LVC1G04DBVR"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "C78",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "R72",
+    "before": "={Value}",
+    "after": "10kΩ"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "R75",
+    "before": "={Value}",
+    "after": "10kΩ"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "Q1",
+    "before": "={Manufacturer Part}",
+    "after": "2N7002-7-F"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "Q2",
+    "before": "={Manufacturer Part}",
+    "after": "2N7002-7-F"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "R73",
+    "before": "0603WAF1003T5E",
+    "after": "100kΩ"
+  },
+  {
+    "page": "07_TypeC下行供电",
+    "designator": "R74",
+    "before": "0603WAF1003T5E",
+    "after": "100kΩ"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "J6",
+    "before": "={Manufacturer Part}",
+    "after": "HR911105A"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "R80",
+    "before": "={Value}",
+    "after": "49.9Ω"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "R81",
+    "before": "={Value}",
+    "after": "49.9Ω"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "R82",
+    "before": "={Value}",
+    "after": "49.9Ω"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "R83",
+    "before": "={Value}",
+    "after": "49.9Ω"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "C80",
+    "before": "={Value}",
+    "after": "6.8nF"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "C81",
+    "before": "={Value}",
+    "after": "6.8nF"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "C82",
+    "before": "={Value}",
+    "after": "10nF"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "R84",
+    "before": "={Value}",
+    "after": "10Ω"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "C83",
+    "before": "={Value}",
+    "after": "22nF"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "R85",
+    "before": "={Value}",
+    "after": "330Ω"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "R86",
+    "before": "={Value}",
+    "after": "330Ω"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "FB1",
+    "before": "={Manufacturer Part}",
+    "after": "BLM18AG601SN1D"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "C84",
+    "before": "CC0603KRX7R9BB104",
+    "after": "100nF"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "C85",
+    "before": "={Value}",
+    "after": "1uF"
+  },
+  {
+    "page": "08_W5500网口",
+    "designator": "C86",
+    "before": "={Value}",
+    "after": "1nF"
+  }
+]

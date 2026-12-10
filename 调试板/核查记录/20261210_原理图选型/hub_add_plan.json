@@ -1,0 +1,266 @@
+[
+  {
+    "designator": "Q1",
+    "key": "2N7002",
+    "x": 200,
+    "y": 180,
+    "nets": {
+      "1": "PC_VBUS",
+      "2": "GND",
+      "3": "PC_ABSENT"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "R32",
+    "key": "0603WAF1003T5E",
+    "x": 100,
+    "y": 270,
+    "nets": {
+      "1": "PC_VBUS",
+      "2": "GND"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "R33",
+    "key": "0603WAF1002T5E",
+    "x": 200,
+    "y": 80,
+    "nets": {
+      "1": "HUB_3V3",
+      "2": "PC_ABSENT"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "Q2",
+    "key": "2N7002",
+    "x": 450,
+    "y": 180,
+    "nets": {
+      "1": "PC_ABSENT",
+      "2": "GND",
+      "3": "HUB_RESET_N"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "C35",
+    "key": "CC0603KRX7R9BB104",
+    "x": 450,
+    "y": 280,
+    "nets": {
+      "1": "HUB_RESET_N",
+      "2": "GND"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "U11",
+    "key": "SN74LVC1G02DBVR",
+    "x": 750,
+    "y": 180,
+    "nets": {
+      "1": "HUB_PWREN_N",
+      "2": "PC_ABSENT",
+      "3": "GND",
+      "4": "USB_PWR_ALLOW",
+      "5": "HUB_3V3"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "C36",
+    "key": "CC0603KRX7R9BB104",
+    "x": 750,
+    "y": 280,
+    "nets": {
+      "1": "HUB_3V3",
+      "2": "GND"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "R34",
+    "key": "0603WAF1002T5E",
+    "x": 750,
+    "y": 80,
+    "nets": {
+      "1": "HUB_3V3",
+      "2": "HUB_PWREN_N"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "Q3",
+    "key": "2N7002",
+    "x": 1050,
+    "y": 180,
+    "nets": {
+      "1": "USB_PWR_ALLOW",
+      "2": "GND",
+      "3": "USB_EN_N"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "R38",
+    "key": "0603WAF1002T5E",
+    "x": 1050,
+    "y": 80,
+    "nets": {
+      "1": "5V",
+      "2": "USB_EN_N"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "R39",
+    "key": "0603WAF1003T5E",
+    "x": 1050,
+    "y": 280,
+    "nets": {
+      "1": "USB_PWR_ALLOW",
+      "2": "GND"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "U9",
+    "key": "CH217K",
+    "x": 270,
+    "y": 440,
+    "nets": {
+      "1": "USB1_5V",
+      "2": "GND",
+      "3": "HUB_OC_N",
+      "4": "USB_EN_N",
+      "5": "USB1_ISET",
+      "6": "5V"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "C37",
+    "key": "CL10A106KP8NNNC",
+    "x": 100,
+    "y": 540,
+    "nets": {
+      "1": "5V",
+      "2": "GND"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "R36",
+    "key": "0603WAF6042T5E",
+    "x": 330,
+    "y": 540,
+    "nets": {
+      "1": "USB1_ISET",
+      "2": "GND"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "C39",
+    "key": "RVT1A221M0607",
+    "x": 550,
+    "y": 440,
+    "nets": {
+      "1": "USB1_5V",
+      "2": "GND"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "D3",
+    "key": "USBLC6-2SC6",
+    "x": 850,
+    "y": 440,
+    "nets": {
+      "1": "HUB_DN1_DP",
+      "2": "GND",
+      "3": "HUB_DN1_DM",
+      "4": "HUB_DN1_DM",
+      "5": "USB1_5V",
+      "6": "HUB_DN1_DP"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "R35",
+    "key": "0603WAF1002T5E",
+    "x": 1050,
+    "y": 540,
+    "nets": {
+      "1": "HUB_3V3",
+      "2": "HUB_OC_N"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "U10",
+    "key": "CH217K",
+    "x": 270,
+    "y": 730,
+    "nets": {
+      "1": "USB2_5V",
+      "2": "GND",
+      "3": "HUB_OC_N",
+      "4": "USB_EN_N",
+      "5": "USB2_ISET",
+      "6": "5V"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "C38",
+    "key": "CL10A106KP8NNNC",
+    "x": 100,
+    "y": 830,
+    "nets": {
+      "1": "5V",
+      "2": "GND"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "R37",
+    "key": "0603WAF6042T5E",
+    "x": 330,
+    "y": 830,
+    "nets": {
+      "1": "USB2_ISET",
+      "2": "GND"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "C46",
+    "key": "RVT1A221M0607",
+    "x": 550,
+    "y": 730,
+    "nets": {
+      "1": "USB2_5V",
+      "2": "GND"
+    },
+    "rotation": 0
+  },
+  {
+    "designator": "D4",
+    "key": "USBLC6-2SC6",
+    "x": 850,
+    "y": 730,
+    "nets": {
+      "1": "HUB_DN2_DP",
+      "2": "GND",
+      "3": "HUB_DN2_DM",
+      "4": "HUB_DN2_DM",
+      "5": "USB2_5V",
+      "6": "HUB_DN2_DP"
+    },
+    "rotation": 0
+  }
+]

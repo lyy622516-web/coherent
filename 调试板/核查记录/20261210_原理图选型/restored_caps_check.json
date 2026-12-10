@@ -1,0 +1,3 @@
+
+{"ok":false,"error":{"code":"EXECUTION_ERROR","message":"{\"ok\":false,\"error\":{\"code\":\"PRIMITIVE_NOT_FOUND\",\"message\":\"未找到位号对应的器件: C2\"}}","cause":{"name":"Error"}}}
+

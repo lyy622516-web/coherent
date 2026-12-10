@@ -1,0 +1,3 @@
+
+{"ok":true,"value":{"errors":[{"line":"{\"type\":\"ATTR\",\"ticket\":926,\"id\":\"4c535d519910347c\"}||{\"x\":null,\"y\":null,\"rotation\":null,\"color\":null,\"fontFamily\":null,\"fontSize\":null,\"fontWeight\":null,\"italic\":null,\"underline\":null,\"align\":null,\"value\":\"DNP\",\"keyVisible\":null,\"valueVisible\":null,\"key\":\"Assembly\",\"fillColor\":null,\"parentId\":\"dfbe1d8c276c388b\",\"zIndex\":33,\"locked\":false}","end":"le\":null,\"key\":\"Assembly\",\"fillColor\":null,\"parentId\":\"dfbe1d8c276c388b\",\"zIndex\":33,\"locked\":false}","error":"SyntaxError: Expected ',' or '}' after property value in JSON at position 286 (line 1 column 287)"}]},"logs":[],"durationMs":14}
+

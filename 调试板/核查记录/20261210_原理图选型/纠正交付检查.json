@@ -1,0 +1,18 @@
+{
+  "parts": 104,
+  "pages": 7,
+  "groups": {
+    "0603": 65,
+    "0805": 2,
+    "1812": 2,
+    "0402": 3,
+    "1210": 3
+  },
+  "each_size_single_footprint": true,
+  "new_usb_features_removed": true,
+  "usb_outputs": "direct 5V",
+  "pcb_updated": false,
+  "erc": {
+    "warn": 20
+  }
+}

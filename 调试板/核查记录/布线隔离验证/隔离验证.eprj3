@@ -1,0 +1,159 @@
+{
+  "name": "调试板",
+  "owner_uuid": "",
+  "creator_uuid": "",
+  "created_at": "2026-12-08 00:00:00",
+  "updated_at": "2026-12-08 22:57:12",
+  "modifier_uuid": "",
+  "content": "",
+  "archive": false,
+  "cbb_project": 0,
+  "thumb": "",
+  "ticket": 1,
+  "g_ticket": 1,
+  "boards": [],
+  "block_symbol_attrs_groups": {},
+  "default_sheet": "f019b79a8b0455e2",
+  "branch_uuid": "",
+  "pcb_count": 0,
+  "format": "folder",
+  "profile": {
+    "boards": {
+      "6b82905bb546a0ad": {
+        "uuid": "6b82905bb546a0ad",
+        "title": "Board1",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "6a746ad9e47c29de": {
+        "uuid": "6a746ad9e47c29de",
+        "name": "Schematic1",
+        "board": "6b82905bb546a0ad",
+        "source": "",
+        "version": "1796741793139",
+        "updateTime": 1796741793139
+      }
+    },
+    "sheets": {
+      "25df067513e34734": {
+        "uuid": "25df067513e34734",
+        "title": "01_UART与免选择合并",
+        "schematic_uuid": "6a746ad9e47c29de",
+        "zIndex": 1,
+        "source": "",
+        "version": "1796738255594",
+        "updateTime": 1796738255594
+      },
+      "8fda2870dd6500a4": {
+        "uuid": "8fda2870dd6500a4",
+        "title": "02_USB_Hub与TypeC",
+        "schematic_uuid": "6a746ad9e47c29de",
+        "zIndex": 2,
+        "source": "",
+        "version": "1796739429689",
+        "updateTime": 1796739429689
+      },
+      "c0c330cfad6aae74": {
+        "uuid": "c0c330cfad6aae74",
+        "title": "03_CH9120与网口",
+        "schematic_uuid": "6a746ad9e47c29de",
+        "zIndex": 3,
+        "source": "",
+        "version": "1796741793139",
+        "updateTime": 1796741793139
+      },
+      "44b6fd6a79ad6b51": {
+        "uuid": "44b6fd6a79ad6b51",
+        "title": "04_12V电源",
+        "schematic_uuid": "6a746ad9e47c29de",
+        "zIndex": 4,
+        "source": "",
+        "version": "1796739431075",
+        "updateTime": 1796739431075
+      },
+      "8c4b32c35dd776aa": {
+        "uuid": "8c4b32c35dd776aa",
+        "title": "05_30pin端机接口",
+        "schematic_uuid": "6a746ad9e47c29de",
+        "zIndex": 5,
+        "source": "",
+        "version": "1796738783086",
+        "updateTime": 1796738783086
+      },
+      "20a33710b0753241": {
+        "uuid": "20a33710b0753241",
+        "title": "06_USB5V与Hub电源",
+        "schematic_uuid": "6a746ad9e47c29de",
+        "zIndex": 6,
+        "source": "",
+        "version": "1796739431741",
+        "updateTime": 1796739431741
+      },
+      "3b51bb882a140cf4": {
+        "uuid": "3b51bb882a140cf4",
+        "title": "07_TypeC下行供电",
+        "schematic_uuid": "6a746ad9e47c29de",
+        "zIndex": 7,
+        "source": "",
+        "version": "1796739432407",
+        "updateTime": 1796739432407
+      },
+      "e40bf829c0405670": {
+        "uuid": "e40bf829c0405670",
+        "title": "08_W5500网口",
+        "schematic_uuid": "6a746ad9e47c29de",
+        "zIndex": 8,
+        "source": "",
+        "version": "1796739433106",
+        "updateTime": 1796739433106
+      }
+    },
+    "pcbs": {
+      "80e19a692044eaaa": {
+        "uuid": "80e19a692044eaaa",
+        "title": "PCB1",
+        "board": "6b82905bb546a0ad",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1796745122242",
+        "updateTime": 1796745122242
+      }
+    },
+    "panels": {
+      "d673fa13b16c3b0d": {
+        "uuid": "d673fa13b16c3b0d",
+        "title": "Panel1",
+        "zIndex": null
+      }
+    },
+    "blockSymbols": {},
+    "owner": {
+      "uuid": ""
+    },
+    "simSchematics": {},
+    "simulations": {}
+  },
+  "config": {
+    "defaultSheet": "f019b79a8b0455e2",
+    "settings": {
+      "UNIVERSAL": {
+        "dataType": "UNIVERSAL",
+        "data": {
+          "allowLibRename": true,
+          "defaultNetName": true,
+          "wireMultipleNet": true,
+          "netFlagCrossLayerConnection": true,
+          "netLabelCrossPageConnection": true,
+          "busGenerateNetClass": true,
+          "relevanceDisplayRow": "SINGLE",
+          "relevanceBelongSchPage": "NAME",
+          "relevanceLocation": "ZONE",
+          "multipartCrossLayer": true,
+          "nonElectronicAddIntoBom": false,
+          "nonElectronicUpdatePcb": false
+        }
+      }
+    }
+  }
+}

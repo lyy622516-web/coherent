@@ -1,0 +1,3 @@
+
+{"ok":true,"value":{"connected":[{"pin":"1","net":"HUB_OC_N"},{"pin":"18","net":"HUB_3V3"},{"pin":"24","net":"HUB_PWREN_N"}],"C8":"1uF","persist":{"ok":true,"value":{"waitedMs":575,"pendingDocs":[]}},"consistent":{"ok":true,"timeout":false,"startTime":1796897148778,"endTime":1796897149061}},"logs":[],"durationMs":970}
+

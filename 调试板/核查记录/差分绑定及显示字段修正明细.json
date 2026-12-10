@@ -1,0 +1,15 @@
+[
+  "[\"PRIMITIVE\",\"DRC\",0]",
+  "[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]",
+  "[\"PRIMITIVE\",\"BOARDSHAPE\",0]",
+  "[\"PRIMITIVE\",\"PARTITION\",0]",
+  "USB_UP",
+  "USB1",
+  "USB2",
+  "USB_UART",
+  "ETH_CH_TX",
+  "ETH_CH_RX",
+  "ETH_W_TX",
+  "ETH_W_RX_RAW",
+  "ETH_W_RX_AC"
+]

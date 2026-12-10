@@ -1,0 +1,3 @@
+
+{"ok":true,"value":{"success":false,"results":[{"id":"6808a5ce54686c3f","pin":"14","name":"SLP#","actual":"NC","matched":false},{"id":"5b730954ac3e2d81","pin":"27","name":"RESET","actual":"RSET","matched":false},{"id":"5b730954ac3e2d81","pin":"28","name":"TCPCS","actual":"TXPCS","matched":false},{"id":"6550c26749b0d4ef","pin":"4","name":"BP","actual":"BP/FB","matched":false}]},"logs":[],"durationMs":33}
+

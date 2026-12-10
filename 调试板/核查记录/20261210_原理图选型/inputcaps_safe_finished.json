@@ -1,0 +1,3 @@
+
+{"ok":true,"value":{"changed":[{"retained":"C2","value":"100nF","added":"C47","mpn":"CC0603KRX5R8BB475"},{"retained":"C18","value":"100nF","added":"C48","mpn":"CC0603KRX5R8BB475"},{"designator":"R11","mpn":"0603WAF1502T5E"},{"designator":"R12","mpn":"0603WAF1103T5E"}],"persist":{"ok":true,"value":{"waitedMs":1233,"pendingDocs":[]}},"consistent":{"ok":true,"timeout":false,"startTime":1796897513726,"endTime":1796897514126}},"logs":[],"durationMs":1791}
+
