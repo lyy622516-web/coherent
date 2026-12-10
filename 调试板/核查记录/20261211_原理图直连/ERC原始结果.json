@@ -1,0 +1,88 @@
+[
+  {
+    "type": "warn",
+    "rule": "ATTRMATCHCODE",
+    "primitives": [
+      {
+        "primitiveId": "d012ee7c970f97eb",
+        "sheet": "8fda2870dd6500a4",
+        "name": "C30($1I9)"
+      },
+      {
+        "primitiveId": "84c303d9809c027b",
+        "sheet": "8fda2870dd6500a4",
+        "name": "C31($1I10)"
+      },
+      {
+        "primitiveId": "e1374a2eee3ebce2",
+        "sheet": "8fda2870dd6500a4",
+        "name": "C32($1I14)"
+      },
+      {
+        "primitiveId": "15d7e6e4526a6e9a",
+        "sheet": "8fda2870dd6500a4",
+        "name": "C8($1I55)"
+      },
+      {
+        "primitiveId": "d063ce9d5d6b16c2",
+        "sheet": "c0c330cfad6aae74",
+        "name": "C40($2I4)"
+      },
+      {
+        "primitiveId": "db689420679b58d2",
+        "sheet": "c0c330cfad6aae74",
+        "name": "C41($2I5)"
+      },
+      {
+        "primitiveId": "dd3f85bf1df4aaec",
+        "sheet": "c0c330cfad6aae74",
+        "name": "C43($2I6)"
+      },
+      {
+        "primitiveId": "75d4a5ca6bf9be67",
+        "sheet": "c0c330cfad6aae74",
+        "name": "C44($2I10)"
+      },
+      {
+        "primitiveId": "a4f0c944ab3cf9ef",
+        "sheet": "c0c330cfad6aae74",
+        "name": "C9($2I19)"
+      },
+      {
+        "primitiveId": "82d87f6bd6781389",
+        "sheet": "c0c330cfad6aae74",
+        "name": "C14($2I20)"
+      },
+      {
+        "primitiveId": "ceda8b8cb4f3c857",
+        "sheet": "44b6fd6a79ad6b51",
+        "name": "C10($3I4)"
+      },
+      {
+        "primitiveId": "7e458a993d81ec8e",
+        "sheet": "44b6fd6a79ad6b51",
+        "name": "C3($3I7)"
+      },
+      {
+        "primitiveId": "2593af5aac582852",
+        "sheet": "44b6fd6a79ad6b51",
+        "name": "C11($3I18)"
+      },
+      {
+        "primitiveId": "ee8fd0ab6d08d2cd",
+        "sheet": "20a33710b0753241",
+        "name": "C17($5I19)"
+      },
+      {
+        "primitiveId": "d652da4ec69fcec4",
+        "sheet": "20a33710b0753241",
+        "name": "C25($5I27)"
+      },
+      {
+        "primitiveId": "cc12b270c19885b9",
+        "sheet": "20a33710b0753241",
+        "name": "C27($5I28)"
+      }
+    ]
+  }
+]

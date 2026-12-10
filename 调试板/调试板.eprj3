@@ -31,19 +31,19 @@
         "name": "Schematic1",
         "board": "6b82905bb546a0ad",
         "source": "",
-        "version": "1796903183135",
-        "updateTime": 1796903183135
+        "version": "1796921788140",
+        "updateTime": 1796921788140
       }
     },
     "sheets": {
       "25df067513e34734": {
         "uuid": "25df067513e34734",
-        "title": "01_UART与免选择合并",
+        "title": "01_UART跳帽选择",
         "schematic_uuid": "6a746ad9e47c29de",
         "zIndex": 1,
         "source": "",
-        "version": "1796902593580",
-        "updateTime": 1796902593580
+        "version": "1796921785389",
+        "updateTime": 1796921785389
       },
       "8fda2870dd6500a4": {
         "uuid": "8fda2870dd6500a4",
@@ -51,8 +51,8 @@
         "schematic_uuid": "6a746ad9e47c29de",
         "zIndex": 2,
         "source": "",
-        "version": "1796902600565",
-        "updateTime": 1796902600565
+        "version": "1796921785968",
+        "updateTime": 1796921785968
       },
       "c0c330cfad6aae74": {
         "uuid": "c0c330cfad6aae74",
@@ -60,8 +60,8 @@
         "schematic_uuid": "6a746ad9e47c29de",
         "zIndex": 3,
         "source": "",
-        "version": "1796902607788",
-        "updateTime": 1796902607788
+        "version": "1796921786500",
+        "updateTime": 1796921786500
       },
       "44b6fd6a79ad6b51": {
         "uuid": "44b6fd6a79ad6b51",
@@ -69,8 +69,8 @@
         "schematic_uuid": "6a746ad9e47c29de",
         "zIndex": 4,
         "source": "",
-        "version": "1796902615529",
-        "updateTime": 1796902615529
+        "version": "1796921787099",
+        "updateTime": 1796921787099
       },
       "8c4b32c35dd776aa": {
         "uuid": "8c4b32c35dd776aa",
@@ -78,8 +78,8 @@
         "schematic_uuid": "6a746ad9e47c29de",
         "zIndex": 5,
         "source": "",
-        "version": "1796902621721",
-        "updateTime": 1796902621721
+        "version": "1796921241070",
+        "updateTime": 1796921241070
       },
       "20a33710b0753241": {
         "uuid": "20a33710b0753241",
@@ -87,8 +87,8 @@
         "schematic_uuid": "6a746ad9e47c29de",
         "zIndex": 6,
         "source": "",
-        "version": "1796903183135",
-        "updateTime": 1796903183135
+        "version": "1796921787650",
+        "updateTime": 1796921787650
       },
       "e40bf829c0405670": {
         "uuid": "e40bf829c0405670",
@@ -96,8 +96,8 @@
         "schematic_uuid": "6a746ad9e47c29de",
         "zIndex": 8,
         "source": "",
-        "version": "1796902634601",
-        "updateTime": 1796902634601
+        "version": "1796921788140",
+        "updateTime": 1796921788140
       }
     },
     "pcbs": {},

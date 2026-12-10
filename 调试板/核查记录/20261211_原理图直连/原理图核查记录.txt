@@ -1,0 +1,38 @@
+﻿调试板原理图核查记录    2026-12-11
+嘉立创EDA专业版 4.1.93  |  Schematic1  |  7 页  |  12 V / 1 A
+本次仅修改原理图。主文件与同级 sch、panel 目录需保持在一起。未进行 PCB 布局、布线、打样或硬件测试。
+
+一、连线与装配
+01 / 03  JP1 使用 BOOMELE C49257 裸排针，库焊盘中心距 100 mil（2.54 mm）。默认将一只 C100114 短路帽装在 1–2，断电后可换到 2–3。C722693 的库焊盘间距约 2.50 mm，已按确认替换。
+  U3.3 → R20 → JP1.1，U6.7 → R3 → JP1.3。JP1.2 接 PF1_RX0（P1.30、H1.2），R32 为 10 kΩ 上拉。两端输出未直接并联。PF0_TX0 经 R21 和 R2 分别送 U3.4、U6.6。
+  U3.9 直连 Y1.1 与 C23.1，U3.10 直连 Y1.3 与 C24.1。Y1.2、Y1.4、两颗 20 pF 的另一端接地。12 MHz 起振及频差待测。
+02 / 04 / 06  USB_5V、3V3、HUB_3V3、CH_VCC 和 PC_VBUS 分网。U5.16 原为只有一个引脚的 HUB_RESET_N 短线，依据 CH334 手册的默认模式改为 NC，未外加强拉高。未增加 PC 控制的下行电源开关。
+03 / 08  J5、J6 的 8 脚接 GND，9、12 脚接 3V3。J5.10、11 通过 R43、R44 分别接 CH_LINK、CH_ACT。J6.10、11 通过 R85、R86 分别接 ACTLED、LINKLED。
+  J5 外壳 CHASSIS_C 经 C45 接地。J6 外壳 CHASSIS_W 经 C86 与 R13 并联接地，外壳与指示灯分网。未将 PGND 直接改名后整体并入 3V3。
+05 / 08  U8.1、2、3、5 与 P1.17–20、H1.3–6 依次连接 SPI_CS、SPI_MOSI、SPI_MISO、SPI_CLK。U8 保留，默认不装，不列入采购 BOM。若选焊该模块，应先确认端机侧 W5500 不会同时响应同一片选。
+
+二、输入保护与电源预算
+  J1.1 → F1（宏嘉诚 C46641162，1.5 A 保持 / 3 A 动作，33 V）→ 12V_FUSED → U9.4。C49 为 10 µF / 50 V，C50 为 100 nF。U9.5 输出 DC_IN，直接连接 D2 阴极、C1、C4，跨模块供给 U1、U4 和 P1.4–7。C47、C48 各 4.7 µF / 25 V，分别与 C2、C18 并联。
+  SGM2531AXPS8G/TR 的 1、9 脚接地，6 脚 nFLT 留空。R14 / R15 为 62 kΩ / 10 kΩ，典型启动电压约 10.01 V。R16 / R17 为 88.7 kΩ / 10 kΩ，典型过压切断为 1.39 × (1 + 88.7 / 10) ≈ 13.72 V。
+  仅计芯片上升阈值 1.35–1.43 V、R16 ±1%、R17 ±0.1%，过压切断约为 13.19–14.25 V。未计偏置电流及温漂。R18 为 95.3 kΩ，典型限流 1 A。C51 为 1.2 nF 软启动电容。
+  12 V 下整板连续输入预算 10.8 W，对应 0.90 A，包含端机及 USB 负载。实际可用负载需测启动浪涌、限流、温升及供电压降。TVS 设在受保护输出端，SMBJ13A 额定脉冲钳位为 21.5 V，超过 SY8120 标称工作上限 18 V。不能据此认定后级已通过瞬态保护验证。U9 输入端也须核对插拔尖峰及耐压。
+
+三、复核结果
+  保存关闭后重新打开工程，导出原生 PDF、BOM 和网表。逐页查看器件直连、标号、交点及说明文字。电气导线均为正交线段。
+  按原工程网表和本次预期接线建立端点集合。共 115 个器件、431 个引脚、86 个非空网络。匿名网络按端点集合比对，具名网络同时比对名称，差异 0。所有空网引脚均已标记 NC。
+  原理图 ERC 为 0 错误、1 组 ATTRMATCHCODE 警告，涉及其余 16 颗电容。无悬空导线、浮空引脚、网络重名或电源标号冲突提示。未关闭检查规则。
+  在确认的 38 颗中仅修正本次电路的 22 颗，位号为 C2、C4、C12、C13、C15、C16、C18、C20、C21、C22、C23、C24、C26、C33、C34、C42、C80、C81、C82、C83、C84、C85。另将 C47 按原料号 C326580 恢复为 C0603。未改动其他模块的 16 颗，位号为 C3、C8、C9、C10、C11、C14、C17、C25、C27、C30、C31、C32、C40、C41、C43、C44。其 R0402 / R0603 封装尚须在转 PCB 前核对。
+  原生 BOM 含 114 个装板器件，采购 CSV 另计 C100114 一只。U8 默认不焊。核查记录目录中含逐引脚对照、ERC 原始输出、原生 BOM、各页核查截图及修改前工程压缩包。
+
+四、核查依据
+  本机原工程、嘉立创EDA器件库及用户确认的选型。绘制时参考 easyeda-agent 的原理图布局规范，使用本机 easyeda-api 与客户端内置接口。
+  https://github.com/zhoushoujianwork/easyeda-agent/blob/main/.agents/skills/easyeda-agent/references/schematic-layout-conventions.md
+  SGM2531 / SGM2531A 数据手册，订购型号见第 2 页，阈值与限流见第 4 页
+  https://datasheet.lcsc.com/datasheet/pdf/dffad505e5ad11c5d131292c3789c2d6.pdf?productCode=C5153391
+  HR911105A 第 1 页电路和接地说明
+  https://datasheet.lcsc.com/datasheet/pdf/0ad5e0c00dfc47fb8e582f15f877f290.pdf?productCode=C12074
+  CH334 / CH335 复位和充电模式
+  https://atta.szlcsc.com/upload/public/pdf/source/20240313/0A90B4344DBFB1B295B73A4884A13F29.pdf#page=10
+  C722693 间距与 C100114 跳帽
+  https://item.szlcsc.com/766900.html
+  https://www.lcsc.com/product-detail/Shunts-Jumpers_BOOMELE-Boom-Precision-Elec-C100114_C100114.html
