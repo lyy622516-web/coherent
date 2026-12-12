@@ -1,5 +1,5 @@
 {"type":"DOCHEAD","ticket":47144}||{"docType":"SYMBOL","client":"3c8eb17e5a49e4be","uuid":"0262afe77f34d4f6","updateTime":1796921788140,"version":"1796895431678","editVersion":"4.1.128","user":{"uuid":"0819f05c4eef4c71ace90d822a990e87","nickname":"LCSC","username":"LCSC","avatar":""}}|
-{"type":"META","ticket":26538,"id":"META"}||{"title":"GND","tags":[],"docType":18,"source":"412ca47752bc0af4|b6fe612a5828b5bf391cda3cc25b6568c2c8d7947264fb144d5799356da5f3ea"}|
+{"type":"META","ticket":26538,"id":"META"}||{"title":"GND","tags":[],"docType":18,"source":"412ca47752bc0af4|b6fe612a5828b5bf391cda3cc25b6568c2c8d7947264fb144d5799356da5f3ea","description":""}|
 {"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0,"yAxisDirection":"up"}|
 {"type":"PART","ticket":2,"id":"1"}||{"title":"1"}|
 {"type":"ATTR","ticket":3,"id":"ie1"}||{"partId":"1","groupId":"","locked":false,"zIndex":1,"parentId":"ie0","key":"Pin Name","value":"1","keyVisible":false,"valueVisible":false,"x":null,"y":null,"rotation":0,"color":null,"fillColor":null,"fontFamily":null,"fontSize":6.75,"strikeout":false,"underline":false,"italic":false,"fontWeight":false,"align":"LEFT_BOTTOM","yAxisDirection":"up"}|
@@ -190,7 +190,7 @@
 {"type":"POLY","ticket":18,"id":"e13"}||{"partId":"BLM18AG601SN1D.1","groupId":"","locked":false,"zIndex":13,"points":[{"x":0.07103,"y":0.06012},{"x":0.25973,"y":1.70577},{"x":0.25973,"y":1.70577},{"x":1.11776,"y":3.11216},{"x":1.11776,"y":3.11216},{"x":2.46143,"y":4.03876},{"x":2.46143,"y":4.03876},{"x":4.05,"y":4.35951},{"x":4.05,"y":4.35951},{"x":5.63857,"y":4.03876},{"x":5.63857,"y":4.03876},{"x":6.98224,"y":3.11216},{"x":6.98224,"y":3.11216},{"x":7.84027,"y":1.70577},{"x":7.84027,"y":1.70577},{"x":8.02897,"y":0.06012}],"closed":false,"strokeColor":null,"strokeStyle":null,"fillColor":null,"strokeWidth":null,"fillStyle":null,"startShape":null,"endShape":null,"yAxisDirection":"up"}|
 {"type":"POLY","ticket":19,"id":"e14"}||{"partId":"BLM18AG601SN1D.1","groupId":"","locked":false,"zIndex":14,"points":[{"x":8.70075,"y":0.06154},{"x":8.91023,"y":1.69137},{"x":8.91023,"y":1.69137},{"x":9.77511,"y":3.07786},{"x":9.77511,"y":3.07786},{"x":11.11364,"y":3.98868},{"x":11.11364,"y":3.98868},{"x":12.69046,"y":4.30239},{"x":12.69046,"y":4.30239},{"x":14.26655,"y":3.98479},{"x":14.26655,"y":3.98479},{"x":15.60285,"y":3.07054},{"x":15.60285,"y":3.07054},{"x":16.46412,"y":1.6817},{"x":16.46412,"y":1.6817},{"x":16.6692,"y":0.05129}],"closed":false,"strokeColor":null,"strokeStyle":null,"fillColor":null,"strokeWidth":null,"fillStyle":null,"startShape":null,"endShape":null,"yAxisDirection":"up"}|
 {"type":"DOCHEAD","ticket":47144}||{"docType":"SYMBOL","client":"3c8eb17e5a49e4be","uuid":"df8130c35fcfd097","updateTime":1796921788140,"version":"1796895431678","editVersion":"4.1.128","user":{"uuid":"0819f05c4eef4c71ace90d822a990e87","nickname":"LCSC","username":"LCSC","avatar":""}}|
-{"type":"META","ticket":26537,"id":"META"}||{"title":"网口转SPI_W5500","tags":[],"docType":2,"source":"aa1a01f64e6e46dd|b6fe612a5828b5bf391cda3cc25b6568c2c8d7947264fb144d5799356da5f3ea"}|
+{"type":"META","ticket":26537,"id":"META"}||{"title":"网口转SPI_W5500","tags":[],"docType":2,"source":"aa1a01f64e6e46dd|b6fe612a5828b5bf391cda3cc25b6568c2c8d7947264fb144d5799356da5f3ea","description":""}|
 {"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0,"yAxisDirection":"up"}|
 {"type":"PART","ticket":2,"id":"1"}||{"title":"1"}|
 {"type":"RECT","ticket":3,"id":"ie0"}||{"partId":"1","groupId":"","locked":false,"zIndex":0,"dotX1":-20,"dotY1":20,"dotX2":70,"dotY2":-50,"radiusX":0,"radiusY":0,"rotation":0,"strokeColor":null,"strokeWidth":1,"strokeStyle":"SOLID","fillColor":null,"fillStyle":"NONE","yAxisDirection":"up"}|
@@ -564,11 +564,6 @@
 {"type":"META","ticket":6,"id":"META"}||{"title":"Drawing-Symbol_A4","description":"","tags":["特殊器件"],"docType":20,"source":"dae013dc9fb24993ad62a51f9f80d9cd|0819f05c4eef4c71ace90d822a990e87"}|
 {"type":"TABLE","ticket":58,"id":"e728"}||{"startX":459.99999999999955,"startY":190,"rotation":0,"rowSizes":[20,20,20,20,20,20,20,40],"colSizes":[101.35880855861001,114.02865962843634,50.67940427930512,50.67940427930512,91.84714864833995,101.35880855861001,190.0477660473939],"rowLocked":[0,0,0,0,0,0,0,0],"colLocked":[0,0,0,0,0,0,0],"tableCell":[{"id":"e729","zIndex":16,"lineHeight":1,"value":"原理图","rowIndex":0,"rowSpan":2,"columnIndex":0,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e730","zIndex":17,"lineHeight":1,"value":"={@Schematic Name}","rowIndex":0,"rowSpan":2,"columnIndex":1,"colSpan":4,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":"CENTER","vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":20,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e731","zIndex":18,"lineHeight":1,"value":"","rowIndex":0,"rowSpan":1,"columnIndex":2,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e732","zIndex":19,"lineHeight":1,"value":"","rowIndex":0,"rowSpan":1,"columnIndex":3,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e733","zIndex":20,"lineHeight":1,"value":"","rowIndex":0,"rowSpan":1,"columnIndex":4,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e734","zIndex":21,"lineHeight":1,"value":"创建日期","rowIndex":0,"rowSpan":1,"columnIndex":5,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e735","zIndex":22,"lineHeight":1,"value":"={@Create Date}","rowIndex":0,"rowSpan":1,"columnIndex":6,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e736","zIndex":23,"lineHeight":1,"value":"","rowIndex":1,"rowSpan":1,"columnIndex":0,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e737","zIndex":24,"lineHeight":1,"value":"","rowIndex":1,"rowSpan":1,"columnIndex":1,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e738","zIndex":25,"lineHeight":1,"value":"","rowIndex":1,"rowSpan":1,"columnIndex":2,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e739","zIndex":26,"lineHeight":1,"value":"","rowIndex":1,"rowSpan":1,"columnIndex":3,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e740","zIndex":27,"lineHeight":1,"value":"","rowIndex":1,"rowSpan":1,"columnIndex":4,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e741","zIndex":28,"lineHeight":1,"value":"更新日期","rowIndex":1,"rowSpan":1,"columnIndex":5,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e742","zIndex":29,"lineHeight":1,"value":"={@Update Date}","rowIndex":1,"rowSpan":1,"columnIndex":6,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"1b71ba32c6bc37ee","zIndex":72,"lineHeight":1,"value":"板子","rowIndex":2,"rowSpan":1,"columnIndex":0,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"0e9a09eafe161521","zIndex":73,"lineHeight":1,"value":"={@Board Name}","rowIndex":2,"rowSpan":1,"columnIndex":1,"colSpan":4,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":"CENTER","vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":20,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"cb8f507c1ef949a7","zIndex":74,"lineHeight":1,"value":"","rowIndex":2,"rowSpan":1,"columnIndex":2,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"4ee821c49bf20e9d","zIndex":75,"lineHeight":1,"value":"","rowIndex":2,"rowSpan":1,"columnIndex":3,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"fd3626f93f633e5f","zIndex":76,"lineHeight":1,"value":"","rowIndex":2,"rowSpan":1,"columnIndex":4,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"b1758d8b7bb0a22a","zIndex":77,"lineHeight":1,"value":"图页","rowIndex":2,"rowSpan":1,"columnIndex":5,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"544b01c847a5c430","zIndex":78,"lineHeight":1,"value":"={@Page Name}","rowIndex":2,"rowSpan":1,"columnIndex":6,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e750","zIndex":37,"lineHeight":1,"value":"绘制","rowIndex":3,"rowSpan":1,"columnIndex":0,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e751","zIndex":38,"lineHeight":1,"value":"={Drawed}","rowIndex":3,"rowSpan":1,"columnIndex":1,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e752","zIndex":39,"lineHeight":1,"value":"={@Project Name}","rowIndex":3,"rowSpan":3,"columnIndex":2,"colSpan":5,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":"CENTER","vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":20,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e753","zIndex":40,"lineHeight":1,"value":"","rowIndex":3,"rowSpan":1,"columnIndex":3,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e754","zIndex":41,"lineHeight":1,"value":"","rowIndex":3,"rowSpan":1,"columnIndex":4,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e755","zIndex":42,"lineHeight":1,"value":"","rowIndex":3,"rowSpan":1,"columnIndex":5,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e756","zIndex":43,"lineHeight":1,"value":"","rowIndex":3,"rowSpan":1,"columnIndex":6,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e757","zIndex":44,"lineHeight":1,"value":"审阅","rowIndex":4,"rowSpan":1,"columnIndex":0,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e758","zIndex":45,"lineHeight":1,"value":"={Reviewed}","rowIndex":4,"rowSpan":1,"columnIndex":1,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e759","zIndex":46,"lineHeight":1,"value":"","rowIndex":4,"rowSpan":1,"columnIndex":2,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e760","zIndex":47,"lineHeight":1,"value":"","rowIndex":4,"rowSpan":1,"columnIndex":3,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e761","zIndex":48,"lineHeight":1,"value":"","rowIndex":4,"rowSpan":1,"columnIndex":4,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e762","zIndex":49,"lineHeight":1,"value":"","rowIndex":4,"rowSpan":1,"columnIndex":5,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e763","zIndex":50,"lineHeight":1,"value":"","rowIndex":4,"rowSpan":1,"columnIndex":6,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"349ac8cfd71792fe","zIndex":86,"lineHeight":1,"value":"","rowIndex":5,"rowSpan":1,"columnIndex":0,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"cdba7a5cf574c2b1","zIndex":87,"lineHeight":1,"value":"","rowIndex":5,"rowSpan":1,"columnIndex":1,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"c54550f1dc147a7e","zIndex":88,"lineHeight":null,"value":"","rowIndex":5,"rowSpan":1,"columnIndex":2,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"a4c7d734ac2a956e","zIndex":89,"lineHeight":null,"value":"","rowIndex":5,"rowSpan":1,"columnIndex":3,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"2f418a5c8fe3ccdf","zIndex":93,"lineHeight":null,"value":"","rowIndex":5,"rowSpan":1,"columnIndex":4,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"c7100d7e1a247ed4","zIndex":94,"lineHeight":1,"value":"","rowIndex":5,"rowSpan":1,"columnIndex":5,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"4a444c4b6190e0e2","zIndex":95,"lineHeight":1,"value":"","rowIndex":5,"rowSpan":1,"columnIndex":6,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e771","zIndex":58,"lineHeight":1,"value":"","rowIndex":6,"rowSpan":1,"columnIndex":0,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e772","zIndex":59,"lineHeight":1,"value":"","rowIndex":6,"rowSpan":1,"columnIndex":1,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e773","zIndex":60,"lineHeight":1,"value":"版本","rowIndex":6,"rowSpan":1,"columnIndex":2,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":"CENTER","vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e774","zIndex":61,"lineHeight":1,"value":"尺寸","rowIndex":6,"rowSpan":1,"columnIndex":3,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":"CENTER","vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e775","zIndex":62,"lineHeight":1,"value":"=页    {@Page No}    共    {@Page Count}","rowIndex":6,"rowSpan":1,"columnIndex":4,"colSpan":3,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":"CENTER","vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e776","zIndex":63,"lineHeight":1,"value":"","rowIndex":6,"rowSpan":1,"columnIndex":5,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e777","zIndex":64,"lineHeight":1,"value":"","rowIndex":6,"rowSpan":1,"columnIndex":6,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e778","zIndex":65,"lineHeight":1,"value":"","rowIndex":7,"rowSpan":1,"columnIndex":0,"colSpan":2,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e779","zIndex":66,"lineHeight":1,"value":"","rowIndex":7,"rowSpan":1,"columnIndex":1,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e780","zIndex":67,"lineHeight":1,"value":"={Version}","rowIndex":7,"rowSpan":1,"columnIndex":2,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":"CENTER","vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e781","zIndex":68,"lineHeight":1,"value":"={Page Size}","rowIndex":7,"rowSpan":1,"columnIndex":3,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":"CENTER","vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e782","zIndex":69,"lineHeight":1,"value":"={Company}","rowIndex":7,"rowSpan":1,"columnIndex":4,"colSpan":3,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":"CENTER","vAlign":"MIDDLE","color":null,"fillColor":null,"fontFamily":"宋体","fontSize":15,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e783","zIndex":70,"lineHeight":1,"value":"","rowIndex":7,"rowSpan":1,"columnIndex":5,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}},{"id":"e784","zIndex":71,"lineHeight":1,"value":"","rowIndex":7,"rowSpan":1,"columnIndex":6,"colSpan":1,"topStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"rightStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"bottomStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"leftStyle":{"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"fillStyle":null,"fillColor":null},"fontStyle":{"hAlign":null,"vAlign":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null}}],"zIndex":15,"partId":"pid8a0e77bacb214e","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":57,"id":"e8"}||{"x":2547,"y":-159,"rotation":0,"color":null,"fontFamily":null,"fontSize":20,"fontWeight":null,"italic":null,"underline":null,"strikeout":null,"align":"CENTER_MIDDLE","value":"032643d08ff61142","keyVisible":false,"valueVisible":false,"key":"Symbol","fillColor":null,"parentId":"pid8a0e77bacb214e","zIndex":1,"locked":false,"partId":"pid8a0e77bacb214e","yAxisDirection":"up"}|
-{"type":"ATTR","ticket":34,"id":"e536"}|||
-{"type":"ATTR","ticket":35,"id":"e603"}|||
-{"type":"ATTR","ticket":36,"id":"e544"}|||
-{"type":"ATTR","ticket":37,"id":"7ec4046d01b1570d"}|||
-{"type":"ATTR","ticket":38,"id":"e542"}|||
 {"type":"CANVAS","ticket":1,"id":"CANVAS"}||{"originX":0,"originY":0,"yAxisDirection":"up"}|
 {"type":"PART","ticket":2,"id":"pid8a0e77bacb214e"}||{"BBOX":[459.49999999999955,190.5,1160.5,7],"title":""}|
 {"type":"ELE_PLACEHOLDER","ticket":3,"id":"placeholder1"}||{"dataType":"ATTR","max":7}|
@@ -620,7 +615,6 @@
 {"type":"ELE_PLACEHOLDER","ticket":3,"id":"de75f222949bc03b"}||{"dataType":"ATTR","max":7}|
 {"type":"ATTR","ticket":4,"id":"e8"}||{"partId":"pid8a0e77bacb214e","groupId":"","locked":false,"zIndex":1,"parentId":"","key":"Symbol","value":"Ground-GND","keyVisible":false,"valueVisible":false,"x":0,"y":-30,"rotation":360,"color":null,"fillColor":null,"fontFamily":null,"fontSize":10,"strikeout":null,"underline":null,"italic":null,"fontWeight":null,"align":null,"yAxisDirection":"up"}|
 {"type":"ELE_PLACEHOLDER","ticket":5,"id":"e82b3721b8cae88a"}||{"dataType":"ATTR","max":37}|
-{"type":"ATTR","ticket":21,"id":"e46"}|||
 {"type":"ELE_PLACEHOLDER","ticket":7,"id":"c874056a10a233cb"}||{"dataType":"ATTR","max":5}|
 {"type":"ELE_PLACEHOLDER","ticket":9,"id":"98e7a08fee34c2b3"}||{"dataType":"PIN","max":14}|
 {"type":"PIN","ticket":10,"id":"e15"}||{"partId":"pid8a0e77bacb214e","groupId":"","locked":false,"zIndex":4,"display":true,"x":0,"y":0,"length":10,"rotation":270,"color":null,"pinShape":"NONE","yAxisDirection":"up"}|
@@ -860,10 +854,10 @@
 {"type":"POLY","ticket":179,"id":"ie75"}||{"layerId":3,"groupId":"","locked":false,"zIndex":75,"partitionId":null,"polyType":"NORMAL","netName":"","width":10,"path":[713.496,-550.2299,"L",823.7322,-550.2299],"specialColor":null}|
 {"type":"NET","ticket":26648,"id":"[\"NET\",\"\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"PRIMITIVE","ticket":26649,"id":"[\"PRIMITIVE\",\"ALL\",0]"}||{"display":true,"color":null}|
-{"type":"PRIMITIVE","ticket":26650,"id":"[\"PRIMITIVE\",\"DRC\",0]"}||{"color":"#FFCC00"}|
-{"type":"PRIMITIVE","ticket":26651,"id":"[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]"}||{"color":"#9966FF"}|
-{"type":"PRIMITIVE","ticket":26652,"id":"[\"PRIMITIVE\",\"BOARDSHAPE\",0]"}||{"color":"#6D6A69"}|
-{"type":"PRIMITIVE","ticket":26653,"id":"[\"PRIMITIVE\",\"PARTITION\",0]"}||{"color":"#C0C0C0"}|
+{"type":"PRIMITIVE","ticket":26650,"id":"[\"PRIMITIVE\",\"DRC\",0]"}||{"color":"#FFCC00","display":true}|
+{"type":"PRIMITIVE","ticket":26651,"id":"[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]"}||{"color":"#9966FF","display":true}|
+{"type":"PRIMITIVE","ticket":26652,"id":"[\"PRIMITIVE\",\"BOARDSHAPE\",0]"}||{"color":"#6D6A69","display":true}|
+{"type":"PRIMITIVE","ticket":26653,"id":"[\"PRIMITIVE\",\"PARTITION\",0]"}||{"color":"#C0C0C0","display":true}|
 {"type":"PRIMITIVE","ticket":26654,"id":"[\"PRIMITIVE\",\"ALL\",48]"}||{"display":false,"color":null}|
 {"type":"PRIMITIVE","ticket":26655,"id":"[\"PRIMITIVE\",\"ALL\",49]"}||{"display":false,"color":null}|
 {"type":"PRIMITIVE","ticket":26656,"id":"[\"PRIMITIVE\",\"ALL\",50]"}||{"display":false,"color":null}|
@@ -1049,10 +1043,10 @@
 {"type":"ATTR","ticket":49,"id":"e20"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Designator","value":"U?","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":20}|
 {"type":"NET","ticket":25447,"id":"[\"NET\",\"\"]"}||{"netType":null,"specialColor":null,"retLine":true,"differentialName":null,"isPositiveNet":false,"equalLengthGroupName":null}|
 {"type":"PRIMITIVE","ticket":25448,"id":"[\"PRIMITIVE\",\"ALL\",0]"}||{"display":true,"color":null}|
-{"type":"PRIMITIVE","ticket":25449,"id":"[\"PRIMITIVE\",\"DRC\",0]"}||{"color":"#FFCC00"}|
-{"type":"PRIMITIVE","ticket":25450,"id":"[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]"}||{"color":"#9966FF"}|
-{"type":"PRIMITIVE","ticket":25451,"id":"[\"PRIMITIVE\",\"BOARDSHAPE\",0]"}||{"color":"#6D6A69"}|
-{"type":"PRIMITIVE","ticket":25452,"id":"[\"PRIMITIVE\",\"PARTITION\",0]"}||{"color":"#C0C0C0"}|
+{"type":"PRIMITIVE","ticket":25449,"id":"[\"PRIMITIVE\",\"DRC\",0]"}||{"color":"#FFCC00","display":true}|
+{"type":"PRIMITIVE","ticket":25450,"id":"[\"PRIMITIVE\",\"PROHIBITEDREGION\",0]"}||{"color":"#9966FF","display":true}|
+{"type":"PRIMITIVE","ticket":25451,"id":"[\"PRIMITIVE\",\"BOARDSHAPE\",0]"}||{"color":"#6D6A69","display":true}|
+{"type":"PRIMITIVE","ticket":25452,"id":"[\"PRIMITIVE\",\"PARTITION\",0]"}||{"color":"#C0C0C0","display":true}|
 {"type":"PRIMITIVE","ticket":25453,"id":"[\"PRIMITIVE\",\"ALL\",48]"}||{"display":false,"color":null}|
 {"type":"PRIMITIVE","ticket":25454,"id":"[\"PRIMITIVE\",\"ALL\",49]"}||{"display":false,"color":null}|
 {"type":"PRIMITIVE","ticket":25455,"id":"[\"PRIMITIVE\",\"ALL\",50]"}||{"display":false,"color":null}|
@@ -1159,7 +1153,7 @@
 {"type":"ATTR","ticket":43,"id":"e15"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Footprint","value":"R0603","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":15}|
 {"type":"ATTR","ticket":44,"id":"e16"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Designator","value":"U?","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":16}|
 {"type":"DOCHEAD","ticket":47144}||{"docType":"FOOTPRINT","client":"3c8eb17e5a49e4be","uuid":"3c7333fdc6a9fc7e","updateTime":1796921788140,"version":"1734501471000","editVersion":"4.1.126","user":{"uuid":"0819f05c4eef4c71ace90d822a990e87","nickname":"LCSC","username":"LCSC","avatar":""}}|
-{"type":"META","ticket":740,"id":"META"}||{"title":"C0603","description":";0603;1206;0805;0201;/;---;-;SMD;C0603;AAAAAA1;c0603;0603封装;Cap;CAP;0604;C0603_L;0603-CAP;1608;0704","tags":["CAP-SMD"],"source":"76d6c29a47804db487f8a92b2621751b|0819f05c4eef4c71ace90d822a990e87"}|
+{"type":"META","ticket":740,"id":"META"}||{"title":"C0603","description":"调试板本地封装。同尺寸 R/C 采用相同焊盘、阻焊、钢网和丝印几何，更新器件库后须重新核对。","tags":["CAP-SMD"],"source":"76d6c29a47804db487f8a92b2621751b|0819f05c4eef4c71ace90d822a990e87"}|
 {"type":"LAYER","ticket":1,"id":"[\"LAYER\",1]"}||{"layerType":"TOP","layerName":"Top Layer","use":true,"show":true,"locked":false,"activeColor":"#FF0000","activateTransparency":1,"inactiveColor":"#7F0000","inactiveTransparency":1}|
 {"type":"LAYER","ticket":2,"id":"[\"LAYER\",2]"}||{"layerType":"BOTTOM","layerName":"Bottom Layer","use":true,"show":true,"locked":false,"activeColor":"#0000FF","activateTransparency":1,"inactiveColor":"#00007F","inactiveTransparency":1}|
 {"type":"LAYER","ticket":3,"id":"[\"LAYER\",3]"}||{"layerType":"TOP_SILK","layerName":"Top Silkscreen Layer","use":true,"show":true,"locked":false,"activeColor":"#FFCC00","activateTransparency":1,"inactiveColor":"#7F6600","inactiveTransparency":1}|
@@ -1182,28 +1176,27 @@
 {"type":"ACTIVE_LAYER","ticket":21,"id":"ACTIVE_LAYER"}||{"layerId":1}|
 {"type":"CANVAS","ticket":22,"id":"CANVAS"}||{"originX":0,"originY":0,"unit":"mm","gridXSize":10,"gridYSize":10,"snapXSize":0.03937,"snapYSize":0.03937,"gridType":"NONE","multiGridType":"NONE","highlightValue":0.5,"layerBrightness":"NORMAL"}|
 {"type":"ELE_PLACEHOLDER","ticket":23,"id":"placeholder1"}||{"dataType":"FILL","max":1}|
-{"type":"FILL","ticket":24,"id":"e1"}||{"groupId":0,"netName":"","layerId":50,"width":0.2,"fillStyle":"SOLID","path":[[-31.496,-15.748,"L",-31.496,15.748,-19.685,15.748,-19.685,-15.748,-31.496,-15.748]],"locked":false,"zIndex":1,"isBridgingCopper":false,"networkList":[],"refs":[]}|
-{"type":"FILL","ticket":25,"id":"e2"}||{"groupId":0,"netName":"","layerId":50,"width":0.2,"fillStyle":"SOLID","path":[[31.496,-15.748,"L",31.496,15.748,19.685,15.748,19.685,-15.748,31.496,-15.748]],"locked":false,"zIndex":2,"isBridgingCopper":false,"networkList":[],"refs":[]}|
-{"type":"ELE_PLACEHOLDER","ticket":26,"id":"placeholder2"}||{"dataType":"FILL","max":13}|
-{"type":"FILL","ticket":27,"id":"e16"}||{"groupId":0,"netName":"","layerId":49,"width":0.2,"fillStyle":"SOLID","path":[["CIRCLE",-31.5,-15.75,2.361]],"locked":false,"zIndex":16,"isBridgingCopper":false,"networkList":[],"refs":[]}|
-{"type":"ELE_PLACEHOLDER","ticket":28,"id":"placeholder3"}||{"dataType":"POLY","max":3}|
-{"type":"POLY","ticket":29,"id":"e3"}||{"groupId":0,"netName":"","layerId":48,"width":2,"path":[-31.496,-15.748,"L",-31.496,15.748,31.496,15.748,31.496,-15.748,-31.496,-15.748],"locked":false,"zIndex":3,"polyType":"NORMAL"}|
-{"type":"POLY","ticket":30,"id":"e4"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-11.031,-27.936,"L",-42.526,-27.936],"locked":false,"zIndex":4,"polyType":"NORMAL"}|
-{"type":"POLY","ticket":31,"id":"e5"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[11.034,-27.954,"L",42.529,-27.954],"locked":false,"zIndex":5,"polyType":"NORMAL"}|
-{"type":"POLY","ticket":32,"id":"e6"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-11.031,27.957,"L",-42.526,27.957],"locked":false,"zIndex":6,"polyType":"NORMAL"}|
-{"type":"POLY","ticket":33,"id":"e7"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[11.034,27.938,"L",42.529,27.938],"locked":false,"zIndex":7,"polyType":"NORMAL"}|
-{"type":"POLY","ticket":34,"id":"e8"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-54.721,-15.738,"L",-54.721,15.76],"locked":false,"zIndex":8,"polyType":"NORMAL"}|
-{"type":"POLY","ticket":35,"id":"e9"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[54.725,15.739,"L",54.725,-15.758],"locked":false,"zIndex":9,"polyType":"NORMAL"}|
-{"type":"POLY","ticket":36,"id":"e10"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[42.527,27.938,"ARC",-90.0047,54.725,15.739],"locked":false,"zIndex":10,"polyType":"NORMAL"}|
-{"type":"POLY","ticket":37,"id":"e11"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[54.725,-15.756,"ARC",-90,42.527,-27.954],"locked":false,"zIndex":11,"polyType":"NORMAL"}|
-{"type":"POLY","ticket":38,"id":"e12"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-42.524,-27.936,"ARC",-89.9953,-54.721,-15.738],"locked":false,"zIndex":12,"polyType":"NORMAL"}|
-{"type":"POLY","ticket":39,"id":"e13"}||{"groupId":0,"netName":"","layerId":3,"width":10,"path":[-54.721,15.757,"ARC",-90.0047,-42.524,27.957],"locked":false,"zIndex":13,"polyType":"NORMAL"}|
-{"type":"ELE_PLACEHOLDER","ticket":40,"id":"placeholder4"}||{"dataType":"PAD","max":14}|
-{"type":"PAD","ticket":41,"id":"e14"}||{"groupId":0,"netName":"","layerId":1,"num":"2","centerX":27.56,"centerY":0,"padAngle":0,"hole":null,"defaultPad":{"padType":"RECT","width":31.496,"height":35.433,"radius":0},"specialPad":[],"padOffsetX":-0.005,"padOffsetY":0,"relativeAngle":90,"plated":true,"padType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"topPasteExpansion":null,"bottomPasteExpansion":null,"locked":false,"zIndex":14,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"padLen":0}|
-{"type":"PAD","ticket":42,"id":"e15"}||{"groupId":0,"netName":"","layerId":1,"num":"1","centerX":-27.56,"centerY":0,"padAngle":0,"hole":null,"defaultPad":{"padType":"RECT","width":31.496,"height":35.433,"radius":0},"specialPad":[],"padOffsetX":0.005,"padOffsetY":0,"relativeAngle":90,"plated":true,"padType":"NORMAL","topSolderExpansion":null,"bottomSolderExpansion":null,"topPasteExpansion":null,"bottomPasteExpansion":null,"locked":false,"zIndex":15,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"padLen":0}|
-{"type":"ELE_PLACEHOLDER","ticket":43,"id":"placeholder5"}||{"dataType":"ATTR","max":17}|
-{"type":"ATTR","ticket":44,"id":"e17"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Footprint","value":"C0603","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":17}|
-{"type":"ATTR","ticket":45,"id":"e18"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Designator","value":"U?","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":18}|
+{"type":"FILL","ticket":24,"id":"e1"}||{"groupId":0,"netName":"","layerId":49,"width":0.2,"fillStyle":"SOLID","path":[["CIRCLE",-31.5,-15.75,2.361]],"locked":false,"zIndex":1,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":25,"id":"e2"}||{"groupId":0,"netName":"","layerId":50,"width":0.2,"fillStyle":"SOLID","path":[[-31.496,-15.748,"L",-31.496,15.748,-19.685,15.748,-19.685,-15.748,-31.496,-15.748]],"locked":false,"zIndex":2,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":26,"id":"e3"}||{"groupId":0,"netName":"","layerId":50,"width":0.2,"fillStyle":"SOLID","path":[[31.496,-15.748,"L",31.496,15.748,19.685,15.748,19.685,-15.748,31.496,-15.748]],"locked":false,"zIndex":3,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"ELE_PLACEHOLDER","ticket":27,"id":"placeholder2"}||{"dataType":"FILL","max":1}|
+{"type":"FILL","ticket":28,"id":"e5"}||{"groupId":0,"netName":"","layerId":7,"width":0.2,"fillStyle":"SOLID","path":[[47.048,17.716,"L",15.552,17.716,13.583,15.747,13.583,6.772,28.15,6.772,28.15,-6.22,13.583,-6.22,13.583,-15.749,15.552,-17.717,47.048,-17.717,49.016,-15.749,49.016,15.747,47.048,17.716]],"locked":false,"zIndex":5,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"FILL","ticket":29,"id":"e6"}||{"groupId":0,"netName":"","layerId":7,"width":0.2,"fillStyle":"SOLID","path":[[-47.048,-17.716,"L",-15.552,-17.716,-13.583,-15.747,-13.583,-6.772,-28.15,-6.772,-28.15,6.22,-13.583,6.22,-13.583,15.749,-15.552,17.717,-47.048,17.717,-49.016,15.749,-49.016,-15.747,-47.048,-17.716]],"locked":false,"zIndex":6,"isBridgingCopper":false,"networkList":[],"refs":[]}|
+{"type":"ELE_PLACEHOLDER","ticket":30,"id":"placeholder3"}||{"dataType":"POLY","max":4}|
+{"type":"POLY","ticket":31,"id":"e4"}||{"groupId":0,"netName":"","layerId":48,"width":2,"path":[-31.496,-15.748,"L",-31.496,15.748,31.496,15.748,31.496,-15.748,-31.496,-15.748],"locked":false,"zIndex":4,"polyType":"NORMAL"}|
+{"type":"ELE_PLACEHOLDER","ticket":32,"id":"placeholder4"}||{"dataType":"POLY","max":4}|
+{"type":"POLY","ticket":33,"id":"e9"}||{"groupId":0,"netName":"","layerId":3,"width":6,"path":[16.78,-26.008,"L",54.531,-26.008],"locked":false,"zIndex":9,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":34,"id":"e10"}||{"groupId":0,"netName":"","layerId":3,"width":6,"path":[54.531,-26.008,"L",54.531,26.008],"locked":false,"zIndex":10,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":35,"id":"e11"}||{"groupId":0,"netName":"","layerId":3,"width":6,"path":[54.531,26.008,"L",16.78,26.008],"locked":false,"zIndex":11,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":36,"id":"e12"}||{"groupId":0,"netName":"","layerId":3,"width":6,"path":[-16.78,-26.008,"L",-54.531,-26.008],"locked":false,"zIndex":12,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":37,"id":"e13"}||{"groupId":0,"netName":"","layerId":3,"width":6,"path":[-54.531,-26.008,"L",-54.531,26.008],"locked":false,"zIndex":13,"polyType":"NORMAL"}|
+{"type":"POLY","ticket":38,"id":"e14"}||{"groupId":0,"netName":"","layerId":3,"width":6,"path":[-54.531,26.008,"L",-16.78,26.008],"locked":false,"zIndex":14,"polyType":"NORMAL"}|
+{"type":"ELE_PLACEHOLDER","ticket":39,"id":"placeholder5"}||{"dataType":"PAD","max":7}|
+{"type":"PAD","ticket":40,"id":"e7"}||{"groupId":0,"netName":"","layerId":1,"num":"2","centerX":29.66,"centerY":0,"padAngle":0,"hole":null,"defaultPad":{"padType":"RECT","width":31.751,"height":34.016,"radius":0},"specialPad":[],"padOffsetX":-0.005,"padOffsetY":0,"relativeAngle":90,"plated":true,"padType":"NORMAL","topSolderExpansion":2,"bottomSolderExpansion":2,"topPasteExpansion":-3937.0080000000003,"bottomPasteExpansion":-3937.0080000000003,"locked":false,"zIndex":7,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"padLen":0}|
+{"type":"PAD","ticket":41,"id":"e8"}||{"groupId":0,"netName":"","layerId":1,"num":"1","centerX":-29.66,"centerY":0,"padAngle":0,"hole":null,"defaultPad":{"padType":"RECT","width":31.751,"height":34.016,"radius":0},"specialPad":[],"padOffsetX":0.005,"padOffsetY":0,"relativeAngle":90,"plated":true,"padType":"NORMAL","topSolderExpansion":2,"bottomSolderExpansion":2,"topPasteExpansion":-3937.0080000000003,"bottomPasteExpansion":-3937.0080000000003,"locked":false,"zIndex":8,"connectMode":null,"spokeSpace":null,"spokeWidth":null,"spokeAngle":null,"padLen":0}|
+{"type":"ELE_PLACEHOLDER","ticket":42,"id":"placeholder6"}||{"dataType":"ATTR","max":15}|
+{"type":"ATTR","ticket":43,"id":"e15"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Footprint","value":"R0603","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":15}|
+{"type":"ATTR","ticket":44,"id":"e16"}||{"groupId":0,"parentId":"","layerId":3,"x":null,"y":null,"key":"Designator","value":"U?","keyVisible":false,"valueVisible":false,"fontFamily":"default","fontSize":67.5,"strokeWidth":6,"bold":false,"italic":false,"origin":"LEFT_BOTTOM","angle":0,"reverse":false,"expansion":0,"mirror":false,"locked":false,"zIndex":16}|
 {"type":"DOCHEAD","ticket":47144}||{"docType":"DEVICE","client":"3c8eb17e5a49e4be","uuid":"1b969b2b48b50456","updateTime":1796921788140,"version":"1658259904000","editVersion":"4.1.126","user":{"uuid":"0819f05c4eef4c71ace90d822a990e87","nickname":"LCSC","username":"LCSC","avatar":""}}|
 {"type":"META","ticket":2072,"id":"META"}||{"title":"0603WAF3300T5E","tags":["电阻","贴片电阻"],"source":"7c80abced0d649bab9903f9c239fa540|0819f05c4eef4c71ace90d822a990e87","images":["https://alimg.szlcsc.com/upload/public/product/middle/20221228/35A40CCF9C2CDE712272E55FFBE2DB45.jpg"],"attributes":{"LCSC Part Name":"330Ω ±1% 100mW 厚膜电阻","Supplier Part":"C23138","Manufacturer":"UNI-ROYAL(厚声)","Manufacturer Part":"0603WAF3300T5E","Supplier Footprint":"0603","JLCPCB Part Class":"Basic Part","Datasheet":"https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf","Supplier":"LCSC","Add into BOM":"yes","Convert to PCB":"yes","Symbol":"9c3c947448cd32ef","Designator":"R?","Footprint":"215fe3831adad688","3D Model":"fc143cca1e79419f9cd78b61e9279f08","3D Model Title":"R0603","3D Model Transform":"31.8897,63.7794,0,90,0,0,0,0,0","Type":"厚膜电阻","Value":"330Ω","Tolerance":"±1%","Power(Watts)":"100mW","Overload Voltage (Max)":"75V","Temperature Coefficient":"±100ppm/℃","Operating Temperature Range":"-55℃~+155℃","Name":"={Value}","Description":"电阻类型:厚膜电阻;阻值:330Ω;精度:±1%;功率:100mW;最大工作电压:75V;温度系数:±100ppm/℃;","SymbolName":"{\"name\":\"0603WAF3300T5E\",\"uuid\":\"9c3c947448cd32ef\",\"source\":\"\"}","FootprintName":"{\"name\":\"R0603\",\"uuid\":\"215fe3831adad688\",\"source\":\"\"}"}}|
 {"type":"DOCHEAD","ticket":47144}||{"docType":"DEVICE","client":"3c8eb17e5a49e4be","uuid":"1f757fcf3626c648","updateTime":1796921788140,"version":"1796895431678","editVersion":"4.1.128","user":{"uuid":"0819f05c4eef4c71ace90d822a990e87","nickname":"LCSC","username":"LCSC","avatar":""}}|
@@ -1315,44 +1308,9 @@
 {"type":"ATTR","ticket":2001,"id":"a66e19463461ab2e"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Channel ID","fillColor":null,"parentId":"edb9c81d4b813c3d","zIndex":201,"yAxisDirection":"up"}|
 {"type":"WIRE","ticket":2002,"id":"e02eaf12e0b7566e"}||{"zIndex":96,"locked":false}|
 {"type":"LINE","ticket":2002,"id":"072e099dc1bf5c37"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":385,"startY":565,"endX":440,"endY":565,"lineGroup":"e02eaf12e0b7566e","yAxisDirection":"up"}|
-{"type":"ATTR","ticket":2002,"id":"cf9fad6536cf5ef9"}|||
-{"type":"WIRE","ticket":46349,"id":"d069e73202564133"}|||
-{"type":"LINE","ticket":2003,"id":"d43873cbc788a079"}|||
-{"type":"ATTR","ticket":2003,"id":"7eb57108cf4976d4"}|||
 {"type":"WIRE","ticket":2004,"id":"61cda51730e5871f"}||{"zIndex":100,"locked":false}|
 {"type":"LINE","ticket":2004,"id":"7f017c9950340442"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":385,"startY":545,"endX":440,"endY":545,"lineGroup":"61cda51730e5871f","yAxisDirection":"up"}|
-{"type":"ATTR","ticket":2004,"id":"40d740be3c24f2f9"}|||
-{"type":"WIRE","ticket":46359,"id":"375ababff01495f2"}|||
-{"type":"LINE","ticket":2005,"id":"a26d540a7863b3d8"}|||
-{"type":"ATTR","ticket":46363,"id":"60878109712a76da"}|||
-{"type":"WIRE","ticket":2006,"id":"ecefcec642c80ba2"}|||
-{"type":"LINE","ticket":2006,"id":"a40da3af566873d9"}|||
-{"type":"ATTR","ticket":2006,"id":"c8c6c4e81c5d9b28"}|||
-{"type":"WIRE","ticket":46366,"id":"ec762bfe65e8f762"}|||
-{"type":"LINE","ticket":46372,"id":"5d5593f6ffdb37be"}|||
-{"type":"ATTR","ticket":46370,"id":"72d3094f044703a6"}|||
-{"type":"WIRE","ticket":2008,"id":"0db41221b27046d6"}|||
-{"type":"LINE","ticket":2008,"id":"2d2518c5432022f9"}|||
-{"type":"ATTR","ticket":2008,"id":"5185d1f79ccfaaf1"}|||
-{"type":"WIRE","ticket":44849,"id":"96427c50c62ec5d4"}|||
-{"type":"LINE","ticket":44871,"id":"8406f661e28ac6f1"}|||
-{"type":"ATTR","ticket":44869,"id":"5e2ad7a33c1afccb"}|||
-{"type":"WIRE","ticket":2010,"id":"81b400330177e20a"}|||
-{"type":"LINE","ticket":2010,"id":"3a21b3c4bcf4408d"}|||
-{"type":"ATTR","ticket":2010,"id":"fca9950defc0610b"}|||
-{"type":"WIRE","ticket":2011,"id":"fa55c92a39b40daa"}|||
-{"type":"LINE","ticket":2011,"id":"d626c3155eaf932b"}|||
-{"type":"ATTR","ticket":2011,"id":"081113bc753113d3"}|||
-{"type":"WIRE","ticket":2012,"id":"daf2455719735013"}|||
-{"type":"LINE","ticket":2012,"id":"ac38fe28754a2f75"}|||
-{"type":"ATTR","ticket":2012,"id":"039864c1a78f5461"}|||
-{"type":"WIRE","ticket":2013,"id":"0114a13e95f1ab76"}|||
-{"type":"LINE","ticket":2013,"id":"132bda3470c3ad56"}|||
-{"type":"ATTR","ticket":2013,"id":"ce02e39df004fe8b"}|||
-{"type":"WIRE","ticket":2014,"id":"a61a92058a65fee4"}|||
-{"type":"LINE","ticket":2014,"id":"9a83ff61ef3d7cb6"}|||
-{"type":"ATTR","ticket":2014,"id":"e58139fc7b8f9c95"}|||
-{"type":"ATTR","ticket":2015,"id":"7bb2bf2df91eed57"}||{"parentId":"edb9c81d4b813c3d-e207","key":"NO_CONNECT","x":440,"y":485,"value":"yes","zIndex":122,"locked":false,"yAxisDirection":"up"}|
+{"type":"ATTR","ticket":2015,"id":"7bb2bf2df91eed57"}||{"parentId":"edb9c81d4b813c3d-e207","key":"NO_CONNECT","x":440,"y":485,"value":"yes","zIndex":122,"locked":false,"yAxisDirection":"up","keyVisible":null,"valueVisible":null,"rotation":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"underline":null,"italic":null,"fontWeight":null,"align":null}|
 {"type":"COMPONENT","ticket":2018,"id":"edaec0b6f0ba029b"}||{"partId":"0603WAF499JT5E.1","x":185,"y":425,"rotation":90,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"0603WAF499JT5E\",\"uuid\":\"439f016ee736c274\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"215fe3831adad688\",\"name\":\"R0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":123,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2018,"id":"efd8614529ac078d"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"strikeout":false,"align":null,"value":"1636adb5c313f901","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"edaec0b6f0ba029b","zIndex":8,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2018,"id":"d1640013968b87b3"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"439f016ee736c274","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"edaec0b6f0ba029b","zIndex":5,"yAxisDirection":"up"}|
@@ -1382,12 +1340,7 @@
 {"type":"ATTR","ticket":2018,"id":"f04bb3e1cab4de96"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Reuse Block","fillColor":null,"parentId":"edaec0b6f0ba029b","zIndex":12,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2018,"id":"3e31b7e3a9c3a0e6"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Group ID","fillColor":null,"parentId":"edaec0b6f0ba029b","zIndex":11,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2018,"id":"2ae2ca7d572ef67c"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Channel ID","fillColor":null,"parentId":"edaec0b6f0ba029b","zIndex":10,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":2019,"id":"b992b6f4c128dee1"}|||
-{"type":"LINE","ticket":2019,"id":"425c2256b7ae3967"}|||
-{"type":"ATTR","ticket":2019,"id":"f1a9b9ec5138a8fe"}|||
 {"type":"WIRE","ticket":2020,"id":"8940a4a9a7b66862"}||{"zIndex":126,"locked":false}|
-{"type":"LINE","ticket":2020,"id":"f80e3d48ef9bcc2c"}|||
-{"type":"ATTR","ticket":2020,"id":"c6accffb007fd531"}|||
 {"type":"COMPONENT","ticket":2023,"id":"8427bca55000459c"}||{"partId":"0603WAF499JT5E.1","x":220,"y":425,"rotation":90,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"0603WAF499JT5E\",\"uuid\":\"439f016ee736c274\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"215fe3831adad688\",\"name\":\"R0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":128,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2023,"id":"dc76defed32a4803"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"strikeout":false,"align":null,"value":"1636adb5c313f901","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"8427bca55000459c","zIndex":8,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2023,"id":"5198ffa4a479719d"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"439f016ee736c274","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"8427bca55000459c","zIndex":5,"yAxisDirection":"up"}|
@@ -1417,12 +1370,6 @@
 {"type":"ATTR","ticket":2023,"id":"45406e82634896a9"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Reuse Block","fillColor":null,"parentId":"8427bca55000459c","zIndex":12,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2023,"id":"1e2d12f657671bdf"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Group ID","fillColor":null,"parentId":"8427bca55000459c","zIndex":11,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2023,"id":"f8be988b3e84f730"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Channel ID","fillColor":null,"parentId":"8427bca55000459c","zIndex":10,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":2024,"id":"581a25d308b592bb"}|||
-{"type":"LINE","ticket":2024,"id":"a20cabe9e551c297"}|||
-{"type":"ATTR","ticket":2024,"id":"910896df8e157514"}|||
-{"type":"WIRE","ticket":2025,"id":"82b110fca6639f47"}|||
-{"type":"LINE","ticket":2025,"id":"6c031339088d79d9"}|||
-{"type":"ATTR","ticket":2025,"id":"3f0047adda391bb1"}|||
 {"type":"COMPONENT","ticket":2028,"id":"7e829f5b30767c75"}||{"partId":"0603WAF820JT5E.1","x":220,"y":635,"rotation":90,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[{\"name\":\"0603WAF499JT5E\",\"uuid\":\"439f016ee736c274\",\"source\":\"\"}]","DeviceName":"{\"name\":\"0603WAF820JT5E\",\"uuid\":\"447463ef32055dd5\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"215fe3831adad688\",\"name\":\"R0603\",\"source\":\"\"}","pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":133,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2028,"id":"23d3e2974d268a2a"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"align":"LEFT_BOTTOM","value":"0bb917eeb2dc5599","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"7e829f5b30767c75","zIndex":8,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2028,"id":"6ff9ebaeda0e6ff8"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"7e829f5b30767c75","zIndex":5,"yAxisDirection":"up"}|
@@ -1452,12 +1399,6 @@
 {"type":"ATTR","ticket":2028,"id":"8bfb96a4776251f1"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Reuse Block","fillColor":null,"parentId":"7e829f5b30767c75","zIndex":12,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2028,"id":"e683c2ad5b064127"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Group ID","fillColor":null,"parentId":"7e829f5b30767c75","zIndex":11,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2028,"id":"45642503cc480a8e"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Channel ID","fillColor":null,"parentId":"7e829f5b30767c75","zIndex":10,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":2029,"id":"74dfaa2828f993ff"}|||
-{"type":"LINE","ticket":2029,"id":"6fd76fae34e58834"}|||
-{"type":"ATTR","ticket":2029,"id":"7b7b5b610787a697"}|||
-{"type":"WIRE","ticket":2030,"id":"66093959765383c7"}|||
-{"type":"LINE","ticket":2030,"id":"63f3bdee7305bb40"}|||
-{"type":"ATTR","ticket":2030,"id":"907a051081b1c08e"}|||
 {"type":"COMPONENT","ticket":2033,"id":"b63f1a711610f7c1"}||{"partId":"0603WAF820JT5E.1","x":185,"y":635,"rotation":90,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[{\"name\":\"0603WAF499JT5E\",\"uuid\":\"439f016ee736c274\",\"source\":\"\"}]","DeviceName":"{\"name\":\"0603WAF820JT5E\",\"uuid\":\"447463ef32055dd5\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"215fe3831adad688\",\"name\":\"R0603\",\"source\":\"\"}","pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":138,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2033,"id":"bd7f8596519821cf"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"align":"LEFT_BOTTOM","value":"0bb917eeb2dc5599","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"b63f1a711610f7c1","zIndex":8,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2033,"id":"5a0d294c748edb02"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"b63f1a711610f7c1","zIndex":5,"yAxisDirection":"up"}|
@@ -1487,13 +1428,8 @@
 {"type":"ATTR","ticket":2033,"id":"14460d400554753a"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Reuse Block","fillColor":null,"parentId":"b63f1a711610f7c1","zIndex":12,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2033,"id":"9c9b010bdff5e3e9"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Group ID","fillColor":null,"parentId":"b63f1a711610f7c1","zIndex":11,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2033,"id":"77decb4840cd8331"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Channel ID","fillColor":null,"parentId":"b63f1a711610f7c1","zIndex":10,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":2034,"id":"c0d60cb33109205b"}|||
-{"type":"LINE","ticket":2034,"id":"cc57ccc71c7b6caa"}|||
-{"type":"ATTR","ticket":2034,"id":"378e621e4e4e1ef0"}|||
 {"type":"WIRE","ticket":2035,"id":"3c5ccc17be0fea85"}||{"zIndex":141,"locked":false}|
-{"type":"LINE","ticket":2035,"id":"b05254b0eeb840c6"}|||
-{"type":"ATTR","ticket":2035,"id":"b504bf29411ea8b2"}|||
-{"type":"COMPONENT","ticket":46945,"id":"534b8c4210ff2d0e"}||{"partId":"GRM188R71H682KA01D.1","x":365,"y":545,"rotation":270,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"GRM188R71H682KA01D\",\"uuid\":\"97ee6485400e8932\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"3c7333fdc6a9fc7e\",\"name\":\"R0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":143,"yAxisDirection":"up"}|
+{"type":"COMPONENT","ticket":46945,"id":"534b8c4210ff2d0e"}||{"partId":"GRM188R71H682KA01D.1","x":365,"y":545,"rotation":270,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"GRM188R71H682KA01D\",\"uuid\":\"97ee6485400e8932\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"3c7333fdc6a9fc7e\",\"name\":\"C0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":143,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":46946,"id":"2795676c3dc302fe"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"strikeout":false,"align":null,"value":"a81feb626a942e20","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"534b8c4210ff2d0e","zIndex":11,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":46947,"id":"b205784c498f6bcf"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"97ee6485400e8932","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"534b8c4210ff2d0e","zIndex":8,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2040,"id":"8f97c46f2b81d1e8"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"gge83","keyVisible":null,"valueVisible":null,"key":"Unique ID","fillColor":null,"parentId":"534b8c4210ff2d0e","zIndex":-5,"yAxisDirection":"up"}|
@@ -1522,10 +1458,7 @@
 {"type":"WIRE","ticket":2041,"id":"b0d7ebb22062f48d"}||{"zIndex":144,"locked":false}|
 {"type":"LINE","ticket":2041,"id":"bcc803eaa1c3b45a"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":145,"startY":545,"endX":220,"endY":545,"lineGroup":"b0d7ebb22062f48d","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2041,"id":"9f11e308e4eff33f"}||{"x":177,"y":545,"rotation":0,"color":null,"fontFamily":null,"fontSize":6,"fontWeight":null,"italic":null,"underline":null,"strikeout":null,"align":"RIGHT_BOTTOM","value":"RXP","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"b0d7ebb22062f48d","zIndex":6,"locked":false,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":2042,"id":"8c47eeffa99bd7ae"}|||
-{"type":"LINE","ticket":2042,"id":"ff8129b4d32d00f9"}|||
-{"type":"ATTR","ticket":2042,"id":"540290cd52e0e7f0"}|||
-{"type":"COMPONENT","ticket":46967,"id":"59a9e638489577c5"}||{"partId":"GRM188R71H682KA01D.1","x":365,"y":565,"rotation":270,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"GRM188R71H682KA01D\",\"uuid\":\"97ee6485400e8932\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"3c7333fdc6a9fc7e\",\"name\":\"R0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":148,"yAxisDirection":"up"}|
+{"type":"COMPONENT","ticket":46967,"id":"59a9e638489577c5"}||{"partId":"GRM188R71H682KA01D.1","x":365,"y":565,"rotation":270,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"GRM188R71H682KA01D\",\"uuid\":\"97ee6485400e8932\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"3c7333fdc6a9fc7e\",\"name\":\"C0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":148,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":46968,"id":"513eb00173b2203f"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"strikeout":false,"align":null,"value":"a81feb626a942e20","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"59a9e638489577c5","zIndex":11,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":46969,"id":"0816308dc4ea6932"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"97ee6485400e8932","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"59a9e638489577c5","zIndex":8,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2045,"id":"f88ccc88aef7af80"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"gge84","keyVisible":null,"valueVisible":null,"key":"Unique ID","fillColor":null,"parentId":"59a9e638489577c5","zIndex":-5,"yAxisDirection":"up"}|
@@ -1551,13 +1484,7 @@
 {"type":"ATTR","ticket":2045,"id":"b38b37fe20d97cbd"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Reuse Block","fillColor":null,"parentId":"59a9e638489577c5","zIndex":15,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2045,"id":"72a32981bbc99a73"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Group ID","fillColor":null,"parentId":"59a9e638489577c5","zIndex":14,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2045,"id":"036d1ad738dc0afb"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Channel ID","fillColor":null,"parentId":"59a9e638489577c5","zIndex":13,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":2046,"id":"28bc66a0624b44dc"}|||
-{"type":"LINE","ticket":2046,"id":"427c115a18bd1eb7"}|||
-{"type":"ATTR","ticket":2046,"id":"d380e79df5a8e7b5"}|||
-{"type":"WIRE","ticket":2047,"id":"8ee558fd6440f233"}|||
-{"type":"LINE","ticket":2047,"id":"9aaa0d245eef4f2a"}|||
-{"type":"ATTR","ticket":2047,"id":"6a1a26801028ea9a"}|||
-{"type":"COMPONENT","ticket":46989,"id":"dc6f6cbb56d63c03"}||{"partId":"CL10B103KB8NNNC.1","x":185,"y":705,"rotation":90,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"CL10B103KB8NNNC\",\"uuid\":\"c6e2491bc4ef4019\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"3c7333fdc6a9fc7e\",\"name\":\"R0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":153,"yAxisDirection":"up"}|
+{"type":"COMPONENT","ticket":46989,"id":"dc6f6cbb56d63c03"}||{"partId":"CL10B103KB8NNNC.1","x":185,"y":705,"rotation":90,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"CL10B103KB8NNNC\",\"uuid\":\"c6e2491bc4ef4019\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"3c7333fdc6a9fc7e\",\"name\":\"C0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":153,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":46990,"id":"2f51d8eda9a6c5fa"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"strikeout":false,"align":null,"value":"476cd1ce74bb2acc","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"dc6f6cbb56d63c03","zIndex":11,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":46991,"id":"e7bf2c246abe4da0"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"c6e2491bc4ef4019","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"dc6f6cbb56d63c03","zIndex":8,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2052,"id":"bb1254dcc3478aaf"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"gge85","keyVisible":null,"valueVisible":null,"key":"Unique ID","fillColor":null,"parentId":"dc6f6cbb56d63c03","zIndex":-5,"yAxisDirection":"up"}|
@@ -1583,12 +1510,8 @@
 {"type":"ATTR","ticket":2052,"id":"b93f640dbe8386b9"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Reuse Block","fillColor":null,"parentId":"dc6f6cbb56d63c03","zIndex":15,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2052,"id":"60e526719842a42d"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Group ID","fillColor":null,"parentId":"dc6f6cbb56d63c03","zIndex":14,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2052,"id":"8dea2d78a9ffd31c"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Channel ID","fillColor":null,"parentId":"dc6f6cbb56d63c03","zIndex":13,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":2053,"id":"ca8b8f12a96192b4"}|||
-{"type":"LINE","ticket":2053,"id":"18f71372585e4071"}|||
-{"type":"ATTR","ticket":2053,"id":"04f0d2518cd9f293"}|||
 {"type":"WIRE","ticket":2054,"id":"13af25076d80dedc"}||{"zIndex":156,"locked":false}|
 {"type":"LINE","ticket":2054,"id":"188e2012895e1b9b"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":185,"startY":720,"endX":185,"endY":730,"lineGroup":"13af25076d80dedc","yAxisDirection":"up"}|
-{"type":"ATTR","ticket":2054,"id":"2ab6790365af5a04"}|||
 {"type":"COMPONENT","ticket":2059,"id":"97df4d2c08ecf603"}||{"partId":"0603WAF100JT5E.1","x":285,"y":425,"rotation":90,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"0603WAF100JT5E\",\"uuid\":\"2c392498682c2099\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"215fe3831adad688\",\"name\":\"R0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":158,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2059,"id":"2f01f061e1e8bf0e"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"strikeout":false,"align":null,"value":"539eeb66a3bafc64","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"97df4d2c08ecf603","zIndex":8,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2059,"id":"a94a7fc9345cc24d"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"2c392498682c2099","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"97df4d2c08ecf603","zIndex":5,"yAxisDirection":"up"}|
@@ -1619,12 +1542,8 @@
 {"type":"ATTR","ticket":2059,"id":"c682a354c7596133"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Group ID","fillColor":null,"parentId":"97df4d2c08ecf603","zIndex":11,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2059,"id":"6f49f463be103f71"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Channel ID","fillColor":null,"parentId":"97df4d2c08ecf603","zIndex":10,"yAxisDirection":"up"}|
 {"type":"WIRE","ticket":2060,"id":"14359bf820d57f23"}||{"zIndex":159,"locked":false}|
-{"type":"LINE","ticket":2060,"id":"80b5760a228009cf"}|||
 {"type":"ATTR","ticket":2060,"id":"3b49a297cb37581c"}||{"x":285,"y":448,"rotation":90,"color":null,"fontFamily":null,"fontSize":6,"fontWeight":null,"italic":null,"underline":null,"strikeout":null,"align":"LEFT_BOTTOM","value":"W_TCT","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"14359bf820d57f23","zIndex":5,"locked":false,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":2061,"id":"3cf5823504f88d66"}|||
-{"type":"LINE","ticket":2061,"id":"72e1994b7723528c"}|||
-{"type":"ATTR","ticket":2061,"id":"0be3746205856351"}|||
-{"type":"COMPONENT","ticket":47010,"id":"5b0531c1224bd2c9"}||{"partId":"CL10B223KB8NNNC.1","x":285,"y":640,"rotation":90,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"CL10B223KB8NNNC\",\"uuid\":\"ed6a86c249649eec\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"3c7333fdc6a9fc7e\",\"name\":\"R0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":163,"yAxisDirection":"up"}|
+{"type":"COMPONENT","ticket":47010,"id":"5b0531c1224bd2c9"}||{"partId":"CL10B223KB8NNNC.1","x":285,"y":640,"rotation":90,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"CL10B223KB8NNNC\",\"uuid\":\"ed6a86c249649eec\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"3c7333fdc6a9fc7e\",\"name\":\"C0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":163,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":47011,"id":"8f942589c996fd33"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"strikeout":false,"align":null,"value":"88445c70c875b8f8","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"5b0531c1224bd2c9","zIndex":11,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":47012,"id":"118f959935de1265"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"ed6a86c249649eec","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"5b0531c1224bd2c9","zIndex":8,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2066,"id":"2fb327d012ae77e4"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"gge87","keyVisible":null,"valueVisible":null,"key":"Unique ID","fillColor":null,"parentId":"5b0531c1224bd2c9","zIndex":-5,"yAxisDirection":"up"}|
@@ -1650,12 +1569,6 @@
 {"type":"ATTR","ticket":2066,"id":"cbd6e6c4413cb6fd"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Reuse Block","fillColor":null,"parentId":"5b0531c1224bd2c9","zIndex":15,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2066,"id":"bff408d4a460dcb4"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Group ID","fillColor":null,"parentId":"5b0531c1224bd2c9","zIndex":14,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2066,"id":"4224b15c39466045"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Channel ID","fillColor":null,"parentId":"5b0531c1224bd2c9","zIndex":13,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":2067,"id":"62093fe0f32bb6a3"}|||
-{"type":"LINE","ticket":2067,"id":"066532b2036ed1be"}|||
-{"type":"ATTR","ticket":2067,"id":"b6d09b3937dc227a"}|||
-{"type":"WIRE","ticket":2068,"id":"6166192f5194ed79"}|||
-{"type":"LINE","ticket":2068,"id":"1722d2279f3485a6"}|||
-{"type":"ATTR","ticket":2068,"id":"bbb57f17c3f11335"}|||
 {"type":"COMPONENT","ticket":2073,"id":"1f2943fe76957e30"}||{"partId":"0603WAF3300T5E.1","x":390,"y":445,"rotation":180,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"0603WAF3300T5E\",\"uuid\":\"1b969b2b48b50456\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"215fe3831adad688\",\"name\":\"R0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":168,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2073,"id":"1ea04e7d68f06bdb"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"strikeout":false,"align":null,"value":"9c3c947448cd32ef","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"1f2943fe76957e30","zIndex":8,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2073,"id":"53b4d70f5004e61f"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"1b969b2b48b50456","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"1f2943fe76957e30","zIndex":5,"yAxisDirection":"up"}|
@@ -1688,9 +1601,6 @@
 {"type":"WIRE","ticket":2074,"id":"679a3c870c8e42fa"}||{"zIndex":169,"locked":false}|
 {"type":"LINE","ticket":2074,"id":"8691b53b38ba613c"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":370,"startY":445,"endX":335,"endY":445,"lineGroup":"679a3c870c8e42fa","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2074,"id":"23dc46421670c64d"}||{"x":367,"y":445,"rotation":0,"color":null,"fontFamily":null,"fontSize":6,"fontWeight":null,"italic":null,"underline":null,"strikeout":null,"align":"RIGHT_TOP","value":"ACTLED","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"679a3c870c8e42fa","zIndex":3,"locked":false,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":2075,"id":"6919dee3549ba07d"}|||
-{"type":"LINE","ticket":2075,"id":"447250a37ac37fbc"}|||
-{"type":"ATTR","ticket":2075,"id":"fe61722ce8f81380"}|||
 {"type":"COMPONENT","ticket":2078,"id":"5ee801257eb47797"}||{"partId":"0603WAF3300T5E.1","x":390,"y":415,"rotation":180,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"0603WAF3300T5E\",\"uuid\":\"1b969b2b48b50456\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"215fe3831adad688\",\"name\":\"R0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":173,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2078,"id":"e86cd7faf3a591fe"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"strikeout":false,"align":null,"value":"9c3c947448cd32ef","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"5ee801257eb47797","zIndex":8,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2078,"id":"fe06d92890da2efa"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"1b969b2b48b50456","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"5ee801257eb47797","zIndex":5,"yAxisDirection":"up"}|
@@ -1723,9 +1633,6 @@
 {"type":"WIRE","ticket":2079,"id":"ae8a3b15c622d5ae"}||{"zIndex":174,"locked":false}|
 {"type":"LINE","ticket":2079,"id":"3d9f7aa35adf512e"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":335,"startY":415,"endX":370,"endY":415,"lineGroup":"ae8a3b15c622d5ae","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2079,"id":"5388429edbb89a73"}||{"x":367,"y":415,"rotation":0,"color":null,"fontFamily":null,"fontSize":6,"fontWeight":null,"italic":null,"underline":null,"strikeout":null,"align":"RIGHT_TOP","value":"LINKLED","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"ae8a3b15c622d5ae","zIndex":3,"locked":false,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":2080,"id":"cb2c8f3969406bee"}|||
-{"type":"LINE","ticket":2080,"id":"62a185f69dee7c54"}|||
-{"type":"ATTR","ticket":2080,"id":"d80cdcd813197ca7"}|||
 {"type":"COMPONENT","ticket":2086,"id":"53fd794365621d70"}||{"partId":"BLM18AG601SN1D.1","x":285,"y":310,"rotation":0,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"BLM18AG601SN1D\",\"uuid\":\"b4ad47c61a9377a4\",\"source\":\"\"}","FootprintName":null,"isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":178,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2086,"id":"234378e4d4c0a9b1"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"strikeout":false,"align":"LEFT_BOTTOM","value":"dc6d4d746eb4264c","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"53fd794365621d70","zIndex":11,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2086,"id":"131d193dbaef4463"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"b4ad47c61a9377a4","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"53fd794365621d70","zIndex":8,"yAxisDirection":"up"}|
@@ -1757,10 +1664,7 @@
 {"type":"WIRE","ticket":2087,"id":"008caee8c589cff0"}||{"zIndex":179,"locked":false}|
 {"type":"LINE","ticket":2087,"id":"5071ae5797941fcd"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":340,"startY":310,"endX":305,"endY":310,"lineGroup":"008caee8c589cff0","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2087,"id":"aab4ae64a5658f06"}||{"x":308,"y":310,"rotation":0,"color":null,"fontFamily":null,"fontSize":6,"fontWeight":null,"italic":null,"underline":null,"strikeout":null,"align":"LEFT_BOTTOM","value":"W_3V3A","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"008caee8c589cff0","zIndex":3,"locked":false,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":44895,"id":"42e619902205bf35"}|||
-{"type":"LINE","ticket":44898,"id":"225a0753574562ba"}|||
-{"type":"ATTR","ticket":44897,"id":"59510fd80a498d42"}|||
-{"type":"COMPONENT","ticket":47031,"id":"a950413a9a6190a9"}||{"partId":"CC0603KRX7R9BB104.1","x":130,"y":355,"rotation":180,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"CC0603KRX7R9BB104\",\"uuid\":\"2d5275409561ff57\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"3c7333fdc6a9fc7e\",\"name\":\"R0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":183,"yAxisDirection":"up"}|
+{"type":"COMPONENT","ticket":47031,"id":"a950413a9a6190a9"}||{"partId":"CC0603KRX7R9BB104.1","x":130,"y":355,"rotation":180,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"CC0603KRX7R9BB104\",\"uuid\":\"2d5275409561ff57\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"3c7333fdc6a9fc7e\",\"name\":\"C0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":183,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":47032,"id":"f7e63b8c84cac6c4"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"6e7118731ad2f227","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"a950413a9a6190a9","zIndex":13,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":47033,"id":"e2b53da01a0f9947"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"2d5275409561ff57","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"a950413a9a6190a9","zIndex":8,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2089,"id":"779d7ae1b3d6e5d2"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"gge91","keyVisible":null,"valueVisible":null,"key":"Unique ID","fillColor":null,"parentId":"a950413a9a6190a9","zIndex":-5,"yAxisDirection":"up"}|
@@ -1786,13 +1690,9 @@
 {"type":"ATTR","ticket":2089,"id":"a0f91ae7f26053b8"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Reuse Block","fillColor":null,"parentId":"a950413a9a6190a9","zIndex":16,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2089,"id":"1359bb7baaa06cc9"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Group ID","fillColor":null,"parentId":"a950413a9a6190a9","zIndex":15,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2089,"id":"21c4af4bc83f37e4"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Channel ID","fillColor":null,"parentId":"a950413a9a6190a9","zIndex":14,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":2090,"id":"76fed3dcd045bbfe"}|||
-{"type":"LINE","ticket":2090,"id":"afea49b206cd3fd9"}|||
-{"type":"ATTR","ticket":2090,"id":"8b493ca84d2e1e94"}|||
 {"type":"WIRE","ticket":2091,"id":"a19bdf869fd20ed2"}||{"zIndex":186,"locked":false}|
 {"type":"LINE","ticket":2091,"id":"e9522a170a3e9494"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":100,"startY":355,"endX":110,"endY":355,"lineGroup":"a19bdf869fd20ed2","yAxisDirection":"up"}|
-{"type":"ATTR","ticket":2091,"id":"7b9dd39b67abbc8b"}|||
-{"type":"COMPONENT","ticket":47036,"id":"5d3e3599c3a2b15f"}||{"partId":"CL10A105KB8NNNC.1","x":130,"y":315,"rotation":180,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"CL10A105KB8NNNC\",\"uuid\":\"3463c7863f931b5b\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"3c7333fdc6a9fc7e\",\"name\":\"R0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":188,"yAxisDirection":"up"}|
+{"type":"COMPONENT","ticket":47036,"id":"5d3e3599c3a2b15f"}||{"partId":"CL10A105KB8NNNC.1","x":130,"y":315,"rotation":180,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"CL10A105KB8NNNC\",\"uuid\":\"3463c7863f931b5b\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"3c7333fdc6a9fc7e\",\"name\":\"C0603\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":188,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":47037,"id":"4216ca5dc097860c"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"strikeout":false,"align":null,"value":"ded3435323074950","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"5d3e3599c3a2b15f","zIndex":11,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":47038,"id":"5ea10df51515a3ea"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"3463c7863f931b5b","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"5d3e3599c3a2b15f","zIndex":8,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2094,"id":"85d9a96e1cbb1bd4"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"gge92","keyVisible":null,"valueVisible":null,"key":"Unique ID","fillColor":null,"parentId":"5d3e3599c3a2b15f","zIndex":-5,"yAxisDirection":"up"}|
@@ -1818,12 +1718,6 @@
 {"type":"ATTR","ticket":2094,"id":"059c43dd90eead91"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Reuse Block","fillColor":null,"parentId":"5d3e3599c3a2b15f","zIndex":15,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2094,"id":"2c157decee78a551"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Group ID","fillColor":null,"parentId":"5d3e3599c3a2b15f","zIndex":14,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2094,"id":"f89efefc961cceae"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Channel ID","fillColor":null,"parentId":"5d3e3599c3a2b15f","zIndex":13,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":2095,"id":"6b3a1cce5ec947d4"}|||
-{"type":"LINE","ticket":2095,"id":"b8837f4138015fb9"}|||
-{"type":"ATTR","ticket":2095,"id":"c806e98ff813e179"}|||
-{"type":"WIRE","ticket":2096,"id":"f7182bcfd56246f2"}|||
-{"type":"LINE","ticket":2096,"id":"8a38cfd9445f6525"}|||
-{"type":"ATTR","ticket":2096,"id":"c776975aed22e9a1"}|||
 {"type":"COMPONENT","ticket":2176,"id":"1f05f3feaf5b52a7"}||{"partId":"202S43W102KV4E.1","x":680,"y":350,"rotation":90,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"202S43W102KV4E\",\"uuid\":\"22ce7d3cd7c0873a\",\"source\":\"\"}","FootprintName":"{\"uuid\":\"8fa202e6d07c0f65\",\"name\":\"C1812\",\"source\":\"\"}","isSwitchClose":false,"pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":193,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2176,"id":"638da2f552980f11"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"strikeout":false,"align":null,"value":"e1e9ffce8100ab44","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"1f05f3feaf5b52a7","zIndex":11,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2176,"id":"b5e34b19719f5c38"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"22ce7d3cd7c0873a","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"1f05f3feaf5b52a7","zIndex":8,"yAxisDirection":"up"}|
@@ -1850,41 +1744,13 @@
 {"type":"ATTR","ticket":2176,"id":"09cc4990e49a1c89"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Reuse Block","fillColor":null,"parentId":"1f05f3feaf5b52a7","zIndex":15,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2176,"id":"2afa120aba1a9c29"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Group ID","fillColor":null,"parentId":"1f05f3feaf5b52a7","zIndex":14,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2176,"id":"8a9013ba292b604b"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Channel ID","fillColor":null,"parentId":"1f05f3feaf5b52a7","zIndex":13,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":2177,"id":"5b6cf74fc578e9ed"}|||
-{"type":"LINE","ticket":2177,"id":"a516b422e389e036"}|||
-{"type":"ATTR","ticket":2177,"id":"34b794ce73d9c4b7"}|||
-{"type":"WIRE","ticket":2178,"id":"1bd780266d527857"}|||
-{"type":"LINE","ticket":2178,"id":"790eafbd02507ca4"}|||
-{"type":"ATTR","ticket":2178,"id":"826f0a735efba741"}|||
 {"type":"ATTR","ticket":2936,"id":"034dd3be6da864c0"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Add into BOM","fillColor":null,"parentId":"a950413a9a6190a9","zIndex":199,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":2937,"id":"acdb317550fea276"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":null,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Convert to PCB","fillColor":null,"parentId":"a950413a9a6190a9","zIndex":200,"locked":false,"yAxisDirection":"up"}|
 {"type":"WIRE","ticket":3466,"id":"3f5ae1e13bfaac4b"}||{"zIndex":201,"locked":false}|
 {"type":"LINE","ticket":3466,"id":"699ddcc6af33b5a4"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":100,"startY":315,"endX":110,"endY":315,"lineGroup":"3f5ae1e13bfaac4b","yAxisDirection":"up"}|
-{"type":"ATTR","ticket":3466,"id":"bc58acde384b5220"}|||
-{"type":"WIRE","ticket":3467,"id":"11be6af47ad48822"}|||
-{"type":"LINE","ticket":3467,"id":"9287cd873e6cc8d8"}|||
-{"type":"ATTR","ticket":3467,"id":"23fd014413fce6db"}|||
-{"type":"WIRE","ticket":3474,"id":"9af6294a9b5ce1e0"}|||
-{"type":"LINE","ticket":3474,"id":"6285b11d5f14ed52"}|||
-{"type":"ATTR","ticket":3474,"id":"194c8785c287e8d7"}|||
 {"type":"WIRE","ticket":3475,"id":"2c8c9eeb9f9af7d9"}||{"zIndex":207,"locked":false}|
 {"type":"LINE","ticket":3475,"id":"ffcc8a76853f8845"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":660,"startY":350,"endX":640,"endY":350,"lineGroup":"2c8c9eeb9f9af7d9","yAxisDirection":"up"}|
-{"type":"ATTR","ticket":3475,"id":"b60bdd33fa020e0c"}|||
-{"type":"ATTR","ticket":3477,"id":"59dd6043cf6044a2"}|||
-{"type":"ATTR","ticket":3479,"id":"56578980214bf7ac"}|||
-{"type":"ATTR","ticket":3481,"id":"84ed2509e57f9f53"}|||
-{"type":"ATTR","ticket":3483,"id":"72aa609e942382b2"}|||
-{"type":"ATTR","ticket":23097,"id":"9764cae8480a34e9"}|||
 {"type":"ATTR","ticket":23101,"id":"854e2eb40ad4acd8"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"2c8c9eeb9f9af7d9","zIndex":5,"yAxisDirection":"up"}|
-{"type":"LINE","ticket":23105,"id":"25fb28441e883661"}|||
-{"type":"LINE","ticket":23106,"id":"c340dd2c5c17ba94"}|||
-{"type":"ATTR","ticket":23107,"id":"b336ef9f74711d5e"}|||
-{"type":"ATTR","ticket":23113,"id":"7a644d12d7a8251d"}|||
-{"type":"ATTR","ticket":23117,"id":"ece2b3196ecaa7d6"}|||
-{"type":"LINE","ticket":23119,"id":"cdf9948329dfaea8"}|||
-{"type":"LINE","ticket":23123,"id":"d9ba69c38fca3448"}|||
-{"type":"LINE","ticket":23124,"id":"6a39d3b17d42dc6e"}|||
-{"type":"ATTR","ticket":23126,"id":"35e0b1512b45a29c"}|||
 {"type":"COMPONENT","ticket":23130,"id":"75d220a8a4fd760c"}||{"partId":"pid8a0e77bacb214e","x":640,"y":275,"rotation":0,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"Ground-GND\",\"uuid\":\"eb28a355c59d66bf\",\"source\":\"\"}","FootprintName":null},"zIndex":211,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":23131,"id":"3b45b2be6715552b"}||{"x":640,"y":245,"rotation":0,"color":null,"fontFamily":null,"fontSize":10,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"14fd618fe5bfbd95","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"75d220a8a4fd760c","zIndex":5,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":23132,"id":"91fcd861d67752df"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"eb28a355c59d66bf","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"75d220a8a4fd760c","zIndex":8,"yAxisDirection":"up"}|
@@ -1896,61 +1762,15 @@
 {"type":"ATTR","ticket":23138,"id":"ad4ced241ef2bd52"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"3D Model Title","fillColor":null,"parentId":"75d220a8a4fd760c","zIndex":12,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":23139,"id":"a3a1682aeae44c64"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"3D Model Transform","fillColor":null,"parentId":"75d220a8a4fd760c","zIndex":13,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":23163,"id":"dc7505f950cd4b08"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"ae8a3b15c622d5ae","zIndex":2,"yAxisDirection":"up"}|
-{"type":"ATTR","ticket":23167,"id":"ef67a8a864882de4"}|||
-{"type":"ATTR","ticket":23187,"id":"16e15e97ff23dc94"}|||
-{"type":"ATTR","ticket":23188,"id":"b699f6d45a973aec"}|||
 {"type":"ATTR","ticket":23201,"id":"35f99f5143b9db04"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"679a3c870c8e42fa","zIndex":2,"yAxisDirection":"up"}|
-{"type":"ATTR","ticket":23205,"id":"cb4d8144431c1a74"}|||
-{"type":"ATTR","ticket":23225,"id":"94ced8f792b27528"}|||
-{"type":"ATTR","ticket":23226,"id":"5a1f5245f3f77822"}|||
-{"type":"ATTR","ticket":23269,"id":"1b9e8ebbdb4a4e4d"}|||
-{"type":"ATTR","ticket":23274,"id":"974da54696524991"}|||
-{"type":"ATTR","ticket":23279,"id":"f402a714bf2fd556"}|||
-{"type":"ATTR","ticket":23280,"id":"fa5b4f1492931cb5"}|||
-{"type":"COMPONENT","ticket":23299,"id":"83e88d4e1545def9"}|||
-{"type":"ATTR","ticket":23300,"id":"a877c46b0e5e18fe"}|||
-{"type":"ATTR","ticket":23301,"id":"900b6bfc260690dc"}|||
-{"type":"ATTR","ticket":23302,"id":"4e08e98f4c97f6ba"}|||
-{"type":"ATTR","ticket":23303,"id":"c4f3b62792f9aca0"}|||
-{"type":"ATTR","ticket":23304,"id":"96c90c8a2afef023"}|||
-{"type":"ATTR","ticket":23305,"id":"4b52aa5bb894df85"}|||
-{"type":"ATTR","ticket":23306,"id":"841852d48b6b8aad"}|||
-{"type":"ATTR","ticket":23307,"id":"aa29eab559440ea6"}|||
-{"type":"ATTR","ticket":23308,"id":"19682178c03ad033"}|||
-{"type":"ATTR","ticket":23323,"id":"4ceac6b6e26f2e9d"}|||
-{"type":"ATTR","ticket":23327,"id":"483a6a32394d7c81"}|||
-{"type":"ATTR","ticket":23339,"id":"37978581a0b4ddc3"}|||
 {"type":"ATTR","ticket":23343,"id":"7d31bbcc24edf547"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"8940a4a9a7b66862","zIndex":15,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":23355,"id":"dd5ac110b4260b88"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"14359bf820d57f23","zIndex":4,"yAxisDirection":"up"}|
-{"type":"ATTR","ticket":23359,"id":"a472d519a124f5f0"}|||
-{"type":"ATTR","ticket":23371,"id":"e1d9ac0f943ef114"}|||
 {"type":"ATTR","ticket":23375,"id":"d67fd7e654973b02"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"13af25076d80dedc","zIndex":6,"yAxisDirection":"up"}|
-{"type":"ATTR","ticket":23395,"id":"70d0ab244656e7b4"}|||
-{"type":"ATTR","ticket":46355,"id":"a4355e950729a036"}|||
-{"type":"ATTR","ticket":23448,"id":"02fec36eb940f82a"}|||
 {"type":"ATTR","ticket":23452,"id":"7cb77cde086a7ca4"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"3c5ccc17be0fea85","zIndex":5,"yAxisDirection":"up"}|
-{"type":"ATTR","ticket":23465,"id":"75b0b4596457a5a7"}|||
-{"type":"ATTR","ticket":23469,"id":"8a62fad4ad0d336d"}|||
 {"type":"ATTR","ticket":23498,"id":"0d872437778f736b"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"b0d7ebb22062f48d","zIndex":5,"yAxisDirection":"up"}|
-{"type":"ATTR","ticket":23502,"id":"bc6fe5e04e06b2f4"}|||
-{"type":"ATTR","ticket":23577,"id":"714588be8db4d25b"}|||
-{"type":"ATTR","ticket":23581,"id":"85d0ac8566188cec"}|||
 {"type":"ATTR","ticket":23659,"id":"a1ad2b1478518d70"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"3f5ae1e13bfaac4b","zIndex":2,"yAxisDirection":"up"}|
-{"type":"ATTR","ticket":23663,"id":"c1c9ff3d0b8a18cd"}|||
-{"type":"ATTR","ticket":23674,"id":"3edd6b3e58173065"}|||
 {"type":"ATTR","ticket":23678,"id":"0b0be3fc595f3a4e"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"a19bdf869fd20ed2","zIndex":2,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":23689,"id":"8f805672a494e14b"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"008caee8c589cff0","zIndex":2,"yAxisDirection":"up"}|
-{"type":"ATTR","ticket":44896,"id":"03463dcd6fe6e1aa"}|||
-{"type":"COMPONENT","ticket":23757,"id":"70f7f6df03f788ba"}|||
-{"type":"ATTR","ticket":23758,"id":"4da335b2b65e7c31"}|||
-{"type":"ATTR","ticket":23759,"id":"aa6bd0f1c5a6b62f"}|||
-{"type":"ATTR","ticket":23760,"id":"86c6c8a4d566bbbd"}|||
-{"type":"ATTR","ticket":23761,"id":"aee580212ee0ab89"}|||
-{"type":"ATTR","ticket":23762,"id":"96612e3c43cbe8fd"}|||
-{"type":"ATTR","ticket":23763,"id":"50e3ee683c1ddb8e"}|||
-{"type":"ATTR","ticket":23764,"id":"c9c39e101002683b"}|||
-{"type":"ATTR","ticket":23765,"id":"d2d93bbee9deb503"}|||
-{"type":"ATTR","ticket":23766,"id":"b1bfa2d4ce164fb6"}|||
 {"type":"COMPONENT","ticket":23979,"id":"1b8289330708e9fb"}||{"partId":"pid8a0e77bacb214e","x":235,"y":745,"rotation":180,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"Ground-GND\",\"uuid\":\"eb28a355c59d66bf\",\"source\":\"\"}","FootprintName":null},"zIndex":221,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":23980,"id":"cb094b7540e5fe7e"}||{"x":235,"y":775,"rotation":0,"color":null,"fontFamily":null,"fontSize":10,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":"RIGHT_TOP","value":"14fd618fe5bfbd95","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"1b8289330708e9fb","zIndex":5,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":23981,"id":"eef9bd115adeb669"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"eb28a355c59d66bf","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"1b8289330708e9fb","zIndex":8,"yAxisDirection":"up"}|
@@ -1961,103 +1781,19 @@
 {"type":"ATTR","ticket":23986,"id":"90d82cf291fd3a6a"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"3D Model","fillColor":null,"parentId":"1b8289330708e9fb","zIndex":11,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":23987,"id":"3282c4b9d1269f14"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"3D Model Title","fillColor":null,"parentId":"1b8289330708e9fb","zIndex":12,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":23988,"id":"a407cd483437827a"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"3D Model Transform","fillColor":null,"parentId":"1b8289330708e9fb","zIndex":13,"yAxisDirection":"up"}|
-{"type":"LINE","ticket":24219,"id":"4034e1ea6517fdfb"}|||
-{"type":"LINE","ticket":24239,"id":"464484ef9b52e77f"}|||
 {"type":"ATTR","ticket":24318,"id":"279bb788e727852c"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"e02eaf12e0b7566e","zIndex":2,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":24358,"id":"9bf16d6e8b890d03"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"61cda51730e5871f","zIndex":2,"yAxisDirection":"up"}|
 {"type":"LINE","ticket":24540,"id":"9a302fdcba352b97"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":185,"startY":615,"endX":185,"endY":565,"lineGroup":"3c5ccc17be0fea85","yAxisDirection":"up"}|
 {"type":"LINE","ticket":24541,"id":"aead7deadbe056d4"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":145,"startY":565,"endX":185,"endY":565,"lineGroup":"3c5ccc17be0fea85","yAxisDirection":"up"}|
 {"type":"LINE","ticket":24542,"id":"2ac3a93640932cd7"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":185,"startY":565,"endX":345,"endY":565,"lineGroup":"3c5ccc17be0fea85","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":24544,"id":"85e36507c0778d84"}||{"x":177,"y":565,"rotation":0,"color":null,"fontFamily":null,"fontSize":6,"fontWeight":null,"italic":null,"underline":null,"align":"RIGHT_BOTTOM","value":"RXN","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"3c5ccc17be0fea85","zIndex":6,"locked":false,"yAxisDirection":"up"}|
-{"type":"LINE","ticket":24556,"id":"1f3395f8a483659b"}|||
 {"type":"LINE","ticket":24559,"id":"b7aff7502b5695dd"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":220,"startY":545,"endX":345,"endY":545,"lineGroup":"b0d7ebb22062f48d","yAxisDirection":"up"}|
 {"type":"LINE","ticket":24560,"id":"09e9fbe84a59a9c2"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":220,"startY":615,"endX":220,"endY":545,"lineGroup":"b0d7ebb22062f48d","yAxisDirection":"up"}|
-{"type":"ATTR","ticket":24562,"id":"22d6203a576040e9"}|||
-{"type":"LINE","ticket":24571,"id":"12994171dc1dd1c7"}|||
-{"type":"LINE","ticket":24572,"id":"9ee12f5abd777bc0"}|||
-{"type":"LINE","ticket":24575,"id":"c68529b8ec23439b"}|||
-{"type":"LINE","ticket":24576,"id":"b6bc0bfc3e6bd020"}|||
-{"type":"ATTR","ticket":24578,"id":"0f10b12e2c013432"}|||
 {"type":"LINE","ticket":24634,"id":"f4c2582b0eb0f783"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":235,"startY":745,"endX":235,"endY":730,"lineGroup":"13af25076d80dedc","yAxisDirection":"up"}|
-{"type":"ATTR","ticket":24635,"id":"684929d933b26de6"}|||
-{"type":"COMPONENT","ticket":24667,"id":"4457601d89857146"}|||
-{"type":"ATTR","ticket":24668,"id":"3e0698971ab6d09b"}|||
-{"type":"ATTR","ticket":24669,"id":"a27a3c4da756f16f"}|||
-{"type":"ATTR","ticket":24670,"id":"baedc81cda2057f6"}|||
-{"type":"ATTR","ticket":24671,"id":"0b901c9f84b08b8d"}|||
-{"type":"ATTR","ticket":24672,"id":"e928ed2e16c88a6e"}|||
-{"type":"ATTR","ticket":24673,"id":"6915b9a14e6e63c5"}|||
-{"type":"ATTR","ticket":24674,"id":"ea2ffb4c90f5c2d1"}|||
-{"type":"ATTR","ticket":24675,"id":"7b6fb7f898c5e250"}|||
-{"type":"ATTR","ticket":24676,"id":"ea8329c4e7342b91"}|||
-{"type":"ATTR","ticket":24677,"id":"76168115336541f7"}|||
-{"type":"ATTR","ticket":24678,"id":"3dbf0fe615a3927b"}|||
-{"type":"ATTR","ticket":24679,"id":"474d2e4a637ac20f"}|||
-{"type":"ATTR","ticket":24680,"id":"36ab2647ee5a97be"}|||
-{"type":"ATTR","ticket":24681,"id":"e4d22232027d3b4a"}|||
-{"type":"ATTR","ticket":24682,"id":"de4e4fe301b1b994"}|||
-{"type":"ATTR","ticket":24683,"id":"8f0e2f0d6a3d22de"}|||
-{"type":"ATTR","ticket":24684,"id":"b35205e7d6a83831"}|||
-{"type":"ATTR","ticket":24685,"id":"2f2031e129326a95"}|||
-{"type":"ATTR","ticket":24686,"id":"a2804e892253cdbc"}|||
-{"type":"ATTR","ticket":24687,"id":"16b7f4dd9abd07c0"}|||
-{"type":"ATTR","ticket":24688,"id":"c51e91b61720ac75"}|||
-{"type":"ATTR","ticket":24689,"id":"f3e66d8220cf8b3c"}|||
-{"type":"ATTR","ticket":24690,"id":"377bb862521d1f22"}|||
-{"type":"ATTR","ticket":24691,"id":"bcbe8e2745d43d88"}|||
-{"type":"ATTR","ticket":24692,"id":"f957ed65be2c36ac"}|||
-{"type":"ATTR","ticket":24698,"id":"4282ac0254846634"}|||
-{"type":"ATTR","ticket":24699,"id":"e52a98d92f666c5d"}|||
-{"type":"ATTR","ticket":24702,"id":"529183f47f0965a3"}|||
-{"type":"ATTR","ticket":24726,"id":"37af2922a8fda1ff"}|||
-{"type":"ATTR","ticket":24727,"id":"5b68516471797b63"}|||
-{"type":"ATTR","ticket":24728,"id":"3da5aec1f8b45a68"}|||
-{"type":"ATTR","ticket":24729,"id":"dfaae8ceb2fbaee6"}|||
-{"type":"ATTR","ticket":24730,"id":"7d4d637fed5119cc"}|||
-{"type":"ATTR","ticket":24731,"id":"7b9b6569dd7cddfb"}|||
-{"type":"WIRE","ticket":24752,"id":"f0a6e8ed99d3d568"}|||
-{"type":"LINE","ticket":24753,"id":"98a36a66e25fd48e"}|||
-{"type":"ATTR","ticket":24754,"id":"45bae54a87aa37a7"}|||
-{"type":"ATTR","ticket":24755,"id":"79c4a69c870fea8f"}|||
-{"type":"WIRE","ticket":24757,"id":"96b42350ecb8657c"}|||
-{"type":"LINE","ticket":24758,"id":"edf122d0edc8bf88"}|||
-{"type":"LINE","ticket":24759,"id":"1308241cb9564af5"}|||
-{"type":"LINE","ticket":24760,"id":"81285bc2fc6d921c"}|||
-{"type":"ATTR","ticket":24761,"id":"051a6cd2f52294a1"}|||
-{"type":"WIRE","ticket":24767,"id":"d797f2fc54d40c54"}|||
-{"type":"LINE","ticket":24768,"id":"4965463e54346643"}|||
-{"type":"ATTR","ticket":24769,"id":"33ec1fa02159a402"}|||
-{"type":"ATTR","ticket":24795,"id":"2377cec21e4d49ad"}|||
-{"type":"ATTR","ticket":24796,"id":"bafdcb855a022836"}|||
-{"type":"ATTR","ticket":24797,"id":"a072720e576c2e38"}|||
-{"type":"LINE","ticket":24801,"id":"61508530efea4627"}|||
-{"type":"LINE","ticket":24802,"id":"282c002eea5e071a"}|||
-{"type":"ATTR","ticket":24803,"id":"b39add124621b6d9"}|||
 {"type":"LINE","ticket":24807,"id":"51516f32394933d8"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":285,"startY":730,"endX":235,"endY":730,"lineGroup":"13af25076d80dedc","yAxisDirection":"up"}|
 {"type":"LINE","ticket":24808,"id":"5369fe9332b22ced"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":285,"startY":730,"endX":285,"endY":655,"lineGroup":"13af25076d80dedc","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":24809,"id":"238feb2cd82eee60"}||{"x":285,"y":692.5,"rotation":90,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"13af25076d80dedc","zIndex":7,"yAxisDirection":"up"}|
 {"type":"LINE","ticket":24825,"id":"6fca6d113b42ba9b"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":185,"startY":730,"endX":235,"endY":730,"lineGroup":"13af25076d80dedc","yAxisDirection":"up"}|
-{"type":"LINE","ticket":24829,"id":"3e995fc616da61d2"}|||
-{"type":"LINE","ticket":24830,"id":"0aae8cc782ab327e"}|||
-{"type":"LINE","ticket":46358,"id":"e7abce007f405221"}|||
-{"type":"LINE","ticket":46350,"id":"347c3de42760bb4d"}|||
-{"type":"LINE","ticket":46351,"id":"e6231cc740e95b04"}|||
-{"type":"LINE","ticket":46352,"id":"f42c8895c89a98b2"}|||
-{"type":"LINE","ticket":46353,"id":"df7c560f38a8b33a"}|||
-{"type":"LINE","ticket":46354,"id":"1b8c6575691ddda7"}|||
-{"type":"ATTR","ticket":46356,"id":"6bbf32aac18d6c47"}|||
-{"type":"ATTR","ticket":46357,"id":"8236c8d337817b52"}|||
-{"type":"LINE","ticket":46365,"id":"7fa7c94eff53f703"}|||
-{"type":"ATTR","ticket":46362,"id":"0a7d9e9f8ad0a9c1"}|||
-{"type":"ATTR","ticket":46369,"id":"b232b9e589809188"}|||
-{"type":"LINE","ticket":25025,"id":"dde2da80c9804731"}|||
-{"type":"LINE","ticket":46360,"id":"81743b8b1d3267af"}|||
-{"type":"LINE","ticket":46361,"id":"ad866339a684166f"}|||
-{"type":"ATTR","ticket":46364,"id":"fcef6ff199b20043"}|||
-{"type":"LINE","ticket":25038,"id":"5b3b8d8f23ce8711"}|||
-{"type":"LINE","ticket":46367,"id":"f747548f3e523dd4"}|||
-{"type":"LINE","ticket":46368,"id":"73ec0bad28184379"}|||
-{"type":"ATTR","ticket":46371,"id":"5edaad2c71e8eb9e"}|||
 {"type":"LINE","ticket":25190,"id":"59d63f38dc1efa1f"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":285,"startY":515,"endX":285,"endY":445,"lineGroup":"14359bf820d57f23","yAxisDirection":"up"}|
 {"type":"LINE","ticket":25191,"id":"8a27734818279858"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":285,"startY":625,"endX":285,"endY":515,"lineGroup":"14359bf820d57f23","yAxisDirection":"up"}|
 {"type":"LINE","ticket":25192,"id":"76dc0aaac1aed433"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":440,"startY":515,"endX":285,"endY":515,"lineGroup":"14359bf820d57f23","yAxisDirection":"up"}|
@@ -2066,17 +1802,10 @@
 {"type":"LINE","ticket":25267,"id":"86896d3d6a70e26f"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":220,"startY":370,"endX":185,"endY":370,"lineGroup":"8940a4a9a7b66862","yAxisDirection":"up"}|
 {"type":"LINE","ticket":25268,"id":"d2d0c946f3ea8945"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":185,"startY":405,"endX":185,"endY":370,"lineGroup":"8940a4a9a7b66862","yAxisDirection":"up"}|
 {"type":"LINE","ticket":25269,"id":"caf0345faf01ba85"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":185,"startY":355,"endX":185,"endY":370,"lineGroup":"8940a4a9a7b66862","yAxisDirection":"up"}|
-{"type":"ATTR","ticket":25271,"id":"54581846ba43ad22"}|||
-{"type":"ATTR","ticket":25272,"id":"53c55d3375e6c5a1"}|||
-{"type":"LINE","ticket":25289,"id":"dc0c90f5ad1034b1"}|||
-{"type":"LINE","ticket":25290,"id":"110a07f554775241"}|||
 {"type":"LINE","ticket":25297,"id":"6cc368ffd3aebc77"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":150,"startY":355,"endX":185,"endY":355,"lineGroup":"8940a4a9a7b66862","yAxisDirection":"up"}|
 {"type":"LINE","ticket":25298,"id":"e46d239fa06a5df2"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":185,"startY":315,"endX":185,"endY":355,"lineGroup":"8940a4a9a7b66862","yAxisDirection":"up"}|
-{"type":"ATTR","ticket":25302,"id":"e241e1edcb0934b6"}|||
-{"type":"LINE","ticket":25309,"id":"ca07c0d5194a36fb"}|||
 {"type":"LINE","ticket":25318,"id":"8f6438b9f27c07eb"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":150,"startY":315,"endX":185,"endY":315,"lineGroup":"8940a4a9a7b66862","yAxisDirection":"up"}|
 {"type":"LINE","ticket":25319,"id":"9d4a70f237e31d0d"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":285,"startY":370,"endX":285,"endY":405,"lineGroup":"8940a4a9a7b66862","yAxisDirection":"up"}|
-{"type":"ATTR","ticket":25324,"id":"8b28be320d0b5cd2"}|||
 {"type":"COMPONENT","ticket":25327,"id":"5d57eaad62805dfa"}||{"partId":"pid8a0e77bacb214e","x":100,"y":355,"rotation":270,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"Ground-GND\",\"uuid\":\"eb28a355c59d66bf\",\"source\":\"\"}","FootprintName":null},"zIndex":241,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":25328,"id":"fe5e75cb9f27bca3"}||{"x":70,"y":355,"rotation":90,"color":null,"fontFamily":null,"fontSize":10,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":"RIGHT_TOP","value":"14fd618fe5bfbd95","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"5d57eaad62805dfa","zIndex":5,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":25329,"id":"6ee076d7337dcb05"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"eb28a355c59d66bf","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"5d57eaad62805dfa","zIndex":8,"yAxisDirection":"up"}|
@@ -2099,7 +1828,6 @@
 {"type":"ATTR","ticket":25349,"id":"35e8e32908faaec8"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"3D Model Transform","fillColor":null,"parentId":"509c6b08e6fe338c","zIndex":13,"yAxisDirection":"up"}|
 {"type":"LINE","ticket":25405,"id":"94dc0589c180987e"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":185,"startY":270,"endX":185,"endY":315,"lineGroup":"8940a4a9a7b66862","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":25409,"id":"d14864da178f800f"}||{"x":185,"y":270,"rotation":90,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":"LEFT_BOTTOM","value":"W_3V3A","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"8940a4a9a7b66862","zIndex":16,"yAxisDirection":"up"}|
-{"type":"ATTR","ticket":25443,"id":"0df26c4744f6d242"}|||
 {"type":"COMPONENT","ticket":25469,"id":"e3cb8bd88ff738d2"}||{"partId":"RC0402FR-071ML.1","x":680,"y":310,"rotation":180,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[{\"name\":\"0603WAF1004T5E\",\"uuid\":\"d195a328cef11f3b\",\"source\":\"\"}]","DeviceName":"{\"name\":\"\",\"source\":\"\",\"uuid\":\"e7533f07968ced2c\"}","FootprintName":"{\"uuid\":\"db348d5b33fcf981\",\"name\":\"R0402\",\"source\":\"\"}","pinClass":{},"differentialPairClass":{},"Symbols":"[]"},"zIndex":249,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":25470,"id":"383c512e1345005b"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":false,"italic":false,"underline":false,"align":"LEFT_BOTTOM","value":"124110e78bcc4538","keyVisible":null,"valueVisible":null,"key":"Symbol","fillColor":null,"parentId":"e3cb8bd88ff738d2","zIndex":8,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":25471,"id":"ddf39eaeaecb1178"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Device","fillColor":null,"parentId":"e3cb8bd88ff738d2","zIndex":5,"yAxisDirection":"up"}|
@@ -2110,48 +1838,10 @@
 {"type":"ATTR","ticket":25476,"id":"5c5c093f3939353f"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Reuse Block","fillColor":null,"parentId":"e3cb8bd88ff738d2","zIndex":12,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":25477,"id":"ab2f3687f817d875"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Group ID","fillColor":null,"parentId":"e3cb8bd88ff738d2","zIndex":13,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":25478,"id":"66f49d52e7ccf6b4"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Channel ID","fillColor":null,"parentId":"e3cb8bd88ff738d2","zIndex":14,"yAxisDirection":"up"}|
-{"type":"LINE","ticket":25530,"id":"8c3209afb73720ea"}|||
 {"type":"ATTR","ticket":25531,"id":"3a7637424bb7647d"}||{"x":640,"y":320,"rotation":90,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"2c8c9eeb9f9af7d9","zIndex":6,"yAxisDirection":"up"}|
 {"type":"LINE","ticket":25553,"id":"677302f1b081deec"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":640,"startY":310,"endX":640,"endY":350,"lineGroup":"2c8c9eeb9f9af7d9","yAxisDirection":"up"}|
 {"type":"LINE","ticket":25588,"id":"d37ba9b9624e81bc"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":660,"startY":310,"endX":640,"endY":310,"lineGroup":"2c8c9eeb9f9af7d9","yAxisDirection":"up"}|
 {"type":"LINE","ticket":25589,"id":"6989467a2907492e"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":640,"startY":275,"endX":640,"endY":310,"lineGroup":"2c8c9eeb9f9af7d9","yAxisDirection":"up"}|
-{"type":"LINE","ticket":25596,"id":"4c70d3a0e37db607"}|||
-{"type":"LINE","ticket":25597,"id":"ce1aa84c8c007dda"}|||
-{"type":"ATTR","ticket":25598,"id":"397e9c2c97020786"}|||
-{"type":"LINE","ticket":25607,"id":"64223c4e2283363b"}|||
-{"type":"LINE","ticket":25608,"id":"953437035d2d9dd4"}|||
-{"type":"ATTR","ticket":25621,"id":"1922e6472bd030f4"}|||
-{"type":"ATTR","ticket":25622,"id":"4801ffe37b433a27"}|||
-{"type":"ATTR","ticket":25623,"id":"0af1b62392a76e8b"}|||
-{"type":"ATTR","ticket":25626,"id":"b58173090f8f7689"}|||
-{"type":"LINE","ticket":25628,"id":"50dea4ce8cf818b6"}|||
-{"type":"LINE","ticket":25629,"id":"09bb421495070910"}|||
-{"type":"LINE","ticket":44850,"id":"96e1a73f850c7488"}|||
-{"type":"LINE","ticket":44851,"id":"4ff040a3d13b0897"}|||
-{"type":"LINE","ticket":44852,"id":"ac2e470628222f63"}|||
-{"type":"LINE","ticket":44853,"id":"9f3e5442b1f37626"}|||
-{"type":"LINE","ticket":44854,"id":"d0af8e923bb93590"}|||
-{"type":"LINE","ticket":44855,"id":"b3866e98873cb4c1"}|||
-{"type":"LINE","ticket":44856,"id":"11943003589b385c"}|||
-{"type":"LINE","ticket":44857,"id":"68934e161d2bf362"}|||
-{"type":"LINE","ticket":44858,"id":"180d469f176b9e20"}|||
-{"type":"LINE","ticket":44859,"id":"0621a91bbe53cda2"}|||
-{"type":"LINE","ticket":44860,"id":"38d6c7aa0719448b"}|||
-{"type":"LINE","ticket":44861,"id":"36acb198a2eff580"}|||
-{"type":"LINE","ticket":44862,"id":"4ab06ace0ecc78d0"}|||
-{"type":"LINE","ticket":44863,"id":"acb5d7757abff702"}|||
-{"type":"LINE","ticket":44864,"id":"e430355cb8e1f0f9"}|||
-{"type":"LINE","ticket":44865,"id":"78328e633263f5cf"}|||
-{"type":"LINE","ticket":44866,"id":"f95776b6c2e516eb"}|||
-{"type":"ATTR","ticket":44870,"id":"f81a2fa712bfe725"}|||
-{"type":"ATTR","ticket":44868,"id":"eda1926835bc4361"}|||
-{"type":"COMPONENT","ticket":44899,"id":"7f0520581c50c9bf"}|||
-{"type":"ATTR","ticket":44900,"id":"d4b7e757291dc125"}|||
-{"type":"ATTR","ticket":44903,"id":"5cc388ba2611db8a"}|||
-{"type":"ATTR","ticket":44904,"id":"cecaf41d2db3a671"}|||
-{"type":"ATTR","ticket":44901,"id":"2be0b7be6f220e01"}|||
-{"type":"ATTR","ticket":44902,"id":"9c3c1e702288a2ba"}|||
-{"type":"LINE","ticket":44867,"id":"e07fd80bbd15867b"}|||
 {"type":"COMPONENT","ticket":26543,"id":"b274f1aede5361b9"}||{"partId":"1","x":825,"y":610,"rotation":270,"isMirror":false,"attrs":{"Footprints":"[]","Devices":"[]","DeviceName":"{\"name\":\"GND\",\"uuid\":\"6997ed84d0f1023d\",\"source\":\"\"}","FootprintName":null},"zIndex":156,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":26544,"id":"ece9c543d36d90f8"}||{"x":825,"y":-1390,"rotation":0,"color":null,"fontFamily":null,"fontSize":6.75,"fontWeight":false,"italic":false,"underline":false,"align":"LEFT_BOTTOM","value":"0262afe77f34d4f6","keyVisible":false,"valueVisible":false,"key":"Symbol","fillColor":null,"parentId":"b274f1aede5361b9","zIndex":6,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":26545,"id":"971c64638c05616a"}||{"x":825,"y":-1390,"rotation":0,"color":null,"fontFamily":null,"fontSize":6.75,"fontWeight":false,"italic":false,"underline":false,"align":"LEFT_BOTTOM","value":"","keyVisible":false,"valueVisible":false,"key":"Device","fillColor":null,"parentId":"b274f1aede5361b9","zIndex":8,"locked":false,"yAxisDirection":"up"}|
@@ -2179,143 +1869,26 @@
 {"type":"ATTR","ticket":45011,"id":"8c5a9b180e97a201"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":6.75,"fontWeight":false,"italic":false,"underline":false,"align":null,"value":"网口转SPI_W5500","keyVisible":false,"valueVisible":false,"key":"DesignItemID","fillColor":null,"parentId":"be9cdc369525a007","zIndex":23,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":45012,"id":"790d3650bc24ea21"}||{"x":null,"y":null,"rotation":0,"color":null,"fontFamily":null,"fontSize":6.75,"fontWeight":false,"italic":false,"underline":false,"align":null,"value":"Schlib1_Grid100mil","keyVisible":false,"valueVisible":false,"key":"LibraryName","fillColor":null,"parentId":"be9cdc369525a007","zIndex":24,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":26569,"id":"0966a300954e1580"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":null,"valueVisible":null,"key":"Description","fillColor":null,"parentId":"be9cdc369525a007","zIndex":25,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":44872,"id":"a974741c9f8e68d5"}|||
-{"type":"LINE","ticket":44882,"id":"01170ef4ecbb99a5"}|||
-{"type":"LINE","ticket":44873,"id":"399fb2143bc419a4"}|||
-{"type":"LINE","ticket":44874,"id":"80c951fce7a9ce76"}|||
-{"type":"LINE","ticket":44875,"id":"99768a67b6177f0f"}|||
-{"type":"LINE","ticket":44876,"id":"bf25b2fb81877926"}|||
-{"type":"LINE","ticket":44877,"id":"ed7a1e3a68b72073"}|||
-{"type":"LINE","ticket":44878,"id":"783fe47544191951"}|||
-{"type":"LINE","ticket":44879,"id":"903630d938d57ba1"}|||
-{"type":"ATTR","ticket":44881,"id":"6d0ca5c2e97aff94"}|||
-{"type":"ATTR","ticket":44880,"id":"3c7ddb5950a46275"}|||
-{"type":"ATTR","ticket":26581,"id":"7c708c27bca69ff6"}|||
 {"type":"WIRE","ticket":26585,"id":"5f62468f4ae56728"}||{"zIndex":1400,"locked":false}|
 {"type":"LINE","ticket":26586,"id":"9e6645719f04b11c"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":"SOLID","strokeWidth":1,"startX":1005,"startY":640,"endX":1005,"endY":650,"lineGroup":"5f62468f4ae56728","yAxisDirection":"up"}|
 {"type":"LINE","ticket":26587,"id":"8cd3668f7b133acb"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":"SOLID","strokeWidth":1,"startX":955,"startY":640,"endX":1005,"endY":640,"lineGroup":"5f62468f4ae56728","yAxisDirection":"up"}|
 {"type":"LINE","ticket":26588,"id":"1a22fc8f4edeae79"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":"SOLID","strokeWidth":1,"startX":1005,"startY":650,"endX":1005,"endY":670,"lineGroup":"5f62468f4ae56728","yAxisDirection":"up"}|
 {"type":"LINE","ticket":26589,"id":"ed3559e1c9b30fa5"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":"SOLID","strokeWidth":1,"startX":955,"startY":650,"endX":1005,"endY":650,"lineGroup":"5f62468f4ae56728","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":26590,"id":"8f3e05bc1bef90ca"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"5f62468f4ae56728","zIndex":5,"yAxisDirection":"up"}|
-{"type":"ATTR","ticket":26591,"id":"787e17dd9133d2ef"}|||
 {"type":"WIRE","ticket":26594,"id":"f01bb673610b2bd2"}||{"zIndex":1398,"locked":false}|
 {"type":"LINE","ticket":26595,"id":"e2af3203394b3075"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":"SOLID","strokeWidth":1,"startX":845,"startY":620,"endX":825,"endY":620,"lineGroup":"f01bb673610b2bd2","yAxisDirection":"up"}|
 {"type":"LINE","ticket":26596,"id":"b5ce3afc980a971d"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":"SOLID","strokeWidth":1,"startX":825,"startY":640,"endX":845,"endY":640,"lineGroup":"f01bb673610b2bd2","yAxisDirection":"up"}|
 {"type":"LINE","ticket":26597,"id":"21ff5774ad162f2f"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":"SOLID","strokeWidth":1,"startX":825,"startY":620,"endX":825,"endY":640,"lineGroup":"f01bb673610b2bd2","yAxisDirection":"up"}|
 {"type":"LINE","ticket":26598,"id":"86752fa09f119df7"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":"SOLID","strokeWidth":1,"startX":825,"startY":610,"endX":825,"endY":620,"lineGroup":"f01bb673610b2bd2","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":26599,"id":"968857c6e3c4d40f"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"f01bb673610b2bd2","zIndex":5,"yAxisDirection":"up"}|
-{"type":"ATTR","ticket":26600,"id":"afac640c477a9b44"}|||
-{"type":"WIRE","ticket":44883,"id":"53cc2643153892e9"}|||
-{"type":"LINE","ticket":44886,"id":"c9c9340bce9d2d75"}|||
-{"type":"ATTR","ticket":44885,"id":"ad653b15d6d51fcb"}|||
-{"type":"ATTR","ticket":44884,"id":"0a08ad4d5a07ab45"}|||
-{"type":"ATTR","ticket":26607,"id":"4aebbd02d8f4099e"}|||
-{"type":"WIRE","ticket":44887,"id":"2deb6624fe0505c4"}|||
-{"type":"LINE","ticket":44890,"id":"1091287d73a409b0"}|||
-{"type":"ATTR","ticket":44889,"id":"13b77e184b460b5c"}|||
-{"type":"ATTR","ticket":44888,"id":"b265812a868ff505"}|||
-{"type":"ATTR","ticket":26615,"id":"bdec65d9fe9aa9c4"}|||
-{"type":"WIRE","ticket":44891,"id":"43eaa62ce9f8fc3f"}|||
-{"type":"LINE","ticket":44894,"id":"2eb4bccdf7c413a8"}|||
-{"type":"ATTR","ticket":44893,"id":"9f1b5ff55f5f1a2b"}|||
-{"type":"ATTR","ticket":44892,"id":"77ea3880c641dc90"}|||
-{"type":"ATTR","ticket":26623,"id":"0910455db02eca9e"}|||
 {"type":"WIRE","ticket":26627,"id":"b4e1e0474bfdcd3d"}||{"zIndex":1390,"locked":false}|
 {"type":"LINE","ticket":26628,"id":"de4063973b713774"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":"SOLID","strokeWidth":1,"startX":845,"startY":670,"endX":755,"endY":670,"lineGroup":"b4e1e0474bfdcd3d","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":26629,"id":"4d265f550f214808"}||{"x":755,"y":670,"rotation":0,"color":null,"fontFamily":null,"fontSize":10,"fontWeight":false,"italic":false,"underline":false,"align":"LEFT_BOTTOM","value":"SPI_CS","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"b4e1e0474bfdcd3d","zIndex":3,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":26630,"id":"ceb2ea28a7b50651"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"[]","keyVisible":null,"valueVisible":null,"key":"Relevance","fillColor":null,"parentId":"b4e1e0474bfdcd3d","zIndex":2,"yAxisDirection":"up"}|
-{"type":"ATTR","ticket":26631,"id":"9f8ff1c4b2f39d08"}|||
-{"type":"COMPONENT","ticket":27574,"id":"538bfd8f963e1e64"}|||
-{"type":"ATTR","ticket":27574,"id":"b8b898d7482d2e5e"}|||
-{"type":"ATTR","ticket":27574,"id":"c592f9873e439556"}|||
-{"type":"ATTR","ticket":27574,"id":"381cf5c13392c1c4"}|||
-{"type":"ATTR","ticket":27574,"id":"44446be4af8bc50b"}|||
-{"type":"ATTR","ticket":27574,"id":"13a71eb60db62880"}|||
-{"type":"ATTR","ticket":27574,"id":"138c4ca01d41df00"}|||
-{"type":"ATTR","ticket":27574,"id":"74a3dfbd91a7ba8b"}|||
-{"type":"ATTR","ticket":27574,"id":"1fcae23ce2b45307"}|||
-{"type":"ATTR","ticket":27574,"id":"880ee07af12e79e3"}|||
-{"type":"ATTR","ticket":27574,"id":"4c0a13acf9702c53"}|||
-{"type":"ATTR","ticket":27574,"id":"80d3eb3ee17d474d"}|||
-{"type":"ATTR","ticket":27574,"id":"13f4695f03c8ea1e"}|||
-{"type":"ATTR","ticket":27574,"id":"91cd97d66d33a5bd"}|||
-{"type":"ATTR","ticket":27574,"id":"9ade6124e1c03b41"}|||
-{"type":"ATTR","ticket":27574,"id":"40838749c1dc1dbf"}|||
-{"type":"ATTR","ticket":27574,"id":"da612e2edb9a29a6"}|||
-{"type":"ATTR","ticket":27574,"id":"7b17321a62b85bf4"}|||
-{"type":"ATTR","ticket":27574,"id":"2c6912302eb79a00"}|||
-{"type":"ATTR","ticket":27574,"id":"5d95772cbce5d7db"}|||
-{"type":"ATTR","ticket":27574,"id":"0f4dc59f2e46d1a8"}|||
-{"type":"ATTR","ticket":27574,"id":"661bc6b5ff340e1e"}|||
-{"type":"ATTR","ticket":27574,"id":"5c25254f032d6ead"}|||
-{"type":"ATTR","ticket":27574,"id":"3c846193691cc8c4"}|||
-{"type":"ATTR","ticket":27574,"id":"2ffb20cb2fbee7a1"}|||
-{"type":"ATTR","ticket":27574,"id":"bc96f176646bb702"}|||
-{"type":"ATTR","ticket":27574,"id":"e38f1a98d8bebd13"}|||
-{"type":"ATTR","ticket":27574,"id":"8802479bc9b078f5"}|||
-{"type":"ATTR","ticket":27574,"id":"520d99805b54dbdb"}|||
 {"type":"ATTR","ticket":27642,"id":"5e90e3c2ca91ab97"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Add into BOM","fillColor":null,"parentId":"7e829f5b30767c75","zIndex":3,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":27643,"id":"1ee531f139a9f07c"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Convert to PCB","fillColor":null,"parentId":"7e829f5b30767c75","zIndex":4,"locked":false,"yAxisDirection":"up"}|
-{"type":"COMPONENT","ticket":27659,"id":"91b26187de65871c"}|||
-{"type":"ATTR","ticket":27659,"id":"ed84160a5d53ec42"}|||
-{"type":"ATTR","ticket":27659,"id":"7b4c2d943fdfb1c5"}|||
-{"type":"ATTR","ticket":27659,"id":"6f354f52d63a626d"}|||
-{"type":"ATTR","ticket":27659,"id":"27bd6ce82d227c04"}|||
-{"type":"ATTR","ticket":27659,"id":"49d3820b65c24abe"}|||
-{"type":"ATTR","ticket":27659,"id":"c1035aeab5a16bcc"}|||
-{"type":"ATTR","ticket":27659,"id":"486b5f6481a751be"}|||
-{"type":"ATTR","ticket":27659,"id":"3cdcad2bd46ad9ac"}|||
-{"type":"ATTR","ticket":27659,"id":"c614d44f36892810"}|||
-{"type":"ATTR","ticket":27659,"id":"ed1b4374b49bd7d6"}|||
-{"type":"ATTR","ticket":27659,"id":"f5c3a4b6dfb39d7c"}|||
-{"type":"ATTR","ticket":27659,"id":"6108a5b6bc1f1b7d"}|||
-{"type":"ATTR","ticket":27659,"id":"2b6a91a4e5267b7f"}|||
-{"type":"ATTR","ticket":27659,"id":"cab0c6a2ec7110ae"}|||
-{"type":"ATTR","ticket":27659,"id":"3c1d8737ec290c6a"}|||
-{"type":"ATTR","ticket":27659,"id":"ad25d4e4f7bfa12d"}|||
-{"type":"ATTR","ticket":27659,"id":"a05f5504dc9be533"}|||
-{"type":"ATTR","ticket":27659,"id":"09a9571d1d443ea5"}|||
-{"type":"ATTR","ticket":27659,"id":"24fc33c38e662934"}|||
-{"type":"ATTR","ticket":27659,"id":"538b3efa2e7fc1f0"}|||
-{"type":"ATTR","ticket":27659,"id":"4a7198f7ec8f1e82"}|||
-{"type":"ATTR","ticket":27659,"id":"98a65b466f84a828"}|||
-{"type":"ATTR","ticket":27659,"id":"01ab92b5294e3484"}|||
-{"type":"ATTR","ticket":27659,"id":"d0f36ec44b96feef"}|||
-{"type":"ATTR","ticket":27659,"id":"72d9862e1517464e"}|||
-{"type":"ATTR","ticket":27659,"id":"0fe609bfc078fb65"}|||
-{"type":"ATTR","ticket":27659,"id":"a874ebe2e62b4b09"}|||
-{"type":"ATTR","ticket":27659,"id":"fb07cacedfa07cac"}|||
 {"type":"ATTR","ticket":27727,"id":"8c39db66798ef280"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Add into BOM","fillColor":null,"parentId":"b63f1a711610f7c1","zIndex":3,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":27728,"id":"180365607c112303"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Convert to PCB","fillColor":null,"parentId":"b63f1a711610f7c1","zIndex":4,"locked":false,"yAxisDirection":"up"}|
-{"type":"COMPONENT","ticket":27746,"id":"4e0bcb115914ffe7"}|||
-{"type":"ATTR","ticket":27746,"id":"e277b7b304683f45"}|||
-{"type":"ATTR","ticket":27746,"id":"33b469e94b56dca9"}|||
-{"type":"ATTR","ticket":27746,"id":"2a959249f9bbc29c"}|||
-{"type":"ATTR","ticket":27746,"id":"552209793cf74fc1"}|||
-{"type":"ATTR","ticket":27746,"id":"ce3b0e7c9418fca9"}|||
-{"type":"ATTR","ticket":27746,"id":"e98f11301303468d"}|||
-{"type":"ATTR","ticket":27746,"id":"ccab8b8809b851dd"}|||
-{"type":"ATTR","ticket":27746,"id":"a77e18bff7d42c5f"}|||
-{"type":"ATTR","ticket":27746,"id":"d4ae725d3c916764"}|||
-{"type":"ATTR","ticket":27746,"id":"5a8f9dbb4bce1519"}|||
-{"type":"ATTR","ticket":27746,"id":"bb49bcc658cf177f"}|||
-{"type":"ATTR","ticket":27746,"id":"b6ef4d49f60971e2"}|||
-{"type":"ATTR","ticket":27746,"id":"3ee7e1b8ab453dbe"}|||
-{"type":"ATTR","ticket":27746,"id":"6d921c39e3c84173"}|||
-{"type":"ATTR","ticket":27746,"id":"d186bf0ee54c361d"}|||
-{"type":"ATTR","ticket":27746,"id":"2fb7b8ab8ae686e5"}|||
-{"type":"ATTR","ticket":27746,"id":"f188aeabdcb78c79"}|||
-{"type":"ATTR","ticket":27746,"id":"d51da6397ae463d2"}|||
-{"type":"ATTR","ticket":27746,"id":"8e0ccdb420a27cf2"}|||
-{"type":"ATTR","ticket":27746,"id":"6e60496dcba238d7"}|||
-{"type":"ATTR","ticket":27746,"id":"f1780224f1c5e7a1"}|||
-{"type":"ATTR","ticket":27746,"id":"fd30187411ebc708"}|||
-{"type":"ATTR","ticket":27746,"id":"c235cfa9f81a3dd4"}|||
-{"type":"ATTR","ticket":27746,"id":"ba4ab88e9b81a54c"}|||
-{"type":"ATTR","ticket":27746,"id":"63942d5d7ddde151"}|||
-{"type":"ATTR","ticket":27746,"id":"35203ca1e4a5b348"}|||
-{"type":"ATTR","ticket":27746,"id":"86739cf508e9df4d"}|||
-{"type":"ATTR","ticket":27746,"id":"d73330078526974b"}|||
 {"type":"ATTR","ticket":27753,"id":"3db0b2f88f364dfc"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"LCSC Part Name","fillColor":null,"parentId":"e3cb8bd88ff738d2","zIndex":15,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":27754,"id":"60c06ec794114fd5"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Supplier Part","fillColor":null,"parentId":"e3cb8bd88ff738d2","zIndex":16,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":27755,"id":"3b99daf010ad9664"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Manufacturer","fillColor":null,"parentId":"e3cb8bd88ff738d2","zIndex":17,"yAxisDirection":"up"}|
@@ -2338,42 +1911,6 @@
 {"type":"ATTR","ticket":27814,"id":"a81c858c9616c020"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Add into BOM","fillColor":null,"parentId":"e3cb8bd88ff738d2","zIndex":3,"locked":false,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":27815,"id":"d5238ef0b7228fba"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Convert to PCB","fillColor":null,"parentId":"e3cb8bd88ff738d2","zIndex":4,"locked":false,"yAxisDirection":"up"}|
 {"type":"CANVAS","ticket":35445,"id":"CANVAS"}||{"originX":0,"originY":0,"yAxisDirection":"up"}|
-{"type":"COMPONENT","ticket":38436,"id":"4317c218c5743c9a"}|||
-{"type":"ATTR","ticket":38436,"id":"69c215a9df03bdec"}|||
-{"type":"ATTR","ticket":38436,"id":"006fe33d25b13744"}|||
-{"type":"ATTR","ticket":38436,"id":"a38456da836de360"}|||
-{"type":"ATTR","ticket":38436,"id":"238f2dfb2a438b83"}|||
-{"type":"ATTR","ticket":38436,"id":"fb5ec17611a13fff"}|||
-{"type":"ATTR","ticket":38436,"id":"7e1427e8d634cec9"}|||
-{"type":"ATTR","ticket":38436,"id":"ab1df5536c8867a0"}|||
-{"type":"ATTR","ticket":38436,"id":"3c4678287f4bc08e"}|||
-{"type":"ATTR","ticket":38436,"id":"8995054b1e01402a"}|||
-{"type":"ATTR","ticket":38436,"id":"39af1b4aa7a2f956"}|||
-{"type":"ATTR","ticket":38436,"id":"c4d3171de34e555c"}|||
-{"type":"ATTR","ticket":38436,"id":"39b14a7496b98700"}|||
-{"type":"ATTR","ticket":38436,"id":"a6f0c0340bdc621c"}|||
-{"type":"ATTR","ticket":38436,"id":"cc5e50d46458cb1d"}|||
-{"type":"ATTR","ticket":38436,"id":"d888124c09fde2a5"}|||
-{"type":"ATTR","ticket":38436,"id":"e9aa60b31aa484fd"}|||
-{"type":"ATTR","ticket":38436,"id":"2c006824c4da0df9"}|||
-{"type":"ATTR","ticket":38436,"id":"ca54e59b85c8539a"}|||
-{"type":"ATTR","ticket":38436,"id":"f791b062399864ec"}|||
-{"type":"ATTR","ticket":38436,"id":"91241a7033c2e2a5"}|||
-{"type":"ATTR","ticket":38436,"id":"60a82f0770200522"}|||
-{"type":"ATTR","ticket":38436,"id":"830559619fb91b47"}|||
-{"type":"ATTR","ticket":38436,"id":"50083044812f1fed"}|||
-{"type":"ATTR","ticket":38436,"id":"c504517f15581126"}|||
-{"type":"ATTR","ticket":38436,"id":"bc75a788b6fee29c"}|||
-{"type":"ATTR","ticket":38436,"id":"5b585b2ed864d68c"}|||
-{"type":"ATTR","ticket":38436,"id":"a2751f9e2a836313"}|||
-{"type":"ATTR","ticket":38436,"id":"729372315e6346ab"}|||
-{"type":"ATTR","ticket":44905,"id":"07cbb1b1d81e58bc"}|||
-{"type":"ATTR","ticket":44906,"id":"e82ddd3fcdd5c4f4"}|||
-{"type":"ATTR","ticket":44907,"id":"70e228ee6eafe1d5"}|||
-{"type":"ATTR","ticket":44908,"id":"3ab4e362c711b645"}|||
-{"type":"ATTR","ticket":44909,"id":"b9eb630270b755e2"}|||
-{"type":"ATTR","ticket":44910,"id":"71baf9774b37ae5f"}|||
-{"type":"ATTR","ticket":44911,"id":"5ad6689dc146778a"}|||
 {"type":"WIRE","ticket":44912,"id":"569e515229d83d0f"}||{"zIndex":1403}|
 {"type":"LINE","ticket":44913,"id":"a7a02173c409233f"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":400,"startY":475,"endX":440,"endY":475,"lineGroup":"569e515229d83d0f","yAxisDirection":"up"}|
 {"type":"LINE","ticket":44914,"id":"6e9a507862c3e062"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":400,"startY":490,"endX":400,"endY":475,"lineGroup":"569e515229d83d0f","yAxisDirection":"up"}|
@@ -2389,14 +1926,6 @@
 {"type":"ATTR","ticket":44924,"id":"d0068ef2df97d08c"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"3D Model","fillColor":null,"parentId":"0bac617101191b47","zIndex":20,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":44925,"id":"1eb39b13ccdd7039"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"3D Model Title","fillColor":null,"parentId":"0bac617101191b47","zIndex":21,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":44926,"id":"aaf638eabd42e060"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"3D Model Transform","fillColor":null,"parentId":"0bac617101191b47","zIndex":22,"yAxisDirection":"up"}|
-{"type":"WIRE","ticket":46373,"id":"5b092a67fb957157"}|||
-{"type":"LINE","ticket":46376,"id":"4db35b1fe325111b"}|||
-{"type":"ATTR","ticket":46375,"id":"7026b7080956202e"}|||
-{"type":"ATTR","ticket":46374,"id":"aceb74c25882f393"}|||
-{"type":"WIRE","ticket":46377,"id":"8e86aaf77a2c2520"}|||
-{"type":"LINE","ticket":46380,"id":"df249792621f0d89"}|||
-{"type":"ATTR","ticket":46379,"id":"0a7954ce1e9c73c9"}|||
-{"type":"ATTR","ticket":46378,"id":"71063b3b7bfc1573"}|||
 {"type":"WIRE","ticket":44935,"id":"08eea6b93bf6276f"}||{"zIndex":1407}|
 {"type":"LINE","ticket":44936,"id":"da17afbea27e7cae"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":440,"startY":445,"endX":410,"endY":445,"lineGroup":"08eea6b93bf6276f","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":44937,"id":"877d75b8a6aecc49"}||{"x":425,"y":445,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"08eea6b93bf6276f","zIndex":null,"yAxisDirection":"up"}|
@@ -2448,7 +1977,7 @@
 {"type":"ATTR","ticket":45017,"id":"c2f705b84836d6a7"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Supplier","fillColor":null,"parentId":"be9cdc369525a007","zIndex":28,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":45018,"id":"2709c29b2177bcb0"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":null,"keyVisible":null,"valueVisible":null,"key":"Supplier Part","fillColor":null,"parentId":"be9cdc369525a007","zIndex":29,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":45019,"id":"2ce4b8f2d812352c"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"Default","keyVisible":null,"valueVisible":null,"key":"PCB Layer","fillColor":null,"parentId":"be9cdc369525a007","zIndex":17,"yAxisDirection":"up"}|
-{"type":"ATTR","ticket":45020,"id":"2bbd06f8353614a6"}||{"parentId":"be9cdc369525a007-ie29","key":"NO_CONNECT","x":955,"y":630,"value":"yes","zIndex":33,"yAxisDirection":"up"}|
+{"type":"ATTR","ticket":45020,"id":"2bbd06f8353614a6"}||{"parentId":"be9cdc369525a007-ie29","key":"NO_CONNECT","x":955,"y":630,"value":"yes","zIndex":33,"yAxisDirection":"up","keyVisible":null,"valueVisible":null,"rotation":null,"color":null,"fillColor":null,"fontFamily":null,"fontSize":null,"underline":null,"italic":null,"fontWeight":null,"align":null}|
 {"type":"WIRE","ticket":46381,"id":"0f938f23fe7f0ebc"}||{"zIndex":1418}|
 {"type":"LINE","ticket":46382,"id":"b5de927b49e15e31"}||{"fillColor":null,"fillStyle":null,"strokeColor":null,"strokeStyle":null,"strokeWidth":null,"startX":255,"startY":555,"endX":440,"endY":555,"lineGroup":"0f938f23fe7f0ebc","yAxisDirection":"up"}|
 {"type":"ATTR","ticket":46383,"id":"362d1f2de0229419"}||{"x":347.5,"y":555,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"align":null,"value":"W_RCT","keyVisible":false,"valueVisible":true,"key":"NET","fillColor":null,"parentId":"0f938f23fe7f0ebc","zIndex":7,"yAxisDirection":"up"}|
@@ -2494,5 +2023,5 @@
 {"type":"ATTR","ticket":47039,"id":"960e34475d0ff0b2"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Add into BOM","fillColor":null,"parentId":"5d3e3599c3a2b15f","zIndex":6,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":47040,"id":"b6baf32b6808a514"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"yes","keyVisible":null,"valueVisible":null,"key":"Convert to PCB","fillColor":null,"parentId":"5d3e3599c3a2b15f","zIndex":7,"yAxisDirection":"up"}|
 {"type":"ATTR","ticket":47046,"id":"90f71e1b2122250a"}||{"x":null,"y":null,"rotation":null,"color":null,"fontFamily":null,"fontSize":null,"fontWeight":null,"italic":null,"underline":null,"strikeout":false,"align":null,"value":"Default","keyVisible":null,"valueVisible":null,"key":"PCB Layer","fillColor":null,"parentId":"5d3e3599c3a2b15f","zIndex":10,"yAxisDirection":"up"}|
-{"type":"TEXT","ticket":47142,"id":"361374883e3ee238"}||{"x":40,"y":790,"rotation":0,"color":null,"fontFamily":null,"fontSize":8,"fontWeight":false,"italic":false,"underline":false,"align":"LEFT_BOTTOM","value":"J6 接端机 W5500。8 脚接 GND，SH1、SH2 经 C86 与 R13 并联接地。指示灯经 R85、R86 接 ACTLED、LINKLED。\nU8 仅供替代调试，禁止与端机 W5500 同用片选。RX 串联 6.8 nF，RCT 不直连 3V3。","fillColor":null,"zIndex":1432,"yAxisDirection":"up"}|
-{"type":"TEXT","ticket":47143,"id":"10190f2355ba03ae"}||{"x":745,"y":745,"rotation":0,"color":null,"fontFamily":null,"fontSize":14,"fontWeight":false,"italic":false,"underline":false,"align":"LEFT_BOTTOM","value":"U8  W5500 备选模块（默认不焊）","fillColor":null,"zIndex":1433,"yAxisDirection":"up"}
+{"type":"TEXT","ticket":47142,"id":"361374883e3ee238"}||{"x":40,"y":790,"rotation":0,"color":null,"fontFamily":null,"fontSize":8,"fontWeight":false,"italic":false,"underline":false,"align":"LEFT_BOTTOM","value":"J6 接端机 W5500。8 脚接 GND，SH1、SH2 经 C86 与 R13 并联接地。指示灯经 R85、R86 接 ACTLED、LINKLED。\nU8 仅供替代调试，禁止与端机 W5500 同用片选。RX 串联 6.8 nF，RCT 不直连 3V3。","fillColor":null,"zIndex":1432,"yAxisDirection":"up","strikeout":false}|
+{"type":"TEXT","ticket":47143,"id":"10190f2355ba03ae"}||{"x":745,"y":745,"rotation":0,"color":null,"fontFamily":null,"fontSize":14,"fontWeight":false,"italic":false,"underline":false,"align":"LEFT_BOTTOM","value":"U8  W5500 备选模块（默认不焊）","fillColor":null,"zIndex":1433,"yAxisDirection":"up","strikeout":false}|

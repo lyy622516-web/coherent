@@ -100,7 +100,17 @@
         "updateTime": 1796921788140
       }
     },
-    "pcbs": {},
+    "pcbs": {
+      "9b756a0756ff0646": {
+        "uuid": "9b756a0756ff0646",
+        "title": "PCB1",
+        "board": "6b82905bb546a0ad",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797057019418",
+        "updateTime": 1797057019418
+      }
+    },
     "panels": {
       "d673fa13b16c3b0d": {
         "uuid": "d673fa13b16c3b0d",

@@ -1,2 +1,5 @@
-/调试板_可编辑工程_20261211.zip -filter -diff -merge -text
 /调试板原理图_20261211.pdf -filter -diff -merge -text
+/*.eprj3 -text
+/pcb/** -text
+/sch/** -text
+/panel/** -text
