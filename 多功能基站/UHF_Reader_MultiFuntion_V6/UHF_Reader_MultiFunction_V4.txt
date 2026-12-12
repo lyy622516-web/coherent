@@ -1,0 +1,72 @@
+Board Information Report
+Filename     : C:\Users\ASUS\Desktop\coherent\多功能基站\UHF_Reader_MultiFuntion_V5\UHF_Reader_MultiFunction_V4.PcbDoc
+Date         : 2026/11/6
+Time         : 16:31:02
+Time Elapsed : 00:00:01
+
+Routing Information
+    Routing completion, 100.00%
+    Connections, 867
+    Connections routed, 867
+    Connections remaining, 0
+count : 4
+
+Layer, Arcs, Pads, Vias, Tracks, Texts, Fills, Regions, ComponentBodies
+    Top Layer, 353, 1123, 0, 3080, 0, 24, 312, 0
+    Internal Plane 1, 0, 0, 0, 10, 0, 0, 4, 0
+    Signal Layer 1, 0, 0, 0, 257, 0, 0, 0, 0
+    Signal Layer 2, 0, 0, 0, 188, 0, 0, 12, 0
+    Signal Layer 3, 48, 0, 0, 248, 0, 0, 1, 0
+    Bottom Layer, 0, 0, 0, 0, 0, 0, 1, 0
+    Mechanical 1, 0, 0, 0, 0, 0, 0, 0, 71
+    Mechanical 2, 0, 0, 0, 0, 0, 0, 0, 0
+    Mechanical 3, 0, 0, 0, 0, 0, 0, 0, 3
+    Mechanical 4, 0, 0, 0, 0, 0, 0, 0, 0
+    Mechanical 5, 0, 0, 0, 0, 0, 0, 0, 0
+    Mechanical 6, 5, 0, 0, 8, 0, 0, 0, 0
+    Mechanical 7, 0, 0, 0, 32, 0, 0, 8, 0
+    Mechanical 8, 0, 0, 0, 0, 0, 0, 1, 0
+    Mechanical 9, 0, 0, 0, 0, 0, 0, 12, 0
+    Mechanical 13, 1, 0, 0, 4, 0, 0, 0, 17
+    Mechanical 15, 6, 0, 0, 50, 0, 0, 120, 0
+    Multi-Layer, 0, 25, 1873, 0, 0, 0, 1, 0
+    Top Paste, 0, 0, 0, 0, 0, 8, 115, 0
+    Top Overlay, 22, 4, 0, 1648, 767, 3, 32, 0
+    Top Solder, 0, 0, 0, 5, 0, 5, 8, 0
+    Bottom Solder, 0, 0, 0, 0, 0, 0, 1, 0
+    Bottom Overlay, 0, 0, 0, 0, 0, 0, 0, 0
+    Bottom Paste, 0, 0, 0, 0, 0, 0, 0, 0
+    Drill Guide, 0, 0, 0, 0, 0, 0, 0, 0
+    Keep-Out Layer, 0, 0, 0, 9, 0, 0, 0, 0
+    Drill Drawing, 0, 0, 0, 0, 0, 0, 0, 0
+count : 27
+
+Track Width, Count
+    0.01mm, 77
+    0.02mm, 976
+    0.0254mm, 24
+    0.05mm, 264
+    0.0508mm, 40
+    0.1mm, 829
+    0.121mm, 9
+    0.127mm, 20
+    0.1499mm, 4
+    0.15mm, 521
+    0.15mm, 5
+    0.1524mm, 16
+    0.2mm, 543
+    0.23mm, 18
+    0.2388mm, 32
+    0.24mm, 1
+    0.25mm, 64
+    0.254mm, 71
+    0.28mm, 20
+    0.3mm, 210
+    0.353mm, 58
+    0.37mm, 1
+    0.4mm, 62
+    0.5mm, 9
+    0.508mm, 1653
+    0.53mm, 2
+    1.016mm, 10
+count : 27

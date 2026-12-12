@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: C:\Users\ASUS\Desktop\相干增强\多功能基站\UHF_Reader_MultiFuntion_V4\UHF_Reader_MultiFunction_V4.PcbDoc
+LayersSetName=Top_Bot_Thru_Holes|DrillFile=uhf_reader_multifunction_v4-roundholes.txt|DrillLayers=gtl,gp1,g1,g2,g3,gbl
+LayersSetName=Top_Bot_Slot_Holes|DrillFile=uhf_reader_multifunction_v4-slotholes.txt|DrillLayers=gtl,gp1,g1,g2,g3,gbl

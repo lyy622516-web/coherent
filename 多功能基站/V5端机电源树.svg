@@ -1,0 +1,95 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="590" viewBox="0 0 860 590" role="img" aria-label="V5 端机电源树"><defs><marker id="arrow" viewBox="0 0 12 8" refX="11" refY="4" markerWidth="15" markerHeight="10" markerUnits="userSpaceOnUse" orient="auto"><path d="M0 0L12 4L0 8Z" fill="red"/></marker></defs><rect width="860" height="590" fill="white"/><g fill="none" stroke="red" stroke-linejoin="round"><path d="M 38 285 H 249" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 119 285 V 86 H 249" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 119 285 V 542 H 686" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 339 86 H 445 M 445 27 V 173" stroke-width="3.2"/>
+<path d="M 445 27 H 481" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 445 67 H 481" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 445 108 H 481" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 445 173 H 481" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 571 27 H 686" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 571 67 H 686" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 571 108 H 606 V 144" stroke-width="3.2"/>
+<path d="M 606 117 H 686" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 606 144 H 686" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 571 173 H 686" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 339 285 H 445 M 445 285 V 499" stroke-width="3.2"/>
+<path d="M 445 285 H 481" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 571 285 H 606 M 606 198 V 378" stroke-width="3.2"/>
+<path d="M 606 198 H 686" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 606 228 H 686" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 606 258 H 686" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 606 288 H 686" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 606 318 H 686" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 606 348 H 686" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 606 378 H 686" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 445 426 H 481" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 571 426 H 686" stroke-width="3.2" marker-end="url(#arrow)"/><path d="M 445 470 H 481" stroke-width="3.2" marker-end="url(#arrow)"/>
+<path d="M 445 499 H 481" stroke-width="3.2" marker-end="url(#arrow)"/><path d="M 571 470 H 686" stroke-width="3.2" marker-end="url(#arrow)"/><path d="M 571 499 H 686" stroke-width="3.2" marker-end="url(#arrow)"/></g><g font-family="Times New Roman, SimSun, serif" font-size="11" fill="#171717"><rect x="251" y="64" width="88" height="44" fill="#f3ceba"/>
+<text x="295" y="83.5" text-anchor="middle" font-size="10">SY8121BABC DC-DC</text>
+<text x="295" y="96.5" text-anchor="middle">12 V → 3.60 V</text>
+<rect x="251" y="263" width="88" height="44" fill="#f3ceba"/>
+<text x="295" y="282.5" text-anchor="middle" font-size="10">SY8121BABC DC-DC</text>
+<text x="295" y="295.5" text-anchor="middle">12 V → 5.2 V</text>
+<text x="52" y="276">12 V / 1 A</text>
+<rect x="483" y="9" width="88" height="36" fill="#98d6e6"/>
+<text x="527" y="24.5" text-anchor="middle" font-size="10">SGM2036 LDO</text>
+<text x="527" y="37.5" text-anchor="middle">3.60 V → 3.3 V</text>
+<rect x="483" y="49" width="88" height="36" fill="#98d6e6"/>
+<text x="527" y="64.5" text-anchor="middle" font-size="10">SGM2036 LDO</text>
+<text x="527" y="77.5" text-anchor="middle">3.60 V → 1.8 V</text>
+<rect x="483" y="90" width="88" height="36" fill="#98d6e6"/>
+<text x="527" y="105.5" text-anchor="middle" font-size="10">SGM2036 LDO</text>
+<text x="527" y="118.5" text-anchor="middle">3.60 V → 3.3 V</text>
+<rect x="483" y="155" width="88" height="36" fill="#98d6e6"/>
+<text x="527" y="170.5" text-anchor="middle" font-size="10">SGM2036 LDO</text>
+<text x="527" y="183.5" text-anchor="middle">3.60 V → 2.8 V</text>
+<rect x="690" y="17" width="132" height="60" fill="#f3ceba"/>
+<text x="756" y="51" text-anchor="middle" font-size="10">FM13RD1616E RFID 芯片</text>
+<rect x="690" y="106" width="132" height="22" fill="#f3ceba"/>
+<text x="756" y="121" text-anchor="middle" font-size="10">FM15F366 主 MCU</text>
+<text x="622" y="112">70 mA</text>
+<rect x="690" y="133" width="132" height="22" fill="#f3ceba"/>
+<text x="756" y="148" text-anchor="middle" font-size="9">GD32E232K8Q7TR 从 MCU</text>
+<text x="622" y="139">33 mA</text>
+<rect x="690" y="162" width="132" height="22" fill="#f3ceba"/>
+<text x="756" y="177" text-anchor="middle" font-size="10">MXD8625C 射频开关 × 5</text>
+<rect x="483" y="267" width="88" height="36" fill="#98d6e6"/>
+<text x="527" y="282.5" text-anchor="middle" font-size="10">SGM2036 LDO</text>
+<text x="527" y="295.5" text-anchor="middle">5.2 V → 5 V</text>
+<rect x="690" y="187" width="132" height="22" fill="#f3ceba"/>
+<text x="756" y="202" text-anchor="middle" font-size="10">FW1103 LNA</text>
+<text x="619" y="193">65 mA</text>
+<rect x="690" y="217" width="132" height="22" fill="#f3ceba"/>
+<text x="756" y="232" text-anchor="middle" font-size="10">MS2351 检波器</text>
+<text x="619" y="223">6.3 mA</text>
+<rect x="690" y="247" width="132" height="22" fill="#f3ceba"/>
+<text x="756" y="262" text-anchor="middle" font-size="10">HGC2005LP4 数控衰减器</text>
+<text x="619" y="253">0.075 mA</text>
+<rect x="690" y="277" width="132" height="22" fill="#f3ceba"/>
+<text x="756" y="292" text-anchor="middle" font-size="10">FW1103 LNA</text>
+<text x="619" y="283">65 mA</text>
+<rect x="690" y="307" width="132" height="22" fill="#f3ceba"/>
+<text x="756" y="322" text-anchor="middle" font-size="10">HGC2005LP4 数控衰减器</text>
+<text x="619" y="313">0.075 mA</text>
+<rect x="690" y="337" width="132" height="22" fill="#f3ceba"/>
+<text x="756" y="352" text-anchor="middle" font-size="10">FW1103 LNA</text>
+<text x="619" y="343">65 mA</text>
+<rect x="690" y="367" width="132" height="22" fill="#f3ceba"/>
+<text x="756" y="382" text-anchor="middle" font-size="10">FW1103 LNA</text>
+<text x="619" y="373">65 mA</text>
+<rect x="483" y="408" width="88" height="36" fill="#98d6e6"/>
+<text x="527" y="423.5" text-anchor="middle" font-size="10">SGM2036 LDO</text>
+<text x="527" y="436.5" text-anchor="middle">5.2 V → 3.3 V</text>
+<rect x="690" y="415" width="132" height="22" fill="#f3ceba"/>
+<text x="756" y="430" text-anchor="middle" font-size="10">W5500 以太网控制器</text>
+<text x="594" y="420">75 / 128 mA¹</text>
+<rect x="690" y="531" width="132" height="22" fill="#f3ceba"/>
+<text x="756" y="546" text-anchor="middle" font-size="9">HTN8G27S020P LDMOS FET功放</text>
+<text x="619" y="537">420 mA</text>
+<text x="483" y="574">¹ W5500 在 10 / 100 Mbps 建链时的典型电流</text><rect x="690" y="459" width="132" height="22" fill="#f3ceba"/>
+<text x="756" y="474" text-anchor="middle">USB-C 对外供电 1</text>
+<rect x="690" y="488" width="132" height="22" fill="#f3ceba"/>
+<text x="756" y="503" text-anchor="middle">USB-C 对外供电 2</text>
+<text x="619" y="465">5 V</text>
+<text x="619" y="494">5 V</text><rect x="483" y="457" width="88" height="26" fill="#98d6e6"/><text x="527" y="468" text-anchor="middle" font-size="10">SGM2036 LDO</text><text x="527" y="479" text-anchor="middle" font-size="10">5.2 V → 5 V</text><rect x="483" y="486" width="88" height="26" fill="#98d6e6"/><text x="527" y="497" text-anchor="middle" font-size="10">SGM2036 LDO</text><text x="527" y="508" text-anchor="middle" font-size="10">5.2 V → 5 V</text></g></svg>

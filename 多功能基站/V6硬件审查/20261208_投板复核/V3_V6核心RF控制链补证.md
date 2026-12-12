@@ -1,0 +1,68 @@
+# V3至V6核心RF控制链逐项核对
+
+依据：SchDoc组件UniqueID、最新PCB有名pad-net；MXD8625C原版手册p3真值表：控制0 ANT5↔RF1脚3，控制1 ANT5↔RF2脚1。
+
+## 同一器件对应
+- U12 → U10，DC0900P10，UID=ABESMGNK
+- u23 → u19，FW1103，UID=VOZLFOPA
+- U20 → U17，HGC2005LP4，UID=GNQYKSOK
+- U27 → U21，DC09T10，UID=NWUFBQVT
+- U19 → U14，MS2351，UID=ZOQNMJIV
+- u24 → u20，FW1103，UID=QDAOIGQK
+- U25 → U18，PD0900U03-070，UID=NTZCTQVT
+- u33 → u25，FW1103，UID=JXRRIGUG
+- U32 → U22，HGC2005LP4，UID=TCUTVVTO
+- U17 → U15，MXD8625C，UID=NUBQJUHB
+- U31 → U24，MXD8625C，UID=JRTPUPHE
+- U36 → U23，MXD8625C，UID=NEWLTUPS
+- U9 → U16，AiP74LVC1G14GC.TR，UID=YRROTKFX
+
+## 当前PCB可复查控制链
+U1: 3=NetR34_1; 1=V4_MCU
+R44: 1=V4_MCU; 2=V4
+R42: 1=GND; 2=V4
+U16: 3=GND; 1=NoNet; 4=V4_MCU_INV; 5=VCC_SGM_SPDT; 2=V4_MCU
+R43: 2=V4_INV; 1=V4_MCU_INV
+R41: 1=GND; 2=V4_INV
+U15: 2=GND; 5=NetC147_1; 6=V4_INV; 3=NetC145_1; 1=RF_Ann; 4=VCC_SGM_SPDT
+U23: 2=GND; 1=NetC195_1; 3=LO2; 6=V4; 4=VCC_SGM_SPDT; 5=NetC190_2
+U24: 2=GND; 5=NetC193_2; 3=NetC188_1; 1=RX1; 6=V4; 4=VCC_SGM_SPDT
+R34: 1=NetR34_1; 2=V_DPDT
+R32: 1=GND; 2=V_DPDT
+U13: 3=GND; 1=NoNet; 4=V1_DPDT; 2=V_DPDT; 5=VDD_DPDT
+U11: 2=GND; 3=NetC132_2; 1=NetU11_1; 5=NetC116_1; 6=V_DPDT; 4=VDD_DPDT
+U12: 2=GND; 1=NetC133_2; 3=NetU11_1; 5=NetC117_2; 6=V1_DPDT; 4=VDD_DPDT
+
+## 组合状态推导
+- PC4=0：V4=0、V4_INV=1；U15连5↔1，U23/U24连5↔3。
+- PC4=1：V4=1、V4_INV=0；U15连5↔3，U23/U24连5↔1。
+- PC8=1：U11控制1连5↔1；U13反相使U12控制0连5↔3；U11.1和U12.3同NetU11_1，因此内通。不是两颗同时选择同一RF编号。
+- PC8=0：U11连5↔3去C132/RF2；U12连5↔1去C133/RF3，需用户指定外接路径；已确认实装电容不列缺陷。
+
+## 功率结论边界
+新增TX u9在RFID发送与LDMOS之间改变驱动增益；FW1103输出P1dB约22.6dBm是特定偏置下压缩性能，不是任意输入时恒定输出。RFID输出码、LDMOS偏置、实际负载与外接移相器损耗均影响总输出。没有实测或完整非线性模型不能由器件标称增益相加判定必然超额。MXD8625C绝对最大输入36.5dBm，须将U15实际入射功率与之比较。当前没有新TX链静态必超datasheet的确定证据。
+
+## V3 PCB与V6 PCB旧器件引脚邻接对比（先将旧位号按UID归一）
+- U15.1：V3网RF_Ann→V6网RF_Ann；旧器件同网集合相同。
+- U15.2：V3网GND→V6网GND；旧器件同网集合相同。
+- U15.3：V3网NetC185_1→V6网NetC145_1；旧器件同网集合相同。
+- U15.4：V3网VCC_SGM_SPDT→V6网VCC_SGM_SPDT；旧器件同网集合相同。
+- U15.5：V3网NetC135_1→V6网NetC147_1；旧器件同网集合相同。
+- U15.6：V3网V4_INV→V6网V4_INV；旧器件同网集合相同。
+- U23.1：V3网NetC188_1→V6网NetC195_1；旧器件同网集合相同。
+- U23.2：V3网GND→V6网GND；旧器件同网集合相同。
+- U23.3：V3网LO2→V6网LO2；旧器件同网集合相同。
+- U23.4：V3网VCC_SGM_SPDT→V6网VCC_SGM_SPDT；旧器件同网集合相同。
+- U23.5：V3网NetC71_2→V6网NetC190_2；旧器件同网集合相同。
+- U23.6：V3网V4→V6网V4；旧器件同网集合相同。
+- U24.1：V3网RX1→V6网RX1；旧器件同网集合相同。
+- U24.2：V3网GND→V6网GND；旧器件同网集合相同。
+- U24.3：V3网NetC157_1→V6网NetC188_1；旧器件同网集合相同。
+- U24.4：V3网VCC_SGM_SPDT→V6网VCC_SGM_SPDT；旧器件同网集合相同。
+- U24.5：V3网NetC156_2→V6网NetC193_2；旧器件同网集合相同。
+- U24.6：V3网V4→V6网V4；旧器件同网集合相同。
+- U16.1：V3网NoNet→V6网NoNet；旧器件同网集合相同。
+- U16.2：V3网V4_MCU→V6网V4_MCU；旧器件同网集合相同。
+- U16.3：V3网GND→V6网GND；旧器件同网集合相同。
+- U16.4：V3网V4_MCU_INV→V6网V4_MCU_INV；旧器件同网集合相同。
+- U16.5：V3网VCC_SGM_SPDT→V6网VCC_SGM_SPDT；旧器件同网集合相同。

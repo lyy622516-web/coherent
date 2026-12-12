@@ -1,0 +1,53 @@
+{
+  "files": {
+    "FMRD1616E.SchDoc": {
+      "sha256": "88fb6a95b0d1ca6e6ed132fd6bd80548ae067e8767222ac707e476654a3366cc",
+      "bytes": 924672,
+      "saved_local": "2026-12-03T10:58:44.618423"
+    },
+    "MCU.SchDoc": {
+      "sha256": "141520b7b2c72423ebe64d0bf5a8b3105314e703d01cd1121286b6307a05d992",
+      "bytes": 344576,
+      "saved_local": "2026-12-08T15:51:47.818887"
+    },
+    "MCU_SLAVE.SchDoc": {
+      "sha256": "94730825c4c4ab897922753a8af6137f99282878e5170e007aa581731aabafe3",
+      "bytes": 118272,
+      "saved_local": "2026-12-07T20:50:29.981641"
+    },
+    "Power_Sch.SchDoc": {
+      "sha256": "f721e84eb5ad8cb18afedfad79f1ce6bf920c9ea86ce5959696162b12619a484",
+      "bytes": 482816,
+      "saved_local": "2026-12-03T11:54:04.620441"
+    },
+    "RF_circuit.SchDoc": {
+      "sha256": "c0eaf68ba1212fb95d8bd04d1aa7c0b7e7bd9dd1dacf9db9dda6cd0a038ce998",
+      "bytes": 1090048,
+      "saved_local": "2026-11-16T11:02:25.802993"
+    },
+    "UHF_Reader_MultiFunction.SchDoc": {
+      "sha256": "57a7456336a6a4a00d026705060e770dedff1c5ba258ccd0b39d21a6943e0480",
+      "bytes": 33280,
+      "saved_local": "2026-12-07T20:22:15.102168"
+    },
+    "UHF_Reader_MultiFunction_V6.PcbDoc": {
+      "sha256": "4ed0c64c279ffca62417fa7e43a5f6c9df514ffabbd4d1e43762e27d720326da",
+      "bytes": 9071104,
+      "saved_local": "2026-12-08T16:54:04.675000"
+    },
+    "UHF_Reader_MultiFunction_V6.PrjPcb": {
+      "sha256": "400f034b4d53029ea671ec8273901fd279f6b6ed37aa7fda9b61eda6e91048b0",
+      "bytes": 81188,
+      "saved_local": "2026-12-08T11:42:23.383296"
+    }
+  },
+  "native_schematic_netlist": "原生编译网表证据.NET",
+  "native_drc": "DRC_1740最新报告.drc",
+  "source_schematic_pcb_modified_by_review": false,
+  "derived_outputs_generated": [
+    "原生项目.NET",
+    "原生DRC报告",
+    "Harness/PrjPcbStructure派生文件"
+  ],
+  "scope": "静态审查；未生成新加工包，未执行ECO，未测电气性能"
+}

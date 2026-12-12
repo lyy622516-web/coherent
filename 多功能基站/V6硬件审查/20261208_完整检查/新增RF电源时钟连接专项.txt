@@ -1,0 +1,263 @@
+﻿新增RF、电源、时钟IC连接专项
+PCB SHA256 4ed0c64c279ffca62417fa7e43a5f6c9df514ffabbd4d1e43762e27d720326da
+范围：只核IC及外部接口电气连接，不将阻容参数、选装、实测性能列为连接错误。
+
+【u9】
+u9.5 → GND
+u9.6 → GND
+u9.8 → GND
+u9.0 → GND
+u9.3 → GND
+u9.4 → GND
+u9.1 → NetC100_2 → L37.2,R35.2,C100.2,C102.2,C105.2
+u9.2 → NetC117_1 → L37.1,C117.1
+u9.7 → NetC118_2 → L38.1,C118.2
+u9. → NC（无网络占位；不表示与其他NC脚电连接）
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【U11】
+U11.2 → GND
+U11.3 → NetC132_2 → C132.2
+U11.1 → NetU11_1 → U12.3
+U11.5 → NetC116_1 → C116.1
+U11.6 → V_DPDT → U13.2,C106.2,R32.2,R34.2
+U11.4 → VDD_DPDT → U13.5,U39.5,C232.1,U12.4,C130.2,C108.2,C98.2,C134.2
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【U12】
+U12.2 → GND
+U12.1 → NetC133_2 → C133.2
+U12.3 → NetU11_1 → U11.1
+U12.5 → NetC117_2 → C117.2
+U12.6 → V1_DPDT → U13.4,C129.2
+U12.4 → VDD_DPDT → U13.5,U39.5,C232.1,U11.4,C130.2,C108.2,C98.2,C134.2
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【U13】
+U13.3 → GND
+U13.1 → NC（无网络占位；不表示与其他NC脚电连接）
+U13.4 → V1_DPDT → U12.6,C129.2
+U13.2 → V_DPDT → U11.6,C106.2,R32.2,R34.2
+U13.5 → VDD_DPDT → U39.5,C232.1,U11.4,U12.4,C130.2,C108.2,C98.2,C134.2
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【U8】
+U8.6 → GND
+U8.7 → GND
+U8.9 → GND
+U8.5 → NetC96_1 → C96.1
+U8.8 → NetC91_2 → C91.2
+U8.4 → NetC95_2 → R29.2,C95.2,C97.2
+U8.3 → NetC92_1 → C94.2,C92.1
+U8.2 → NetC93_2 → C93.2,R27.2
+U8.1 → NetC90_2 → R28.2,C90.2
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【U7】
+U7.2 → GND
+U7.1 → NC（无网络占位；不表示与其他NC脚电连接）
+U7.4 → NetC78_2 → L35.2,C81.2,C79.2,C80.2,C78.2
+U7.3 → TCXO_IN → C96.2,R24.1,C86.1,R23.1
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【U30】
+U30.2 → GND
+U30.1 → DC_5V → U26.1,U26.3,C198.1,C212.1,U27.1,U27.3,U29.1,C207.1,C220.1,U34.3,U34.1,C201.1,R62.2,C230.1,C210.1,C211.1,L48.1,U40.1,U40.3
+U30.4 → NC（无网络占位；不表示与其他NC脚电连接）
+U30.3 → TX_EN → U1.6,U36.3
+U30.5 → NetC101_2 → C213.1,C103.2,R33.2,C101.2,L38.2
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【U39】
+U39.2 → GND
+U39.3 → LDO_PWR → L47.1,U37.1,C226.1,U37.3,C231.1,U35.1,U35.3,C222.1,U33.3,U33.1,U36.1,C224.1,R57.2,C204.1,C203.1,U38.1,U32.3,C218.1,U38.3,C228.1,U32.1,C216.1
+U39.1 → LDO_PWR → L47.1,U37.1,C226.1,U37.3,C231.1,U35.1,U35.3,C222.1,U33.3,U33.1,U36.1,C224.1,R57.2,C204.1,C203.1,U38.1,U32.3,C218.1,U38.3,C228.1,U32.1,C216.1
+U39.4 → NC（无网络占位；不表示与其他NC脚电连接）
+U39.5 → VDD_DPDT → U13.5,C232.1,U11.4,U12.4,C130.2,C108.2,C98.2,C134.2
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【U40】
+U40.2 → GND
+U40.1 → DC_5V → U26.1,U26.3,C198.1,U30.1,C212.1,U27.1,U27.3,U29.1,C207.1,C220.1,U34.3,U34.1,C201.1,R62.2,C230.1,C210.1,C211.1,L48.1
+U40.3 → DC_5V → U26.1,U26.3,C198.1,U30.1,C212.1,U27.1,U27.3,U29.1,C207.1,C220.1,U34.3,U34.1,C201.1,R62.2,C230.1,C210.1,C211.1,L48.1
+U40.4 → NC（无网络占位；不表示与其他NC脚电连接）
+U40.5 → AVCC_3.3V → C16.1,C15.1,C11.1,C12.1,C10.1,C8.1,C9.1,C13.1,U2.4,U2.8,U2.11,U2.15,U2.17,U2.21,L4.2,C233.1
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【U26】
+U26.2 → GND
+U26.5 → USB1_5V → R59.2,R58.2,C199.1,J1.B4A9,J1.A4B9
+U26.1 → DC_5V → C198.1,U30.1,C212.1,U27.1,U27.3,U29.1,C207.1,C220.1,U34.3,U34.1,C201.1,R62.2,C230.1,C210.1,C211.1,L48.1,U40.1,U40.3
+U26.4 → NC（无网络占位；不表示与其他NC脚电连接）
+U26.3 → DC_5V → C198.1,U30.1,C212.1,U27.1,U27.3,U29.1,C207.1,C220.1,U34.3,U34.1,C201.1,R62.2,C230.1,C210.1,C211.1,L48.1,U40.1,U40.3
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【U27】
+U27.2 → GND
+U27.1 → DC_5V → U26.1,U26.3,C198.1,U30.1,C212.1,U29.1,C207.1,C220.1,U34.3,U34.1,C201.1,R62.2,C230.1,C210.1,C211.1,L48.1,U40.1,U40.3
+U27.3 → DC_5V → U26.1,U26.3,C198.1,U30.1,C212.1,U29.1,C207.1,C220.1,U34.3,U34.1,C201.1,R62.2,C230.1,C210.1,C211.1,L48.1,U40.1,U40.3
+U27.5 → USB2_5V → R63.2,R61.2,J2.A4B9,J2.B4A9,C202.1
+U27.4 → NC（无网络占位；不表示与其他NC脚电连接）
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【RF1】
+RF1.3 → GND
+RF1.2 → GND
+RF1.1 → NetRF1_1 → RF6.1
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【RF2】
+RF2.3 → GND
+RF2.2 → GND
+RF2.1 → NetC132_1 → C132.1
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【RF3】
+RF3.2 → GND
+RF3.3 → GND
+RF3.1 → NetC133_1 → C133.1
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【RF5】
+RF5.3 → GND
+RF5.2 → GND
+RF5.1 → NetC91_1 → C91.1
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+【RF6】
+RF6.3 → GND
+RF6.2 → GND
+RF6.1 → NetRF1_1 → RF1.1
+
+控制真值：MXD8625C控制0连ANT5与RF1脚3，控制1连ANT5与RF2脚1。
+PC8→R34→V_DPDT→U11.6、U13.2；U13.4→U12.6，反相。PC8=1：U11 5-1、U12 5-3，U11.1与U12.3同网构成内通；PC8=0两端各至RF2/RF3接口。
+PC4→U16.2并经分压到U23/U24.6；U16.4反相经分压到U15.6。PC4=0：U15 5-1、U23/U24 5-3；PC4=1反之。
+当前关键IC pinout符合已读手册：FW1103 pin1Vbias/2RFin/7RFout/裸焊盘地；MXD8625C pin1RF2/2GND/3RF1/4VDD/5ANT/6V1；AiP反相器pin1NC/2A/3GND/4Y/5VCC；SGM2036 SOT23-5 pin1IN/2GND/3EN/4BP或FB/5OUT。
+结论边界：本文件列出最新PCB实际连接；原理图wire需结合最新源图逐段核对，不以PCB同网替代原理图连通证明。手册精确封装版本未覆盖的项目不宣称整板通过。本轮未从已完成的关键新增IC引脚核查中发现已确定的铜连错误；不等于整板所有原语和器件采购型号已穷尽核实。
+
+原理图wire→PCB实际pad增补：重新读当前SchDoc，按导线端点/沿线引脚/相同标签追踪；忽略非当前DisplayMode引脚。证据见新增IC_原理图wire与PCB逐脚证据.json。
+FMRD1616E.SchDoc U7.1(NC):源图wire端=无其他局部器件端（见端口标签/悬空）；PCB=NC；已识别局部器件端PCB同网比较=相符
+FMRD1616E.SchDoc U7.2(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+FMRD1616E.SchDoc U7.3(OUTPUT):源图wire端=C86.1,R23.1,C96.2,R24.1；PCB=TCXO_IN；已识别局部器件端PCB同网比较=相符
+FMRD1616E.SchDoc U7.4(VDD):源图wire端=L35.2,C78.2,C79.2,C80.2,C81.2；PCB=NetC78_2；已识别局部器件端PCB同网比较=相符
+FMRD1616E.SchDoc U8.1(VDD):源图wire端=C90.2,R28.2；PCB=NetC90_2；已识别局部器件端PCB同网比较=相符
+FMRD1616E.SchDoc U8.2(CTRL):源图wire端=C93.2,R27.2；PCB=NetC93_2；已识别局部器件端PCB同网比较=相符
+FMRD1616E.SchDoc U8.3(3):源图wire端=C94.2,C92.1；PCB=NetC92_1；已识别局部器件端PCB同网比较=相符
+FMRD1616E.SchDoc U8.4(4):源图wire端=R29.2,C97.2,C95.2；PCB=NetC95_2；已识别局部器件端PCB同网比较=相符
+FMRD1616E.SchDoc U8.5(RF1):源图wire端=C96.1；PCB=NetC96_1；已识别局部器件端PCB同网比较=相符
+FMRD1616E.SchDoc U8.6(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+FMRD1616E.SchDoc U8.7(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+FMRD1616E.SchDoc U8.8(RF2):源图wire端=C91.2；PCB=NetC91_2；已识别局部器件端PCB同网比较=相符
+FMRD1616E.SchDoc U8.9(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U30.1(IN):源图wire端=L48.1,R62.2,C211.1,C210.1,U34.1,U34.3,C220.1,U29.1,C207.1,C212.1,U40.1,U40.3,C230.1,U26.1,U26.3,C198.1,U27.1,U27.3,C201.1；PCB=DC_5V；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U30.2(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U30.3(EN):源图wire端=U36.3；PCB=TX_EN；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U30.4(BP/FP):源图wire端=无其他局部器件端（见端口标签/悬空）；PCB=NC；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U30.5(OUT):源图wire端=C213.1；PCB=NetC101_2；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U39.1(IN):源图wire端=U33.1,U33.3,C218.1,U37.1,U37.3,C226.1,U36.1,C224.1,U38.1,U38.3,C228.1,U32.1,U32.3,C216.1,U35.1,U35.3,C222.1,L47.1,R57.2,C204.1,C203.1,U39.3,C231.1；PCB=LDO_PWR；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U39.2(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U39.3(EN):源图wire端=U33.1,U33.3,C218.1,U37.1,U37.3,C226.1,U36.1,C224.1,U38.1,U38.3,C228.1,U32.1,U32.3,C216.1,U35.1,U35.3,C222.1,L47.1,R57.2,C204.1,C203.1,U39.1,C231.1；PCB=LDO_PWR；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U39.4(BP/FP):源图wire端=无其他局部器件端（见端口标签/悬空）；PCB=NC；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U39.5(OUT):源图wire端=C232.1；PCB=VDD_DPDT；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U40.1(IN):源图wire端=L48.1,R62.2,C211.1,C210.1,U34.1,U34.3,C220.1,U29.1,C207.1,U30.1,C212.1,U40.3,C230.1,U26.1,U26.3,C198.1,U27.1,U27.3,C201.1；PCB=DC_5V；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U40.2(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U40.3(EN):源图wire端=L48.1,R62.2,C211.1,C210.1,U34.1,U34.3,C220.1,U29.1,C207.1,U30.1,C212.1,U40.1,C230.1,U26.1,U26.3,C198.1,U27.1,U27.3,C201.1；PCB=DC_5V；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U40.4(BP/FP):源图wire端=无其他局部器件端（见端口标签/悬空）；PCB=NC；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U40.5(OUT):源图wire端=C233.1；PCB=AVCC_3.3V；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U26.1(IN):源图wire端=L48.1,R62.2,C211.1,C210.1,U34.1,U34.3,C220.1,U29.1,C207.1,U30.1,C212.1,U40.1,U40.3,C230.1,U26.3,C198.1,U27.1,U27.3,C201.1；PCB=DC_5V；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U26.2(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U26.3(EN):源图wire端=L48.1,R62.2,C211.1,C210.1,U34.1,U34.3,C220.1,U29.1,C207.1,U30.1,C212.1,U40.1,U40.3,C230.1,U26.1,C198.1,U27.1,U27.3,C201.1；PCB=DC_5V；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U26.4(BP/FP):源图wire端=无其他局部器件端（见端口标签/悬空）；PCB=NC；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U26.5(OUT):源图wire端=J1.A4B9,J1.B4A9,R59.2,R58.2,C199.1；PCB=USB1_5V；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U27.1(IN):源图wire端=L48.1,R62.2,C211.1,C210.1,U34.1,U34.3,C220.1,U29.1,C207.1,U30.1,C212.1,U40.1,U40.3,C230.1,U26.1,U26.3,C198.1,U27.3,C201.1；PCB=DC_5V；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U27.2(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U27.3(EN):源图wire端=L48.1,R62.2,C211.1,C210.1,U34.1,U34.3,C220.1,U29.1,C207.1,U30.1,C212.1,U40.1,U40.3,C230.1,U26.1,U26.3,C198.1,U27.1,C201.1；PCB=DC_5V；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U27.4(BP/FP):源图wire端=无其他局部器件端（见端口标签/悬空）；PCB=NC；已识别局部器件端PCB同网比较=相符
+Power_Sch.SchDoc U27.5(OUT):源图wire端=J2.A4B9,J2.B4A9,R63.2,R61.2,C202.1；PCB=USB2_5V；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc u9.1(V_Bias):源图wire端=L37.2,C105.2,C102.2,C100.2,R35.2；PCB=NetC100_2；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc u9.2(RF_IN):源图wire端=L37.1,C117.1；PCB=NetC117_1；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc u9.3(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc u9.4(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc u9.5(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc u9.6(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc u9.7(RF_OUT):源图wire端=L38.1,C118.2；PCB=NetC118_2；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc u9.8(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc u9.0(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U12.1(RF2):源图wire端=无其他局部器件端（见端口标签/悬空）；PCB=NetC133_2；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U12.2(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U12.3(RF1):源图wire端=U11.1；PCB=NetU11_1；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U12.4(VDD):源图wire端=C98.2,U11.4,C130.2,C108.2,U13.5,C134.2；PCB=VDD_DPDT；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U12.5(ANT):源图wire端=C117.2；PCB=NetC117_2；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U12.6(V1):源图wire端=C129.2,U13.4；PCB=V1_DPDT；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U11.1(RF2):源图wire端=U12.3；PCB=NetU11_1；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U11.2(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U11.3(RF1):源图wire端=无其他局部器件端（见端口标签/悬空）；PCB=NetC132_2；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U11.4(VDD):源图wire端=C98.2,U12.4,C130.2,C108.2,U13.5,C134.2；PCB=VDD_DPDT；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U11.5(ANT):源图wire端=C116.1；PCB=NetC116_1；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U11.6(V1):源图wire端=R34.2,R32.2,C106.2,U13.2；PCB=V_DPDT；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U13.1(N.C.):源图wire端=无其他局部器件端（见端口标签/悬空）；PCB=NC；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U13.2(A):源图wire端=R34.2,R32.2,U11.6,C106.2；PCB=V_DPDT；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U13.3(GND):源图wire端=GND全部本页相连端；PCB=GND；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U13.4(Y):源图wire端=U12.6,C129.2；PCB=V1_DPDT；已识别局部器件端PCB同网比较=相符
+RF_circuit.SchDoc U13.5(VCC):源图wire端=C98.2,U12.4,U11.4,C130.2,C108.2,C134.2；PCB=VDD_DPDT；已识别局部器件端PCB同网比较=相符
+边界：局部wire端相符不能替代跨层级编译/ERC；NC/空局部端不自动判定错误，需按器件引脚定义与选装解释。

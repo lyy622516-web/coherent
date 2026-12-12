@@ -1,0 +1,19 @@
+----------------------------------------------------------------------------------------------------------------------------------
+NCDrill File Report For: UHF_Reader_MultiFunction_V4.PcbDoc   2026/9/16  11:35:59
+----------------------------------------------------------------------------------------------------------------------------------
+
+Layer Pair : Top Layer to Bottom Layer
+ASCII RoundHoles File : UHF_Reader_MultiFunction_V4-RoundHoles.TXT
+ASCII SlotHoles File : UHF_Reader_MultiFunction_V4-SlotHoles.TXT
+
+Tool       Hole Size               Hole Tolerance               Hole Type       Hole Count   Plated         Tool Travel
+----------------------------------------------------------------------------------------------------------------------------------
+T1      0.25mm (10mil)                                            Round             2228      PTH        2916.56mm (114.83inch)
+T2      0.3mm (12mil)                                             Round             11        PTH        166.57mm (6.56inch)
+T3      0.4mm (16mil)                                             Slot              12        PTH        143.38mm (5.64inch)
+T4      0.6mm (24mil)                                             Slot              13        PTH        496.07mm (19.53inch)
+T5      2.1mm (83mil)                                             Round             4         PTH        227.84mm (8.97inch)
+----------------------------------------------------------------------------------------------------------------------------------
+Totals                                                                              2268
+
+Total Processing Time (hh:mm:ss) : 00:00:00

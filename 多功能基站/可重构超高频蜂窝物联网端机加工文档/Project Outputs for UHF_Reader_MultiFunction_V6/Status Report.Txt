@@ -1,0 +1,13 @@
+Output: NC Drill Files
+Type  : NC Drill
+From  : Project [UHF_Reader_MultiFunction_V6.PrjPcb]
+   Generated File[UHF_Reader_MultiFunction_V6-RoundHoles-Plated.TXT]
+   Generated File[UHF_Reader_MultiFunction_V6-SlotHoles-Plated.TXT]
+   Generated File[UHF_Reader_MultiFunction_V6.LDP]
+   Generated File[UHF_Reader_MultiFunction_V6.DRR]
+
+
+Files Generated   : 4
+Documents Printed : 0
+
+Finished Output Generation At 11:41:57 On 2026/12/10

@@ -1,0 +1,25 @@
+{
+  "source_hashes_unchanged": {
+    "FMRD1616E.SchDoc": true,
+    "MCU.SchDoc": true,
+    "MCU_SLAVE.SchDoc": true,
+    "Power_Sch.SchDoc": true,
+    "RF_circuit.SchDoc": true,
+    "UHF_Reader_MultiFunction.SchDoc": true,
+    "UHF_Reader_MultiFunction_V6.PcbDoc": true,
+    "UHF_Reader_MultiFunction_V6.PrjPcb": true
+  },
+  "native_netlist_missing": 0,
+  "native_netlist_splits": 0,
+  "native_netlist_merges": 0,
+  "native_drc_zero": true,
+  "pdf_pages": 10,
+  "pdf_each_page_visually_reviewed": true,
+  "pdf_replacement_glyphs": 0,
+  "checklist_items": 60,
+  "diagrams": [
+    "发射移相选择控制链.png",
+    "系统控制逻辑链.png"
+  ],
+  "manufacturing_package_generated": false
+}

@@ -1,0 +1,3 @@
+Layer Pairs Export File for PCB: C:\Users\ASUS\Desktop\coherent\多功能基站\UHF_Reader_MultiFuntion_V6\UHF_Reader_MultiFunction_V6.PcbDoc
+LayersSetName=Top_Bot_Plated_Thru_Holes|DrillFile=uhf_reader_multifunction_v6-roundholes-plated.txt|DrillLayers=gtl,gp1,g1,g2,g3,gbl
+LayersSetName=Top_Bot_Plated_Slot_Holes|DrillFile=uhf_reader_multifunction_v6-slotholes-plated.txt|DrillLayers=gtl,gp1,g1,g2,g3,gbl

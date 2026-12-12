@@ -1,0 +1,21 @@
+{
+  "netlist_sha256": "1c9e7fbcb0964189d8d93127e252cac376773bc0b86bf0dc15aabdaba04c63f9",
+  "pcb_sha256": "4ed0c64c279ffca62417fa7e43a5f6c9df514ffabbd4d1e43762e27d720326da",
+  "schematic_nets": 254,
+  "schematic_members": 1210,
+  "pcb_named_members": 1219,
+  "missing": [],
+  "extra": [
+    "?-1",
+    "U41-25",
+    "U41-8",
+    "U41-7",
+    "U41-32",
+    "U41-28",
+    "U41-27",
+    "U41-26",
+    "U41-12"
+  ],
+  "splits": [],
+  "merges": []
+}

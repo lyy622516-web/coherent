@@ -1,0 +1,52 @@
+[
+  {
+    "id": "M01",
+    "item": "最新PCB原生批量DRC",
+    "status": "待16:54版刷新；16:19报告不覆盖最新尺寸"
+  },
+  {
+    "id": "M02",
+    "item": "原理图编译与ECO差异",
+    "status": "缺可靠compiled netlist/native ECO，不宣称418器件全网一致"
+  },
+  {
+    "id": "M03",
+    "item": "过孔孔径与环宽",
+    "status": "已提取，非GND183个0.35/0.25；板厂确认工艺"
+  },
+  {
+    "id": "M04",
+    "item": "固定孔电镀与机械用途",
+    "status": "10个GND 2.8/2.1，电镀/安装要求待制造图"
+  },
+  {
+    "id": "M05",
+    "item": "六层叠构及阻抗",
+    "status": "V3相同标称层叠不代替板厂实际叠构与介电参数"
+  },
+  {
+    "id": "M06",
+    "item": "MDI差分间距及阻抗",
+    "status": "已核长度，100欧姆需实际间距/参考面与阻抗计算"
+  },
+  {
+    "id": "M07",
+    "item": "RF CPWG结构",
+    "status": "需铜边实际间距、阻焊与LineCalc一致性"
+  },
+  {
+    "id": "M08",
+    "item": "地平面连续性",
+    "status": "禁止用NoNet或投影跨越推断割地；需负片制造输出"
+  },
+  {
+    "id": "M09",
+    "item": "铺铜与内部平面连接",
+    "status": "核重铺铜/modified polygon/plane clearance及连接规则优先级"
+  },
+  {
+    "id": "M10",
+    "item": "制造交付一致性",
+    "status": "Gerber/NC Drill/ODB++须对应最新源hash；孔表与层序复核"
+  }
+]

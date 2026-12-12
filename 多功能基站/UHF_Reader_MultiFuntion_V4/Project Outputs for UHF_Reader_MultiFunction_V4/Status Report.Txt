@@ -1,0 +1,24 @@
+Output: Gerber Files
+Type  : Gerber
+From  : Variant [[No Variations]] of Project [UHF_Reader_MultiFunction_V4.PrjPcb]
+   Generated File[UHF_Reader_MultiFunction_V4.GTO]
+   Generated File[UHF_Reader_MultiFunction_V4.GTP]
+   Generated File[UHF_Reader_MultiFunction_V4.GTS]
+   Generated File[UHF_Reader_MultiFunction_V4.GTL]
+   Generated File[UHF_Reader_MultiFunction_V4.GP1]
+   Generated File[UHF_Reader_MultiFunction_V4.G1]
+   Generated File[UHF_Reader_MultiFunction_V4.G2]
+   Generated File[UHF_Reader_MultiFunction_V4.G3]
+   Generated File[UHF_Reader_MultiFunction_V4.GBL]
+   Generated File[UHF_Reader_MultiFunction_V4.GBS]
+   Generated File[UHF_Reader_MultiFunction_V4.GBP]
+   Generated File[UHF_Reader_MultiFunction_V4.GBO]
+   Generated File[UHF_Reader_MultiFunction_V4.GM]
+   Generated File[UHF_Reader_MultiFunction_V4.EXTREP]
+   Generated File[UHF_Reader_MultiFunction_V4.REP]
+
+
+Files Generated   : 15
+Documents Printed : 0
+
+Finished Output Generation At 17:21:02 On 2026/9/16

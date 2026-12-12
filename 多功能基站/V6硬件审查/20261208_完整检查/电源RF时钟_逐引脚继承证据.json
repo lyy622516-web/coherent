@@ -1,0 +1,9705 @@
+{
+  "source": "C:\\Users\\ASUS\\Desktop\\coherent\\多功能基站\\UHF_Reader_MultiFuntion_V6\\UHF_Reader_MultiFunction_V6.PcbDoc",
+  "sha256": "4ed0c64c279ffca62417fa7e43a5f6c9df514ffabbd4d1e43762e27d720326da",
+  "comparison": "仅两版共同UID器件引脚邻接集合；新增器件被排除，不表示新增支路已通过检查",
+  "results": [
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "65",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "26",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "27",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "49",
+      "V3net": "NetC36_1",
+      "V6net": "TCXO",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "3",
+      "V3net": "AMP_QP",
+      "V6net": "AMP_QP",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "4",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "5",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "6",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "7",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "8",
+      "V3net": "NetC43_2",
+      "V6net": "NetC62_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "9",
+      "V3net": "MIX_IP",
+      "V6net": "MIX_IP",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "10",
+      "V3net": "MIX_IN",
+      "V6net": "MIX_IN",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "11",
+      "V3net": "AMP_IN",
+      "V6net": "AMP_IN",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "12",
+      "V3net": "AMP_IP",
+      "V6net": "AMP_IP",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "13",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "14",
+      "V3net": "NetC48_1",
+      "V6net": "NetC67_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "15",
+      "V3net": "NetC50_1",
+      "V6net": "NetC69_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "16",
+      "V3net": "NetC51_1",
+      "V6net": "NetC70_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "17",
+      "V3net": "NetC51_1",
+      "V6net": "NetC70_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "18",
+      "V3net": "NetC59_2",
+      "V6net": "NetC82_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "19",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "20",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "21",
+      "V3net": "NetC63_2",
+      "V6net": "NetC87_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "22",
+      "V3net": "NetR16_2",
+      "V6net": "NetR21_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "23",
+      "V3net": "NetR17_2",
+      "V6net": "NetR22_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "24",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "25",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "28",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "29",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "30",
+      "V3net": "NIRQ0",
+      "V6net": "NIRQ0",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "31",
+      "V3net": "NetC62_1",
+      "V6net": "NetC85_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "32",
+      "V3net": "NetC58_1",
+      "V6net": "NetC77_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "33",
+      "V3net": "NetR15_2",
+      "V6net": "NetR20_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "34",
+      "V3net": "NetR14_2",
+      "V6net": "NetR19_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "35",
+      "V3net": "NetR13_2",
+      "V6net": "NetR18_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "36",
+      "V3net": "NetR12_2",
+      "V6net": "NetR17_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "37",
+      "V3net": "NetR11_2",
+      "V6net": "NetR16_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "38",
+      "V3net": "NetR10_2",
+      "V6net": "NetR15_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "39",
+      "V3net": "NetR9_2",
+      "V6net": "NetR14_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "40",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "41",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "42",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "43",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "44",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "45",
+      "V3net": "NetC42_2",
+      "V6net": "NetC61_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "46",
+      "V3net": "TCXO_EN",
+      "V6net": "TCXO_EN",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "47",
+      "V3net": "TCXO_VDD",
+      "V6net": "TCXO_VDD",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "48",
+      "V3net": "NetC39_2",
+      "V6net": "NetC55_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "50",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "51",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "52",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "53",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "54",
+      "V3net": "NetC25_2",
+      "V6net": "NetC37_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "55",
+      "V3net": "NetC20_1",
+      "V6net": "NetC27_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "56",
+      "V3net": "NetC19_1",
+      "V6net": "NetC26_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "57",
+      "V3net": "NetC15_2",
+      "V6net": "NetC22_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "58",
+      "V3net": "LO_N",
+      "V6net": "LO_N",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "59",
+      "V3net": "LO_P",
+      "V6net": "LO_P",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "60",
+      "V3net": "NetC31_2",
+      "V6net": "NetC43_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "61",
+      "V3net": "RD_RX_P",
+      "V6net": "RD_RX_P",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "62",
+      "V3net": "RD_RX_N",
+      "V6net": "RD_RX_N",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "63",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "64",
+      "V3net": "MIX_QP",
+      "V6net": "MIX_QP",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "2",
+      "V3net": "AMP_QN",
+      "V6net": "AMP_QN",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U7",
+      "V6ref": "U5",
+      "uid": "PGHZSLXV",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "1",
+      "V3net": "MIX_QN",
+      "V6net": "MIX_QN",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U8",
+      "V6ref": "U6",
+      "uid": "NYQGPTAY",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "5",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U8",
+      "V6ref": "U6",
+      "uid": "NYQGPTAY",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U8",
+      "V6ref": "U6",
+      "uid": "NYQGPTAY",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "4",
+      "V3net": "NetC49_1",
+      "V6net": "NetC68_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U8",
+      "V6ref": "U6",
+      "uid": "NYQGPTAY",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "6",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U8",
+      "V6ref": "U6",
+      "uid": "NYQGPTAY",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "1",
+      "V3net": "NetL24_1",
+      "V6net": "NetR38_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U8",
+      "V6ref": "U6",
+      "uid": "NYQGPTAY",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "3",
+      "V3net": "NetC49_2",
+      "V6net": "NetC68_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U4",
+      "V6ref": "U3",
+      "uid": "OCTWJFOK",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "5",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U4",
+      "V6ref": "U3",
+      "uid": "OCTWJFOK",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U4",
+      "V6ref": "U3",
+      "uid": "OCTWJFOK",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "3",
+      "V3net": "NetC24_2",
+      "V6net": "NetC34_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U4",
+      "V6ref": "U3",
+      "uid": "OCTWJFOK",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "1",
+      "V3net": "NetC245_1",
+      "V6net": "NetC192_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U4",
+      "V6ref": "U3",
+      "uid": "OCTWJFOK",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "6",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U4",
+      "V6ref": "U3",
+      "uid": "OCTWJFOK",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "4",
+      "V3net": "NetC24_1",
+      "V6net": "NetC34_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U6",
+      "V6ref": "U4",
+      "uid": "MXQRHBCR",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "5",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U6",
+      "V6ref": "U4",
+      "uid": "MXQRHBCR",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U6",
+      "V6ref": "U4",
+      "uid": "MXQRHBCR",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "3",
+      "V3net": "NetC34_2",
+      "V6net": "NetC46_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U6",
+      "V6ref": "U4",
+      "uid": "MXQRHBCR",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "1",
+      "V3net": "NetC35_1",
+      "V6net": "NetC47_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U6",
+      "V6ref": "U4",
+      "uid": "MXQRHBCR",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "6",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U6",
+      "V6ref": "U4",
+      "uid": "MXQRHBCR",
+      "sheet": "FMRD1616E.SchDoc",
+      "pin": "4",
+      "V3net": "NetC38_2",
+      "V6net": "NetC51_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U40",
+      "V6ref": "U31",
+      "uid": "AGMOSQXL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U40",
+      "V6ref": "U31",
+      "uid": "AGMOSQXL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "5",
+      "V3net": "ADP_IN",
+      "V6net": "ADP_IN",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U40",
+      "V6ref": "U31",
+      "uid": "AGMOSQXL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "4",
+      "V3net": "ADP_IN",
+      "V6net": "ADP_IN",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U40",
+      "V6ref": "U31",
+      "uid": "AGMOSQXL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "3",
+      "V3net": "NetR46_1",
+      "V6net": "NetR62_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U40",
+      "V6ref": "U31",
+      "uid": "AGMOSQXL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "1",
+      "V3net": "NetC208_2",
+      "V6net": "NetC209_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U40",
+      "V6ref": "U31",
+      "uid": "AGMOSQXL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "6",
+      "V3net": "NetC208_1",
+      "V6net": "NetC209_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U43",
+      "V6ref": "U33",
+      "uid": "SLCLGGVC",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U43",
+      "V6ref": "U33",
+      "uid": "SLCLGGVC",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "3",
+      "V3net": "LDO_PWR",
+      "V6net": "LDO_PWR",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U43",
+      "V6ref": "U33",
+      "uid": "SLCLGGVC",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "1",
+      "V3net": "LDO_PWR",
+      "V6net": "LDO_PWR",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U43",
+      "V6ref": "U33",
+      "uid": "SLCLGGVC",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "4",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U43",
+      "V6ref": "U33",
+      "uid": "SLCLGGVC",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "5",
+      "V3net": "MCU_3V3",
+      "V6net": "MCU_3V3",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U47",
+      "V6ref": "U37",
+      "uid": "DXZCEMBG",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U47",
+      "V6ref": "U37",
+      "uid": "DXZCEMBG",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "1",
+      "V3net": "LDO_PWR",
+      "V6net": "LDO_PWR",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U47",
+      "V6ref": "U37",
+      "uid": "DXZCEMBG",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "3",
+      "V3net": "LDO_PWR",
+      "V6net": "LDO_PWR",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U47",
+      "V6ref": "U37",
+      "uid": "DXZCEMBG",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "4",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U47",
+      "V6ref": "U37",
+      "uid": "DXZCEMBG",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "5",
+      "V3net": "VCC_SGM_SPDT",
+      "V6net": "VCC_SGM_SPDT",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U46",
+      "V6ref": "U36",
+      "uid": "HOSBBYKJ",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U46",
+      "V6ref": "U36",
+      "uid": "HOSBBYKJ",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "1",
+      "V3net": "LDO_PWR",
+      "V6net": "LDO_PWR",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U46",
+      "V6ref": "U36",
+      "uid": "HOSBBYKJ",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "4",
+      "V3net": "NetRX1_1",
+      "V6net": "NetRX1_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U46",
+      "V6ref": "U36",
+      "uid": "HOSBBYKJ",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "3",
+      "V3net": "NetU3_6",
+      "V6net": "TX_EN",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U46",
+      "V6ref": "U36",
+      "uid": "HOSBBYKJ",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "5",
+      "V3net": "NetC72_2",
+      "V6net": "NetC104_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U48",
+      "V6ref": "U38",
+      "uid": "UVFTOHEF",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U48",
+      "V6ref": "U38",
+      "uid": "UVFTOHEF",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "1",
+      "V3net": "LDO_PWR",
+      "V6net": "LDO_PWR",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U48",
+      "V6ref": "U38",
+      "uid": "UVFTOHEF",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "3",
+      "V3net": "LDO_PWR",
+      "V6net": "LDO_PWR",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U48",
+      "V6ref": "U38",
+      "uid": "UVFTOHEF",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "4",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U48",
+      "V6ref": "U38",
+      "uid": "UVFTOHEF",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "5",
+      "V3net": "VCC_+1.8 V",
+      "V6net": "VCC_+1.8 V",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U41",
+      "V6ref": "U32",
+      "uid": "KMBLBVLL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U41",
+      "V6ref": "U32",
+      "uid": "KMBLBVLL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "3",
+      "V3net": "LDO_PWR",
+      "V6net": "LDO_PWR",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U41",
+      "V6ref": "U32",
+      "uid": "KMBLBVLL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "1",
+      "V3net": "LDO_PWR",
+      "V6net": "LDO_PWR",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U41",
+      "V6ref": "U32",
+      "uid": "KMBLBVLL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "4",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U41",
+      "V6ref": "U32",
+      "uid": "KMBLBVLL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "5",
+      "V3net": "VCC_+3.3 V",
+      "V6net": "VCC_+3.3 V",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U45",
+      "V6ref": "U35",
+      "uid": "KRZEYLPS",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U45",
+      "V6ref": "U35",
+      "uid": "KRZEYLPS",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "1",
+      "V3net": "LDO_PWR",
+      "V6net": "LDO_PWR",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U45",
+      "V6ref": "U35",
+      "uid": "KRZEYLPS",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "3",
+      "V3net": "LDO_PWR",
+      "V6net": "LDO_PWR",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U45",
+      "V6ref": "U35",
+      "uid": "KRZEYLPS",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "5",
+      "V3net": "NetC224_1",
+      "V6net": "NetC223_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U45",
+      "V6ref": "U35",
+      "uid": "KRZEYLPS",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "4",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U44",
+      "V6ref": "U34",
+      "uid": "RILSAHNH",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U44",
+      "V6ref": "U34",
+      "uid": "RILSAHNH",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "3",
+      "V3net": "DC_5V",
+      "V6net": "DC_5V",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U44",
+      "V6ref": "U34",
+      "uid": "RILSAHNH",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "1",
+      "V3net": "DC_5V",
+      "V6net": "DC_5V",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U44",
+      "V6ref": "U34",
+      "uid": "RILSAHNH",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "4",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U44",
+      "V6ref": "U34",
+      "uid": "RILSAHNH",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "5",
+      "V3net": "LO_LNA_5V",
+      "V6net": "LO_LNA_5V",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U39",
+      "V6ref": "U29",
+      "uid": "JSVAXUMO",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U39",
+      "V6ref": "U29",
+      "uid": "JSVAXUMO",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "1",
+      "V3net": "DC_5V",
+      "V6net": "DC_5V",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U39",
+      "V6ref": "U29",
+      "uid": "JSVAXUMO",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "5",
+      "V3net": "LNA_5V",
+      "V6net": "LNA_5V",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U39",
+      "V6ref": "U29",
+      "uid": "JSVAXUMO",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "4",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U39",
+      "V6ref": "U29",
+      "uid": "JSVAXUMO",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "3",
+      "V3net": "NetU3_9",
+      "V6net": "NetU1_9",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U1",
+      "V6ref": "U28",
+      "uid": "MLLOVEWL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U1",
+      "V6ref": "U28",
+      "uid": "MLLOVEWL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "6",
+      "V3net": "NetC1_1",
+      "V6net": "NetC200_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U1",
+      "V6ref": "U28",
+      "uid": "MLLOVEWL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "3",
+      "V3net": "NetR2_1",
+      "V6net": "NetR57_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U1",
+      "V6ref": "U28",
+      "uid": "MLLOVEWL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "1",
+      "V3net": "NetC1_2",
+      "V6net": "NetC200_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U1",
+      "V6ref": "U28",
+      "uid": "MLLOVEWL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "4",
+      "V3net": "ADP_IN",
+      "V6net": "ADP_IN",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U1",
+      "V6ref": "U28",
+      "uid": "MLLOVEWL",
+      "sheet": "Power_Sch.SchDoc",
+      "pin": "5",
+      "V3net": "ADP_IN",
+      "V6net": "ADP_IN",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "LDMOS1",
+      "V6ref": "LDMOS1",
+      "uid": "VOGHWVII",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "3",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "LDMOS1",
+      "V6ref": "LDMOS1",
+      "uid": "VOGHWVII",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "1",
+      "V3net": "NetC75_1",
+      "V6net": "NetC107_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "LDMOS1",
+      "V6ref": "LDMOS1",
+      "uid": "VOGHWVII",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "2",
+      "V3net": "NetC92_2",
+      "V6net": "NetC120_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U12",
+      "V6ref": "U10",
+      "uid": "ABESMGNK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U12",
+      "V6ref": "U10",
+      "uid": "ABESMGNK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U12",
+      "V6ref": "U10",
+      "uid": "ABESMGNK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U12",
+      "V6ref": "U10",
+      "uid": "ABESMGNK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "3",
+      "V3net": "RX2",
+      "V6net": "RX2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U12",
+      "V6ref": "U10",
+      "uid": "ABESMGNK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "4",
+      "V3net": "NetC96_1",
+      "V6net": "NetC115_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U12",
+      "V6ref": "U10",
+      "uid": "ABESMGNK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "1",
+      "V3net": "NetC87_2",
+      "V6net": "NetC122_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U12",
+      "V6ref": "U10",
+      "uid": "ABESMGNK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "2",
+      "V3net": "NetC104_2",
+      "V6net": "NetC131_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u23",
+      "V6ref": "u19",
+      "uid": "VOZLFOPA",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "0",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u23",
+      "V6ref": "u19",
+      "uid": "VOZLFOPA",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "8",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u23",
+      "V6ref": "u19",
+      "uid": "VOZLFOPA",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "3",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u23",
+      "V6ref": "u19",
+      "uid": "VOZLFOPA",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "4",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u23",
+      "V6ref": "u19",
+      "uid": "VOZLFOPA",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "6",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u23",
+      "V6ref": "u19",
+      "uid": "VOZLFOPA",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u23",
+      "V6ref": "u19",
+      "uid": "VOZLFOPA",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "7",
+      "V3net": "NetC144_2",
+      "V6net": "NetC166_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u23",
+      "V6ref": "u19",
+      "uid": "VOZLFOPA",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "2",
+      "V3net": "NetC143_1",
+      "V6net": "NetC165_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u23",
+      "V6ref": "u19",
+      "uid": "VOZLFOPA",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "1",
+      "V3net": "NetC125_2",
+      "V6net": "NetC151_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "3",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "25",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "25",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "4",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "18",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "17",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "15",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "6",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "12",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "11",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "13",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "8",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "7",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "10",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "9",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "16",
+      "V3net": "NetR37_1",
+      "V6net": "NetR52_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "14",
+      "V3net": "NetC145_2",
+      "V6net": "NetC168_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "NetC105_1",
+      "V6net": "NetC167_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "2",
+      "V3net": "LO_LNA_5V",
+      "V6net": "LO_LNA_5V",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "22",
+      "V3net": "ATTN1_D3",
+      "V6net": "ATTN1_D3",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "19",
+      "V3net": "ATTN1_D6",
+      "V6net": "ATTN1_D6",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "23",
+      "V3net": "ATTN1_D2",
+      "V6net": "ATTN1_D2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "20",
+      "V3net": "ATTN1_D5",
+      "V6net": "ATTN1_D5",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "24",
+      "V3net": "ATTN1_D1",
+      "V6net": "ATTN1_D1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "21",
+      "V3net": "ATTN1_D4",
+      "V6net": "ATTN1_D4",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U20",
+      "V6ref": "U17",
+      "uid": "GNQYKSOK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "1",
+      "V3net": "ATTN1_D0",
+      "V6net": "ATTN1_D0",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U27",
+      "V6ref": "U21",
+      "uid": "NWUFBQVT",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "3",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U27",
+      "V6ref": "U21",
+      "uid": "NWUFBQVT",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "4",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U27",
+      "V6ref": "U21",
+      "uid": "NWUFBQVT",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "2",
+      "V3net": "NetR32_1",
+      "V6net": "NetR45_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U27",
+      "V6ref": "U21",
+      "uid": "NWUFBQVT",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "NetR36_2",
+      "V6net": "NetR51_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U27",
+      "V6ref": "U21",
+      "uid": "NWUFBQVT",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "1",
+      "V3net": "NetC147_1",
+      "V6net": "NetC170_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U27",
+      "V6ref": "U21",
+      "uid": "NWUFBQVT",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "6",
+      "V3net": "NetC148_2",
+      "V6net": "NetC171_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U19",
+      "V6ref": "U14",
+      "uid": "ZOQNMJIV",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U19",
+      "V6ref": "U14",
+      "uid": "ZOQNMJIV",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "8",
+      "V3net": "NetC114_2",
+      "V6net": "NetC139_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U19",
+      "V6ref": "U14",
+      "uid": "ZOQNMJIV",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "7",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U19",
+      "V6ref": "U14",
+      "uid": "ZOQNMJIV",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "4",
+      "V3net": "NetC127_2",
+      "V6net": "NetC150_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U19",
+      "V6ref": "U14",
+      "uid": "ZOQNMJIV",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "2",
+      "V3net": "NetC114_2",
+      "V6net": "NetC139_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U19",
+      "V6ref": "U14",
+      "uid": "ZOQNMJIV",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "1",
+      "V3net": "NetR32_1",
+      "V6net": "NetR45_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U19",
+      "V6ref": "U14",
+      "uid": "ZOQNMJIV",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "3",
+      "V3net": "PA0",
+      "V6net": "PA0",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U19",
+      "V6ref": "U14",
+      "uid": "ZOQNMJIV",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "6",
+      "V3net": "PA0",
+      "V6net": "PA0",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u24",
+      "V6ref": "u20",
+      "uid": "QDAOIGQK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "0",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u24",
+      "V6ref": "u20",
+      "uid": "QDAOIGQK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "8",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u24",
+      "V6ref": "u20",
+      "uid": "QDAOIGQK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "3",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u24",
+      "V6ref": "u20",
+      "uid": "QDAOIGQK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "6",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u24",
+      "V6ref": "u20",
+      "uid": "QDAOIGQK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "4",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u24",
+      "V6ref": "u20",
+      "uid": "QDAOIGQK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u24",
+      "V6ref": "u20",
+      "uid": "QDAOIGQK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "1",
+      "V3net": "NetC126_2",
+      "V6net": "NetC152_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u24",
+      "V6ref": "u20",
+      "uid": "QDAOIGQK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "2",
+      "V3net": "NetC145_1",
+      "V6net": "NetC168_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u24",
+      "V6ref": "u20",
+      "uid": "QDAOIGQK",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "7",
+      "V3net": "NetC146_2",
+      "V6net": "NetC169_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U25",
+      "V6ref": "U18",
+      "uid": "NTZCTQVT",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U25",
+      "V6ref": "U18",
+      "uid": "NTZCTQVT",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "7",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U25",
+      "V6ref": "U18",
+      "uid": "NTZCTQVT",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "3",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U25",
+      "V6ref": "U18",
+      "uid": "NTZCTQVT",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "1",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U25",
+      "V6ref": "U18",
+      "uid": "NTZCTQVT",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "2",
+      "V3net": "NetC148_1",
+      "V6net": "NetC171_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U25",
+      "V6ref": "U18",
+      "uid": "NTZCTQVT",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "6",
+      "V3net": "NetC102_2",
+      "V6net": "NetC163_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U25",
+      "V6ref": "U18",
+      "uid": "NTZCTQVT",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "4",
+      "V3net": "NetC103_2",
+      "V6net": "NetC172_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u33",
+      "V6ref": "u25",
+      "uid": "JXRRIGUG",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "6",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u33",
+      "V6ref": "u25",
+      "uid": "JXRRIGUG",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u33",
+      "V6ref": "u25",
+      "uid": "JXRRIGUG",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "8",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u33",
+      "V6ref": "u25",
+      "uid": "JXRRIGUG",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "0",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u33",
+      "V6ref": "u25",
+      "uid": "JXRRIGUG",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "4",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u33",
+      "V6ref": "u25",
+      "uid": "JXRRIGUG",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "3",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u33",
+      "V6ref": "u25",
+      "uid": "JXRRIGUG",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "7",
+      "V3net": "NetC188_2",
+      "V6net": "NetC195_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u33",
+      "V6ref": "u25",
+      "uid": "JXRRIGUG",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "2",
+      "V3net": "NetC187_1",
+      "V6net": "NetC194_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "u33",
+      "V6ref": "u25",
+      "uid": "JXRRIGUG",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "1",
+      "V3net": "NetC169_2",
+      "V6net": "NetC181_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "3",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "4",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "6",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "9",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "7",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "8",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "25",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "25",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "18",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "17",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "10",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "11",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "13",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "15",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "12",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "16",
+      "V3net": "NetR42_1",
+      "V6net": "NetR55_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "2",
+      "V3net": "LO_LNA_5V",
+      "V6net": "LO_LNA_5V",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "14",
+      "V3net": "NetC189_2",
+      "V6net": "NetC191_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "NetC71_1",
+      "V6net": "NetC190_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "22",
+      "V3net": "ATTN1_D3",
+      "V6net": "ATTN1_D3",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "19",
+      "V3net": "ATTN1_D6",
+      "V6net": "ATTN1_D6",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "23",
+      "V3net": "ATTN1_D2",
+      "V6net": "ATTN1_D2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "20",
+      "V3net": "ATTN1_D5",
+      "V6net": "ATTN1_D5",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "24",
+      "V3net": "ATTN1_D1",
+      "V6net": "ATTN1_D1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "21",
+      "V3net": "ATTN1_D4",
+      "V6net": "ATTN1_D4",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U32",
+      "V6ref": "U22",
+      "uid": "TCUTVVTO",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "1",
+      "V3net": "ATTN1_D0",
+      "V6net": "ATTN1_D0",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U17",
+      "V6ref": "U15",
+      "uid": "NUBQJUHB",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U17",
+      "V6ref": "U15",
+      "uid": "NUBQJUHB",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "NetC135_1",
+      "V6net": "NetC147_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U17",
+      "V6ref": "U15",
+      "uid": "NUBQJUHB",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "6",
+      "V3net": "V4_INV",
+      "V6net": "V4_INV",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U17",
+      "V6ref": "U15",
+      "uid": "NUBQJUHB",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "3",
+      "V3net": "NetC185_1",
+      "V6net": "NetC145_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U17",
+      "V6ref": "U15",
+      "uid": "NUBQJUHB",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "1",
+      "V3net": "RF_Ann",
+      "V6net": "RF_Ann",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U17",
+      "V6ref": "U15",
+      "uid": "NUBQJUHB",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "4",
+      "V3net": "VCC_SGM_SPDT",
+      "V6net": "VCC_SGM_SPDT",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U31",
+      "V6ref": "U24",
+      "uid": "JRTPUPHE",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U31",
+      "V6ref": "U24",
+      "uid": "JRTPUPHE",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "NetC156_2",
+      "V6net": "NetC193_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U31",
+      "V6ref": "U24",
+      "uid": "JRTPUPHE",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "3",
+      "V3net": "NetC157_1",
+      "V6net": "NetC188_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U31",
+      "V6ref": "U24",
+      "uid": "JRTPUPHE",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "1",
+      "V3net": "RX1",
+      "V6net": "RX1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U31",
+      "V6ref": "U24",
+      "uid": "JRTPUPHE",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "6",
+      "V3net": "V4",
+      "V6net": "V4",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U31",
+      "V6ref": "U24",
+      "uid": "JRTPUPHE",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "4",
+      "V3net": "VCC_SGM_SPDT",
+      "V6net": "VCC_SGM_SPDT",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U36",
+      "V6ref": "U23",
+      "uid": "NEWLTUPS",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "2",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U36",
+      "V6ref": "U23",
+      "uid": "NEWLTUPS",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "1",
+      "V3net": "NetC188_1",
+      "V6net": "NetC195_1",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U36",
+      "V6ref": "U23",
+      "uid": "NEWLTUPS",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "3",
+      "V3net": "LO2",
+      "V6net": "LO2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U36",
+      "V6ref": "U23",
+      "uid": "NEWLTUPS",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "6",
+      "V3net": "V4",
+      "V6net": "V4",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U36",
+      "V6ref": "U23",
+      "uid": "NEWLTUPS",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "4",
+      "V3net": "VCC_SGM_SPDT",
+      "V6net": "VCC_SGM_SPDT",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U36",
+      "V6ref": "U23",
+      "uid": "NEWLTUPS",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "NetC71_2",
+      "V6net": "NetC190_2",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U9",
+      "V6ref": "U16",
+      "uid": "YRROTKFX",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "3",
+      "V3net": "GND",
+      "V6net": "GND",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U9",
+      "V6ref": "U16",
+      "uid": "YRROTKFX",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "1",
+      "V3net": "NoNet",
+      "V6net": "NoNet",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U9",
+      "V6ref": "U16",
+      "uid": "YRROTKFX",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "4",
+      "V3net": "V4_MCU_INV",
+      "V6net": "V4_MCU_INV",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U9",
+      "V6ref": "U16",
+      "uid": "YRROTKFX",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "5",
+      "V3net": "VCC_SGM_SPDT",
+      "V6net": "VCC_SGM_SPDT",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    },
+    {
+      "V3ref": "U9",
+      "V6ref": "U16",
+      "uid": "YRROTKFX",
+      "sheet": "RF_circuit.SchDoc",
+      "pin": "2",
+      "V3net": "V4_MCU",
+      "V6net": "V4_MCU",
+      "status": "PASS-继承",
+      "lost": [],
+      "added_old_components": []
+    }
+  ],
+  "V6pads": [
+    [
+      "P1",
+      "1",
+      "GND"
+    ],
+    [
+      "P1",
+      "2",
+      "GND"
+    ],
+    [
+      "P1",
+      "3",
+      "GND"
+    ],
+    [
+      "P1",
+      "4",
+      "NetF1_1"
+    ],
+    [
+      "P1",
+      "5",
+      "NetF1_1"
+    ],
+    [
+      "P1",
+      "6",
+      "NetF1_1"
+    ],
+    [
+      "P1",
+      "7",
+      "NetF1_1"
+    ],
+    [
+      "P1",
+      "8",
+      "PA13"
+    ],
+    [
+      "P1",
+      "9",
+      "PA14"
+    ],
+    [
+      "P1",
+      "10",
+      "PE5"
+    ],
+    [
+      "P1",
+      "11",
+      "PE1"
+    ],
+    [
+      "P1",
+      "12",
+      "PC7"
+    ],
+    [
+      "P1",
+      "13",
+      "SWDIO"
+    ],
+    [
+      "P1",
+      "14",
+      "SWCLK"
+    ],
+    [
+      "P1",
+      "15",
+      "PB6"
+    ],
+    [
+      "P1",
+      "16",
+      "PB7"
+    ],
+    [
+      "P1",
+      "17",
+      "SPI_CS"
+    ],
+    [
+      "P1",
+      "18",
+      "SPI_MOSI"
+    ],
+    [
+      "P1",
+      "19",
+      "SPI_MISO"
+    ],
+    [
+      "P1",
+      "20",
+      "SPI_CLK"
+    ],
+    [
+      "P1",
+      "21",
+      "LINKLED"
+    ],
+    [
+      "P1",
+      "22",
+      "GND"
+    ],
+    [
+      "P1",
+      "23",
+      "RXN"
+    ],
+    [
+      "P1",
+      "24",
+      "RXP"
+    ],
+    [
+      "P1",
+      "25",
+      "TXN"
+    ],
+    [
+      "P1",
+      "26",
+      "TXP"
+    ],
+    [
+      "P1",
+      "27",
+      "GND"
+    ],
+    [
+      "P1",
+      "28",
+      "ACTLED"
+    ],
+    [
+      "P1",
+      "29",
+      "PF0/TX0"
+    ],
+    [
+      "P1",
+      "30",
+      "PF1/RX0"
+    ],
+    [
+      "P1",
+      "31",
+      "GND"
+    ],
+    [
+      "P1",
+      "31",
+      "GND"
+    ],
+    [
+      "U8",
+      "6",
+      "GND"
+    ],
+    [
+      "U8",
+      "7",
+      "GND"
+    ],
+    [
+      "U8",
+      "9",
+      "GND"
+    ],
+    [
+      "C230",
+      "2",
+      "GND"
+    ],
+    [
+      "C233",
+      "2",
+      "GND"
+    ],
+    [
+      "U40",
+      "2",
+      "GND"
+    ],
+    [
+      "U2",
+      "48",
+      "GND"
+    ],
+    [
+      "U2",
+      "42",
+      "GND"
+    ],
+    [
+      "U2",
+      "41",
+      "GND"
+    ],
+    [
+      "U2",
+      "40",
+      "GND"
+    ],
+    [
+      "U2",
+      "39",
+      "GND"
+    ],
+    [
+      "U2",
+      "38",
+      "GND"
+    ],
+    [
+      "U2",
+      "29",
+      "GND"
+    ],
+    [
+      "U2",
+      "23",
+      "GND"
+    ],
+    [
+      "U2",
+      "19",
+      "GND"
+    ],
+    [
+      "U2",
+      "16",
+      "GND"
+    ],
+    [
+      "U2",
+      "14",
+      "GND"
+    ],
+    [
+      "U2",
+      "9",
+      "GND"
+    ],
+    [
+      "U2",
+      "3",
+      "GND"
+    ],
+    [
+      "Y2",
+      "4",
+      "GND"
+    ],
+    [
+      "Y2",
+      "2",
+      "GND"
+    ],
+    [
+      "C19",
+      "1",
+      "GND"
+    ],
+    [
+      "C14",
+      "2",
+      "GND"
+    ],
+    [
+      "C8",
+      "2",
+      "GND"
+    ],
+    [
+      "R9",
+      "2",
+      "GND"
+    ],
+    [
+      "D1",
+      "2",
+      "GND"
+    ],
+    [
+      "C15",
+      "2",
+      "GND"
+    ],
+    [
+      "C16",
+      "2",
+      "GND"
+    ],
+    [
+      "C9",
+      "2",
+      "GND"
+    ],
+    [
+      "C13",
+      "2",
+      "GND"
+    ],
+    [
+      "C17",
+      "2",
+      "GND"
+    ],
+    [
+      "C10",
+      "2",
+      "GND"
+    ],
+    [
+      "C18",
+      "2",
+      "GND"
+    ],
+    [
+      "C11",
+      "2",
+      "GND"
+    ],
+    [
+      "C12",
+      "2",
+      "GND"
+    ],
+    [
+      "C215",
+      "2",
+      "GND"
+    ],
+    [
+      "C214",
+      "2",
+      "GND"
+    ],
+    [
+      "U31",
+      "2",
+      "GND"
+    ],
+    [
+      "R64",
+      "1",
+      "GND"
+    ],
+    [
+      "C211",
+      "2",
+      "GND"
+    ],
+    [
+      "C210",
+      "2",
+      "GND"
+    ],
+    [
+      "C162",
+      "2",
+      "GND"
+    ],
+    [
+      "C148",
+      "2",
+      "GND"
+    ],
+    [
+      "C141",
+      "2",
+      "GND"
+    ],
+    [
+      "U16",
+      "3",
+      "GND"
+    ],
+    [
+      "R41",
+      "1",
+      "GND"
+    ],
+    [
+      "C227",
+      "2",
+      "GND"
+    ],
+    [
+      "U37",
+      "2",
+      "GND"
+    ],
+    [
+      "C155",
+      "2",
+      "GND"
+    ],
+    [
+      "U15",
+      "2",
+      "GND"
+    ],
+    [
+      "C147",
+      "2",
+      "GND"
+    ],
+    [
+      "U10",
+      "5",
+      "GND"
+    ],
+    [
+      "U10",
+      "5",
+      "GND"
+    ],
+    [
+      "C226",
+      "2",
+      "GND"
+    ],
+    [
+      "C125",
+      "2",
+      "GND"
+    ],
+    [
+      "U10",
+      "5",
+      "GND"
+    ],
+    [
+      "C111",
+      "2",
+      "GND"
+    ],
+    [
+      "C107",
+      "2",
+      "GND"
+    ],
+    [
+      "C110",
+      "1",
+      "GND"
+    ],
+    [
+      "C113",
+      "1",
+      "GND"
+    ],
+    [
+      "C114",
+      "1",
+      "GND"
+    ],
+    [
+      "C184",
+      "2",
+      "GND"
+    ],
+    [
+      "U23",
+      "2",
+      "GND"
+    ],
+    [
+      "C196",
+      "2",
+      "GND"
+    ],
+    [
+      "R42",
+      "1",
+      "GND"
+    ],
+    [
+      "C173",
+      "2",
+      "GND"
+    ],
+    [
+      "C175",
+      "1",
+      "GND"
+    ],
+    [
+      "C174",
+      "1",
+      "GND"
+    ],
+    [
+      "C142",
+      "2",
+      "GND"
+    ],
+    [
+      "C135",
+      "2",
+      "GND"
+    ],
+    [
+      "C136",
+      "1",
+      "GND"
+    ],
+    [
+      "C137",
+      "1",
+      "GND"
+    ],
+    [
+      "C151",
+      "1",
+      "GND"
+    ],
+    [
+      "C156",
+      "1",
+      "GND"
+    ],
+    [
+      "P4",
+      "3",
+      "GND"
+    ],
+    [
+      "C160",
+      "1",
+      "GND"
+    ],
+    [
+      "P4",
+      "4",
+      "GND"
+    ],
+    [
+      "C158",
+      "1",
+      "GND"
+    ],
+    [
+      "C153",
+      "1",
+      "GND"
+    ],
+    [
+      "C164",
+      "2",
+      "GND"
+    ],
+    [
+      "U17",
+      "3",
+      "GND"
+    ],
+    [
+      "U17",
+      "25",
+      "GND"
+    ],
+    [
+      "U17",
+      "25",
+      "GND"
+    ],
+    [
+      "U17",
+      "4",
+      "GND"
+    ],
+    [
+      "u19",
+      "0",
+      "GND"
+    ],
+    [
+      "u19",
+      "8",
+      "GND"
+    ],
+    [
+      "C138",
+      "1",
+      "GND"
+    ],
+    [
+      "C144",
+      "2",
+      "GND"
+    ],
+    [
+      "C140",
+      "2",
+      "GND"
+    ],
+    [
+      "U17",
+      "18",
+      "GND"
+    ],
+    [
+      "C146",
+      "2",
+      "GND"
+    ],
+    [
+      "C152",
+      "1",
+      "GND"
+    ],
+    [
+      "C157",
+      "1",
+      "GND"
+    ],
+    [
+      "C161",
+      "1",
+      "GND"
+    ],
+    [
+      "U17",
+      "17",
+      "GND"
+    ],
+    [
+      "U17",
+      "15",
+      "GND"
+    ],
+    [
+      "C143",
+      "2",
+      "GND"
+    ],
+    [
+      "C154",
+      "1",
+      "GND"
+    ],
+    [
+      "C208",
+      "2",
+      "GND"
+    ],
+    [
+      "u20",
+      "0",
+      "GND"
+    ],
+    [
+      "C159",
+      "1",
+      "GND"
+    ],
+    [
+      "u20",
+      "8",
+      "GND"
+    ],
+    [
+      "U29",
+      "2",
+      "GND"
+    ],
+    [
+      "P4",
+      "1",
+      "GND"
+    ],
+    [
+      "C185",
+      "2",
+      "GND"
+    ],
+    [
+      "P4",
+      "6",
+      "GND"
+    ],
+    [
+      "U24",
+      "2",
+      "GND"
+    ],
+    [
+      "C197",
+      "2",
+      "GND"
+    ],
+    [
+      "u19",
+      "3",
+      "GND"
+    ],
+    [
+      "u19",
+      "4",
+      "GND"
+    ],
+    [
+      "u19",
+      "6",
+      "GND"
+    ],
+    [
+      "U17",
+      "6",
+      "GND"
+    ],
+    [
+      "u19",
+      "5",
+      "GND"
+    ],
+    [
+      "u25",
+      "6",
+      "GND"
+    ],
+    [
+      "u25",
+      "5",
+      "GND"
+    ],
+    [
+      "u25",
+      "8",
+      "GND"
+    ],
+    [
+      "C177",
+      "2",
+      "GND"
+    ],
+    [
+      "C178",
+      "2",
+      "GND"
+    ],
+    [
+      "C176",
+      "1",
+      "GND"
+    ],
+    [
+      "C179",
+      "2",
+      "GND"
+    ],
+    [
+      "C182",
+      "1",
+      "GND"
+    ],
+    [
+      "C186",
+      "1",
+      "GND"
+    ],
+    [
+      "C180",
+      "2",
+      "GND"
+    ],
+    [
+      "C238",
+      "1",
+      "GND"
+    ],
+    [
+      "C239",
+      "1",
+      "GND"
+    ],
+    [
+      "U17",
+      "12",
+      "GND"
+    ],
+    [
+      "U17",
+      "11",
+      "GND"
+    ],
+    [
+      "U17",
+      "13",
+      "GND"
+    ],
+    [
+      "U17",
+      "8",
+      "GND"
+    ],
+    [
+      "U17",
+      "7",
+      "GND"
+    ],
+    [
+      "U17",
+      "10",
+      "GND"
+    ],
+    [
+      "U17",
+      "9",
+      "GND"
+    ],
+    [
+      "u20",
+      "3",
+      "GND"
+    ],
+    [
+      "u20",
+      "6",
+      "GND"
+    ],
+    [
+      "u20",
+      "4",
+      "GND"
+    ],
+    [
+      "U18",
+      "5",
+      "GND"
+    ],
+    [
+      "U18",
+      "7",
+      "GND"
+    ],
+    [
+      "U18",
+      "3",
+      "GND"
+    ],
+    [
+      "u20",
+      "5",
+      "GND"
+    ],
+    [
+      "U18",
+      "1",
+      "GND"
+    ],
+    [
+      "R51",
+      "1",
+      "GND"
+    ],
+    [
+      "C207",
+      "2",
+      "GND"
+    ],
+    [
+      "R45",
+      "2",
+      "GND"
+    ],
+    [
+      "C220",
+      "2",
+      "GND"
+    ],
+    [
+      "U34",
+      "2",
+      "GND"
+    ],
+    [
+      "u25",
+      "0",
+      "GND"
+    ],
+    [
+      "u25",
+      "4",
+      "GND"
+    ],
+    [
+      "u25",
+      "3",
+      "GND"
+    ],
+    [
+      "C181",
+      "1",
+      "GND"
+    ],
+    [
+      "C189",
+      "1",
+      "GND"
+    ],
+    [
+      "C183",
+      "1",
+      "GND"
+    ],
+    [
+      "U21",
+      "3",
+      "GND"
+    ],
+    [
+      "U21",
+      "4",
+      "GND"
+    ],
+    [
+      "C139",
+      "1",
+      "GND"
+    ],
+    [
+      "C221",
+      "2",
+      "GND"
+    ],
+    [
+      "C237",
+      "1",
+      "GND"
+    ],
+    [
+      "U14",
+      "5",
+      "GND"
+    ],
+    [
+      "C236",
+      "1",
+      "GND"
+    ],
+    [
+      "C112",
+      "1",
+      "GND"
+    ],
+    [
+      "LDMOS1",
+      "3",
+      "GND"
+    ],
+    [
+      "C187",
+      "2",
+      "GND"
+    ],
+    [
+      "U22",
+      "3",
+      "GND"
+    ],
+    [
+      "U22",
+      "4",
+      "GND"
+    ],
+    [
+      "U22",
+      "6",
+      "GND"
+    ],
+    [
+      "U22",
+      "9",
+      "GND"
+    ],
+    [
+      "U22",
+      "7",
+      "GND"
+    ],
+    [
+      "U22",
+      "8",
+      "GND"
+    ],
+    [
+      "C213",
+      "2",
+      "GND"
+    ],
+    [
+      "C212",
+      "2",
+      "GND"
+    ],
+    [
+      "C109",
+      "1",
+      "GND"
+    ],
+    [
+      "RX2",
+      "2",
+      "GND"
+    ],
+    [
+      "C104",
+      "1",
+      "GND"
+    ],
+    [
+      "C225",
+      "2",
+      "GND"
+    ],
+    [
+      "C128",
+      "1",
+      "GND"
+    ],
+    [
+      "C126",
+      "1",
+      "GND"
+    ],
+    [
+      "C123",
+      "2",
+      "GND"
+    ],
+    [
+      "C127",
+      "1",
+      "GND"
+    ],
+    [
+      "C124",
+      "2",
+      "GND"
+    ],
+    [
+      "P3",
+      "3",
+      "GND"
+    ],
+    [
+      "P3",
+      "1",
+      "GND"
+    ],
+    [
+      "U36",
+      "2",
+      "GND"
+    ],
+    [
+      "C224",
+      "2",
+      "GND"
+    ],
+    [
+      "R60",
+      "1",
+      "GND"
+    ],
+    [
+      "C205",
+      "2",
+      "GND"
+    ],
+    [
+      "C206",
+      "2",
+      "GND"
+    ],
+    [
+      "U28",
+      "2",
+      "GND"
+    ],
+    [
+      "C231",
+      "2",
+      "GND"
+    ],
+    [
+      "U39",
+      "2",
+      "GND"
+    ],
+    [
+      "U30",
+      "2",
+      "GND"
+    ],
+    [
+      "C232",
+      "2",
+      "GND"
+    ],
+    [
+      "C129",
+      "1",
+      "GND"
+    ],
+    [
+      "C134",
+      "1",
+      "GND"
+    ],
+    [
+      "u9",
+      "5",
+      "GND"
+    ],
+    [
+      "C108",
+      "1",
+      "GND"
+    ],
+    [
+      "C98",
+      "1",
+      "GND"
+    ],
+    [
+      "R32",
+      "1",
+      "GND"
+    ],
+    [
+      "P3",
+      "4",
+      "GND"
+    ],
+    [
+      "u9",
+      "6",
+      "GND"
+    ],
+    [
+      "u9",
+      "8",
+      "GND"
+    ],
+    [
+      "P3",
+      "6",
+      "GND"
+    ],
+    [
+      "u9",
+      "0",
+      "GND"
+    ],
+    [
+      "C99",
+      "2",
+      "GND"
+    ],
+    [
+      "C101",
+      "1",
+      "GND"
+    ],
+    [
+      "C103",
+      "1",
+      "GND"
+    ],
+    [
+      "u9",
+      "3",
+      "GND"
+    ],
+    [
+      "u9",
+      "4",
+      "GND"
+    ],
+    [
+      "C105",
+      "1",
+      "GND"
+    ],
+    [
+      "U12",
+      "2",
+      "GND"
+    ],
+    [
+      "C106",
+      "1",
+      "GND"
+    ],
+    [
+      "U11",
+      "2",
+      "GND"
+    ],
+    [
+      "C130",
+      "1",
+      "GND"
+    ],
+    [
+      "C100",
+      "1",
+      "GND"
+    ],
+    [
+      "C102",
+      "1",
+      "GND"
+    ],
+    [
+      "U22",
+      "25",
+      "GND"
+    ],
+    [
+      "U22",
+      "25",
+      "GND"
+    ],
+    [
+      "U22",
+      "18",
+      "GND"
+    ],
+    [
+      "U22",
+      "17",
+      "GND"
+    ],
+    [
+      "U22",
+      "10",
+      "GND"
+    ],
+    [
+      "U22",
+      "11",
+      "GND"
+    ],
+    [
+      "U22",
+      "13",
+      "GND"
+    ],
+    [
+      "U22",
+      "15",
+      "GND"
+    ],
+    [
+      "U22",
+      "12",
+      "GND"
+    ],
+    [
+      "U41",
+      "33",
+      "GND"
+    ],
+    [
+      "P2",
+      "6",
+      "GND"
+    ],
+    [
+      "P2",
+      "1",
+      "GND"
+    ],
+    [
+      "P2",
+      "4",
+      "GND"
+    ],
+    [
+      "C20",
+      "2",
+      "GND"
+    ],
+    [
+      "P2",
+      "3",
+      "GND"
+    ],
+    [
+      "P5",
+      "4",
+      "GND"
+    ],
+    [
+      "P5",
+      "3",
+      "GND"
+    ],
+    [
+      "P5",
+      "6",
+      "GND"
+    ],
+    [
+      "P5",
+      "1",
+      "GND"
+    ],
+    [
+      "U35",
+      "2",
+      "GND"
+    ],
+    [
+      "C223",
+      "2",
+      "GND"
+    ],
+    [
+      "C222",
+      "2",
+      "GND"
+    ],
+    [
+      "U3",
+      "5",
+      "GND"
+    ],
+    [
+      "U3",
+      "2",
+      "GND"
+    ],
+    [
+      "C62",
+      "1",
+      "GND"
+    ],
+    [
+      "C63",
+      "1",
+      "GND"
+    ],
+    [
+      "C43",
+      "1",
+      "GND"
+    ],
+    [
+      "C44",
+      "1",
+      "GND"
+    ],
+    [
+      "U5",
+      "65",
+      "GND"
+    ],
+    [
+      "C45",
+      "1",
+      "GND"
+    ],
+    [
+      "U4",
+      "5",
+      "GND"
+    ],
+    [
+      "U4",
+      "2",
+      "GND"
+    ],
+    [
+      "C64",
+      "1",
+      "GND"
+    ],
+    [
+      "R67",
+      "1",
+      "GND"
+    ],
+    [
+      "Y3",
+      "4",
+      "GND"
+    ],
+    [
+      "C234",
+      "2",
+      "GND"
+    ],
+    [
+      "Y3",
+      "2",
+      "GND"
+    ],
+    [
+      "C235",
+      "1",
+      "GND"
+    ],
+    [
+      "C23",
+      "1",
+      "GND"
+    ],
+    [
+      "C22",
+      "1",
+      "GND"
+    ],
+    [
+      "C24",
+      "1",
+      "GND"
+    ],
+    [
+      "C21",
+      "2",
+      "GND"
+    ],
+    [
+      "C29",
+      "1",
+      "GND"
+    ],
+    [
+      "C90",
+      "1",
+      "GND"
+    ],
+    [
+      "R30",
+      "1",
+      "GND"
+    ],
+    [
+      "C93",
+      "1",
+      "GND"
+    ],
+    [
+      "C25",
+      "1",
+      "GND"
+    ],
+    [
+      "C38",
+      "1",
+      "GND"
+    ],
+    [
+      "C37",
+      "1",
+      "GND"
+    ],
+    [
+      "C92",
+      "2",
+      "GND"
+    ],
+    [
+      "C97",
+      "1",
+      "GND"
+    ],
+    [
+      "R29",
+      "1",
+      "GND"
+    ],
+    [
+      "C55",
+      "1",
+      "GND"
+    ],
+    [
+      "C61",
+      "1",
+      "GND"
+    ],
+    [
+      "R24",
+      "2",
+      "GND"
+    ],
+    [
+      "R23",
+      "2",
+      "GND"
+    ],
+    [
+      "C86",
+      "2",
+      "GND"
+    ],
+    [
+      "U7",
+      "2",
+      "GND"
+    ],
+    [
+      "C78",
+      "1",
+      "GND"
+    ],
+    [
+      "C81",
+      "1",
+      "GND"
+    ],
+    [
+      "C80",
+      "1",
+      "GND"
+    ],
+    [
+      "C79",
+      "1",
+      "GND"
+    ],
+    [
+      "C6",
+      "2",
+      "GND"
+    ],
+    [
+      "U6",
+      "5",
+      "GND"
+    ],
+    [
+      "U6",
+      "2",
+      "GND"
+    ],
+    [
+      "C72",
+      "2",
+      "GND"
+    ],
+    [
+      "R39",
+      "1",
+      "GND"
+    ],
+    [
+      "R40",
+      "1",
+      "GND"
+    ],
+    [
+      "C71",
+      "1",
+      "GND"
+    ],
+    [
+      "C76",
+      "2",
+      "GND"
+    ],
+    [
+      "C70",
+      "2",
+      "GND"
+    ],
+    [
+      "C84",
+      "1",
+      "GND"
+    ],
+    [
+      "C75",
+      "1",
+      "GND"
+    ],
+    [
+      "C74",
+      "1",
+      "GND"
+    ],
+    [
+      "C83",
+      "1",
+      "GND"
+    ],
+    [
+      "U5",
+      "26",
+      "GND"
+    ],
+    [
+      "C89",
+      "1",
+      "GND"
+    ],
+    [
+      "U5",
+      "27",
+      "GND"
+    ],
+    [
+      "C85",
+      "2",
+      "GND"
+    ],
+    [
+      "C229",
+      "2",
+      "GND"
+    ],
+    [
+      "C73",
+      "1",
+      "GND"
+    ],
+    [
+      "U38",
+      "2",
+      "GND"
+    ],
+    [
+      "C228",
+      "2",
+      "GND"
+    ],
+    [
+      "C216",
+      "2",
+      "GND"
+    ],
+    [
+      "U32",
+      "2",
+      "GND"
+    ],
+    [
+      "C82",
+      "1",
+      "GND"
+    ],
+    [
+      "C88",
+      "1",
+      "GND"
+    ],
+    [
+      "C217",
+      "2",
+      "GND"
+    ],
+    [
+      "C87",
+      "1",
+      "GND"
+    ],
+    [
+      "C2",
+      "2",
+      "GND"
+    ],
+    [
+      "U1",
+      "41",
+      "GND"
+    ],
+    [
+      "C1",
+      "2",
+      "GND"
+    ],
+    [
+      "C77",
+      "2",
+      "GND"
+    ],
+    [
+      "C3",
+      "1",
+      "GND"
+    ],
+    [
+      "L3",
+      "1",
+      "GND"
+    ],
+    [
+      "C219",
+      "2",
+      "GND"
+    ],
+    [
+      "U33",
+      "2",
+      "GND"
+    ],
+    [
+      "Y1",
+      "4",
+      "GND"
+    ],
+    [
+      "C218",
+      "2",
+      "GND"
+    ],
+    [
+      "Y1",
+      "2",
+      "GND"
+    ],
+    [
+      "C7",
+      "1",
+      "GND"
+    ],
+    [
+      "C5",
+      "2",
+      "GND"
+    ],
+    [
+      "D2",
+      "2",
+      "GND"
+    ],
+    [
+      "C201",
+      "2",
+      "GND"
+    ],
+    [
+      "C202",
+      "2",
+      "GND"
+    ],
+    [
+      "U27",
+      "2",
+      "GND"
+    ],
+    [
+      "RF1",
+      "3",
+      "GND"
+    ],
+    [
+      "RF1",
+      "2",
+      "GND"
+    ],
+    [
+      "C203",
+      "2",
+      "GND"
+    ],
+    [
+      "J2",
+      "B1A12",
+      "GND"
+    ],
+    [
+      "J2",
+      "A1B12",
+      "GND"
+    ],
+    [
+      "J1",
+      "B1A12",
+      "GND"
+    ],
+    [
+      "J1",
+      "A1B12",
+      "GND"
+    ],
+    [
+      "C198",
+      "2",
+      "GND"
+    ],
+    [
+      "U26",
+      "2",
+      "GND"
+    ],
+    [
+      "C199",
+      "2",
+      "GND"
+    ],
+    [
+      "RF4",
+      "2",
+      "GND"
+    ],
+    [
+      "RF4",
+      "3",
+      "GND"
+    ],
+    [
+      "RF3",
+      "2",
+      "GND"
+    ],
+    [
+      "RF3",
+      "3",
+      "GND"
+    ],
+    [
+      "RF2",
+      "3",
+      "GND"
+    ],
+    [
+      "RF2",
+      "2",
+      "GND"
+    ],
+    [
+      "RF5",
+      "3",
+      "GND"
+    ],
+    [
+      "RF5",
+      "2",
+      "GND"
+    ],
+    [
+      "RF6",
+      "3",
+      "GND"
+    ],
+    [
+      "RF6",
+      "2",
+      "GND"
+    ],
+    [
+      "U13",
+      "3",
+      "GND"
+    ],
+    [
+      "C204",
+      "2",
+      "GND"
+    ],
+    [
+      "L47",
+      "2",
+      "NetC200_1"
+    ],
+    [
+      "L47",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "U28",
+      "6",
+      "NetC200_1"
+    ],
+    [
+      "C200",
+      "1",
+      "NetC200_1"
+    ],
+    [
+      "U37",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "C226",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "U37",
+      "3",
+      "LDO_PWR"
+    ],
+    [
+      "C231",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "U39",
+      "3",
+      "LDO_PWR"
+    ],
+    [
+      "U39",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "U35",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "U35",
+      "3",
+      "LDO_PWR"
+    ],
+    [
+      "C222",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "U33",
+      "3",
+      "LDO_PWR"
+    ],
+    [
+      "U33",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "U36",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "C224",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "R57",
+      "2",
+      "LDO_PWR"
+    ],
+    [
+      "C204",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "C203",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "U38",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "U32",
+      "3",
+      "LDO_PWR"
+    ],
+    [
+      "C218",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "U38",
+      "3",
+      "LDO_PWR"
+    ],
+    [
+      "C228",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "U32",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "C216",
+      "1",
+      "LDO_PWR"
+    ],
+    [
+      "R59",
+      "2",
+      "USB1_5V"
+    ],
+    [
+      "R58",
+      "2",
+      "USB1_5V"
+    ],
+    [
+      "R63",
+      "2",
+      "USB2_5V"
+    ],
+    [
+      "R61",
+      "2",
+      "USB2_5V"
+    ],
+    [
+      "U13",
+      "1",
+      "NoNet"
+    ],
+    [
+      "U13",
+      "4",
+      "V1_DPDT"
+    ],
+    [
+      "U13",
+      "2",
+      "V_DPDT"
+    ],
+    [
+      "U13",
+      "5",
+      "VDD_DPDT"
+    ],
+    [
+      "L37",
+      "2",
+      "NetC100_2"
+    ],
+    [
+      "L37",
+      "1",
+      "NetC117_1"
+    ],
+    [
+      "RF6",
+      "1",
+      "NetRF1_1"
+    ],
+    [
+      "RF5",
+      "1",
+      "NetC91_1"
+    ],
+    [
+      "C132",
+      "1",
+      "NetC132_1"
+    ],
+    [
+      "C132",
+      "2",
+      "NetC132_2"
+    ],
+    [
+      "U11",
+      "3",
+      "NetC132_2"
+    ],
+    [
+      "C133",
+      "1",
+      "NetC133_1"
+    ],
+    [
+      "C133",
+      "2",
+      "NetC133_2"
+    ],
+    [
+      "RF2",
+      "1",
+      "NetC132_1"
+    ],
+    [
+      "RF3",
+      "1",
+      "NetC133_1"
+    ],
+    [
+      "RF4",
+      "1",
+      "NetC148_1"
+    ],
+    [
+      "C199",
+      "1",
+      "USB1_5V"
+    ],
+    [
+      "U26",
+      "5",
+      "USB1_5V"
+    ],
+    [
+      "J1",
+      "B4A9",
+      "USB1_5V"
+    ],
+    [
+      "J1",
+      "A4B9",
+      "USB1_5V"
+    ],
+    [
+      "U26",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "U26",
+      "4",
+      "NoNet"
+    ],
+    [
+      "U26",
+      "3",
+      "DC_5V"
+    ],
+    [
+      "C198",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "U30",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "C212",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "U27",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "U27",
+      "3",
+      "DC_5V"
+    ],
+    [
+      "U29",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "C207",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "C220",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "U34",
+      "3",
+      "DC_5V"
+    ],
+    [
+      "U34",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "C201",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "R62",
+      "2",
+      "DC_5V"
+    ],
+    [
+      "C230",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "C210",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "C211",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "L48",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "U40",
+      "1",
+      "DC_5V"
+    ],
+    [
+      "U40",
+      "3",
+      "DC_5V"
+    ],
+    [
+      "J1",
+      "B8",
+      "NoNet"
+    ],
+    [
+      "J1",
+      "A5",
+      "NetJ1_A5"
+    ],
+    [
+      "J1",
+      "B7",
+      "NoNet"
+    ],
+    [
+      "J1",
+      "A6",
+      "NoNet"
+    ],
+    [
+      "J1",
+      "A7",
+      "NoNet"
+    ],
+    [
+      "J1",
+      "B6",
+      "NoNet"
+    ],
+    [
+      "J1",
+      "A8",
+      "NoNet"
+    ],
+    [
+      "J1",
+      "B5",
+      "NetJ1_B5"
+    ],
+    [
+      "R61",
+      "1",
+      "NetJ2_B5"
+    ],
+    [
+      "R63",
+      "1",
+      "NetJ2_A5"
+    ],
+    [
+      "R58",
+      "1",
+      "NetJ1_B5"
+    ],
+    [
+      "R59",
+      "1",
+      "NetJ1_A5"
+    ],
+    [
+      "J2",
+      "B8",
+      "NoNet"
+    ],
+    [
+      "J2",
+      "A5",
+      "NetJ2_A5"
+    ],
+    [
+      "J2",
+      "B7",
+      "NoNet"
+    ],
+    [
+      "J2",
+      "A6",
+      "NoNet"
+    ],
+    [
+      "J2",
+      "A7",
+      "NoNet"
+    ],
+    [
+      "J2",
+      "B6",
+      "NoNet"
+    ],
+    [
+      "J2",
+      "A8",
+      "NoNet"
+    ],
+    [
+      "J2",
+      "B5",
+      "NetJ2_B5"
+    ],
+    [
+      "J2",
+      "A4B9",
+      "USB2_5V"
+    ],
+    [
+      "J2",
+      "B4A9",
+      "USB2_5V"
+    ],
+    [
+      "U27",
+      "5",
+      "USB2_5V"
+    ],
+    [
+      "C202",
+      "1",
+      "USB2_5V"
+    ],
+    [
+      "C7",
+      "2",
+      "OSC_IN"
+    ],
+    [
+      "C4",
+      "1",
+      "VDDA"
+    ],
+    [
+      "C4",
+      "2",
+      "AGND"
+    ],
+    [
+      "C1",
+      "1",
+      "VDD"
+    ],
+    [
+      "C6",
+      "1",
+      "VDD"
+    ],
+    [
+      "C3",
+      "2",
+      "VDD"
+    ],
+    [
+      "C2",
+      "1",
+      "VDD"
+    ],
+    [
+      "C55",
+      "2",
+      "NetC55_2"
+    ],
+    [
+      "C29",
+      "2",
+      "NetC20_1"
+    ],
+    [
+      "C37",
+      "2",
+      "NetC37_2"
+    ],
+    [
+      "C38",
+      "2",
+      "NetC37_2"
+    ],
+    [
+      "C28",
+      "1",
+      "NetC28_1"
+    ],
+    [
+      "C28",
+      "2",
+      "NetC22_2"
+    ],
+    [
+      "C27",
+      "1",
+      "NetC27_1"
+    ],
+    [
+      "C27",
+      "2",
+      "NetC22_2"
+    ],
+    [
+      "C22",
+      "2",
+      "NetC22_2"
+    ],
+    [
+      "C200",
+      "2",
+      "NetC200_2"
+    ],
+    [
+      "C44",
+      "2",
+      "NetC43_2"
+    ],
+    [
+      "C34",
+      "1",
+      "NetC34_1"
+    ],
+    [
+      "C34",
+      "2",
+      "NetC34_2"
+    ],
+    [
+      "C43",
+      "2",
+      "NetC43_2"
+    ],
+    [
+      "C58",
+      "2",
+      "AMP_QN"
+    ],
+    [
+      "C58",
+      "1",
+      "MIX_QN"
+    ],
+    [
+      "C57",
+      "1",
+      "MIX_QP"
+    ],
+    [
+      "C57",
+      "2",
+      "AMP_QP"
+    ],
+    [
+      "C33",
+      "1",
+      "RD_RX_P"
+    ],
+    [
+      "C33",
+      "2",
+      "RD_RX_N"
+    ],
+    [
+      "C23",
+      "2",
+      "NetC22_2"
+    ],
+    [
+      "C24",
+      "2",
+      "NetC22_2"
+    ],
+    [
+      "C25",
+      "2",
+      "NetC22_2"
+    ],
+    [
+      "C51",
+      "2",
+      "NetC51_2"
+    ],
+    [
+      "C51",
+      "1",
+      "LO_N"
+    ],
+    [
+      "C46",
+      "2",
+      "NetC46_2"
+    ],
+    [
+      "C46",
+      "1",
+      "LO_P"
+    ],
+    [
+      "C26",
+      "1",
+      "NetC26_1"
+    ],
+    [
+      "C26",
+      "2",
+      "NetC22_2"
+    ],
+    [
+      "C45",
+      "2",
+      "NetC43_2"
+    ],
+    [
+      "C20",
+      "1",
+      "NetC20_1"
+    ],
+    [
+      "C47",
+      "1",
+      "NetC47_1"
+    ],
+    [
+      "C47",
+      "2",
+      "NetC47_2"
+    ],
+    [
+      "C68",
+      "1",
+      "NetC68_1"
+    ],
+    [
+      "C68",
+      "2",
+      "NetC68_2"
+    ],
+    [
+      "C70",
+      "1",
+      "NetC70_1"
+    ],
+    [
+      "C69",
+      "2",
+      "NetC69_2"
+    ],
+    [
+      "C69",
+      "1",
+      "NetC69_1"
+    ],
+    [
+      "C67",
+      "2",
+      "NetC67_2"
+    ],
+    [
+      "C67",
+      "1",
+      "NetC67_1"
+    ],
+    [
+      "C66",
+      "2",
+      "AMP_IN"
+    ],
+    [
+      "C66",
+      "1",
+      "MIX_IN"
+    ],
+    [
+      "C71",
+      "2",
+      "NetC70_1"
+    ],
+    [
+      "C65",
+      "1",
+      "MIX_IP"
+    ],
+    [
+      "C65",
+      "2",
+      "AMP_IP"
+    ],
+    [
+      "C72",
+      "1",
+      "NetC70_1"
+    ],
+    [
+      "C64",
+      "2",
+      "NetC62_2"
+    ],
+    [
+      "C63",
+      "2",
+      "NetC62_2"
+    ],
+    [
+      "C62",
+      "2",
+      "NetC62_2"
+    ],
+    [
+      "C21",
+      "1",
+      "NetC20_1"
+    ],
+    [
+      "C61",
+      "2",
+      "NetC61_2"
+    ],
+    [
+      "C5",
+      "1",
+      "OSC_OUT"
+    ],
+    [
+      "R6",
+      "1",
+      "SPI_CS"
+    ],
+    [
+      "R6",
+      "2",
+      "VCC_3.3V"
+    ],
+    [
+      "C19",
+      "2",
+      "NetC19_2"
+    ],
+    [
+      "R11",
+      "1",
+      "NetC19_2"
+    ],
+    [
+      "R11",
+      "2",
+      "NetC14_1"
+    ],
+    [
+      "C14",
+      "1",
+      "NetC14_1"
+    ],
+    [
+      "R7",
+      "1",
+      "SPI_INT"
+    ],
+    [
+      "R7",
+      "2",
+      "VCC_3.3V"
+    ],
+    [
+      "R10",
+      "1",
+      "NetD1_1"
+    ],
+    [
+      "R10",
+      "2",
+      "VCC_3.3V"
+    ],
+    [
+      "C16",
+      "1",
+      "AVCC_3.3V"
+    ],
+    [
+      "C15",
+      "1",
+      "AVCC_3.3V"
+    ],
+    [
+      "R8",
+      "1",
+      "RSTN"
+    ],
+    [
+      "R8",
+      "2",
+      "VCC_3.3V"
+    ],
+    [
+      "C18",
+      "1",
+      "NetC18_1"
+    ],
+    [
+      "C11",
+      "1",
+      "AVCC_3.3V"
+    ],
+    [
+      "C17",
+      "1",
+      "NetC17_1"
+    ],
+    [
+      "C12",
+      "1",
+      "AVCC_3.3V"
+    ],
+    [
+      "C10",
+      "1",
+      "AVCC_3.3V"
+    ],
+    [
+      "C8",
+      "1",
+      "AVCC_3.3V"
+    ],
+    [
+      "R9",
+      "1",
+      "NetR9_1"
+    ],
+    [
+      "C9",
+      "1",
+      "AVCC_3.3V"
+    ],
+    [
+      "C13",
+      "1",
+      "AVCC_3.3V"
+    ],
+    [
+      "R5",
+      "2",
+      "VCC_3.3V"
+    ],
+    [
+      "R5",
+      "1",
+      "NetR5_1"
+    ],
+    [
+      "R4",
+      "2",
+      "VCC_3.3V"
+    ],
+    [
+      "R4",
+      "1",
+      "NetR4_1"
+    ],
+    [
+      "R3",
+      "2",
+      "VCC_3.3V"
+    ],
+    [
+      "R3",
+      "1",
+      "NetR3_1"
+    ],
+    [
+      "R29",
+      "2",
+      "NetC95_2"
+    ],
+    [
+      "C95",
+      "1",
+      "TCXO"
+    ],
+    [
+      "C95",
+      "2",
+      "NetC95_2"
+    ],
+    [
+      "C96",
+      "1",
+      "NetC96_1"
+    ],
+    [
+      "C96",
+      "2",
+      "TCXO_IN"
+    ],
+    [
+      "C97",
+      "2",
+      "NetC95_2"
+    ],
+    [
+      "R24",
+      "1",
+      "TCXO_IN"
+    ],
+    [
+      "R25",
+      "2",
+      "NetR25_2"
+    ],
+    [
+      "R25",
+      "1",
+      "VCC_+1.8 V"
+    ],
+    [
+      "R28",
+      "2",
+      "NetC90_2"
+    ],
+    [
+      "R28",
+      "1",
+      "NetR25_2"
+    ],
+    [
+      "U2",
+      "4",
+      "AVCC_3.3V"
+    ],
+    [
+      "U2",
+      "7",
+      "NoNet"
+    ],
+    [
+      "U2",
+      "8",
+      "AVCC_3.3V"
+    ],
+    [
+      "U2",
+      "10",
+      "NetR9_1"
+    ],
+    [
+      "U2",
+      "11",
+      "AVCC_3.3V"
+    ],
+    [
+      "U2",
+      "12",
+      "NoNet"
+    ],
+    [
+      "U2",
+      "13",
+      "NoNet"
+    ],
+    [
+      "U2",
+      "15",
+      "AVCC_3.3V"
+    ],
+    [
+      "U2",
+      "17",
+      "AVCC_3.3V"
+    ],
+    [
+      "U2",
+      "18",
+      "NoNet"
+    ],
+    [
+      "U2",
+      "20",
+      "NetC17_1"
+    ],
+    [
+      "U2",
+      "21",
+      "AVCC_3.3V"
+    ],
+    [
+      "U2",
+      "22",
+      "NetC18_1"
+    ],
+    [
+      "U2",
+      "24",
+      "NoNet"
+    ],
+    [
+      "U2",
+      "26",
+      "NoNet"
+    ],
+    [
+      "U2",
+      "28",
+      "VCC_3.3V"
+    ],
+    [
+      "U2",
+      "30",
+      "NetC19_2"
+    ],
+    [
+      "U2",
+      "31",
+      "NetC14_1"
+    ],
+    [
+      "U2",
+      "32",
+      "SPI_CS"
+    ],
+    [
+      "U2",
+      "33",
+      "SPI_CLK"
+    ],
+    [
+      "U2",
+      "34",
+      "SPI_MISO"
+    ],
+    [
+      "U2",
+      "35",
+      "SPI_MOSI"
+    ],
+    [
+      "U2",
+      "36",
+      "SPI_INT"
+    ],
+    [
+      "U2",
+      "37",
+      "RSTN"
+    ],
+    [
+      "U2",
+      "43",
+      "NetR5_1"
+    ],
+    [
+      "U2",
+      "44",
+      "NetR4_1"
+    ],
+    [
+      "U2",
+      "45",
+      "NetR3_1"
+    ],
+    [
+      "U2",
+      "46",
+      "NoNet"
+    ],
+    [
+      "U2",
+      "47",
+      "NoNet"
+    ],
+    [
+      "U2",
+      "25",
+      "LINKLED"
+    ],
+    [
+      "U2",
+      "6",
+      "RXP"
+    ],
+    [
+      "U2",
+      "2",
+      "TXP"
+    ],
+    [
+      "U2",
+      "27",
+      "ACTLED"
+    ],
+    [
+      "U2",
+      "5",
+      "RXN"
+    ],
+    [
+      "U2",
+      "1",
+      "TXN"
+    ],
+    [
+      "L4",
+      "1",
+      "VCC_3.3V"
+    ],
+    [
+      "L4",
+      "2",
+      "AVCC_3.3V"
+    ],
+    [
+      "C233",
+      "1",
+      "AVCC_3.3V"
+    ],
+    [
+      "U39",
+      "4",
+      "NoNet"
+    ],
+    [
+      "U39",
+      "5",
+      "VDD_DPDT"
+    ],
+    [
+      "U40",
+      "4",
+      "NoNet"
+    ],
+    [
+      "U40",
+      "5",
+      "AVCC_3.3V"
+    ],
+    [
+      "Y2",
+      "1",
+      "NetC19_2"
+    ],
+    [
+      "Y2",
+      "3",
+      "NetC14_1"
+    ],
+    [
+      "C232",
+      "1",
+      "VDD_DPDT"
+    ],
+    [
+      "D1",
+      "1",
+      "NetD1_1"
+    ],
+    [
+      "U8",
+      "5",
+      "NetC96_1"
+    ],
+    [
+      "U8",
+      "8",
+      "NetC91_2"
+    ],
+    [
+      "U8",
+      "4",
+      "NetC95_2"
+    ],
+    [
+      "U8",
+      "3",
+      "NetC92_1"
+    ],
+    [
+      "U8",
+      "2",
+      "NetC93_2"
+    ],
+    [
+      "U8",
+      "1",
+      "NetC90_2"
+    ],
+    [
+      "C107",
+      "1",
+      "NetC107_1"
+    ],
+    [
+      "C85",
+      "1",
+      "NetC85_1"
+    ],
+    [
+      "C77",
+      "1",
+      "NetC77_1"
+    ],
+    [
+      "C87",
+      "2",
+      "NetC87_2"
+    ],
+    [
+      "C88",
+      "2",
+      "NetC87_2"
+    ],
+    [
+      "C83",
+      "2",
+      "NetC82_2"
+    ],
+    [
+      "C89",
+      "2",
+      "NetC87_2"
+    ],
+    [
+      "C84",
+      "2",
+      "NetC82_2"
+    ],
+    [
+      "C139",
+      "2",
+      "NetC139_2"
+    ],
+    [
+      "C170",
+      "2",
+      "NetC169_1"
+    ],
+    [
+      "C170",
+      "1",
+      "NetC170_1"
+    ],
+    [
+      "C150",
+      "2",
+      "NetC150_2"
+    ],
+    [
+      "C150",
+      "1",
+      "PA0"
+    ],
+    [
+      "C171",
+      "2",
+      "NetC171_2"
+    ],
+    [
+      "C171",
+      "1",
+      "NetC171_1"
+    ],
+    [
+      "C169",
+      "1",
+      "NetC169_1"
+    ],
+    [
+      "C169",
+      "2",
+      "NetC169_2"
+    ],
+    [
+      "C159",
+      "2",
+      "LNA_5V"
+    ],
+    [
+      "C154",
+      "2",
+      "LNA_5V"
+    ],
+    [
+      "C143",
+      "1",
+      "NetC143_1"
+    ],
+    [
+      "C104",
+      "2",
+      "NetC104_2"
+    ],
+    [
+      "C166",
+      "2",
+      "NetC166_2"
+    ],
+    [
+      "C166",
+      "1",
+      "NetC166_1"
+    ],
+    [
+      "C165",
+      "1",
+      "NetC165_1"
+    ],
+    [
+      "C165",
+      "2",
+      "RX_in"
+    ],
+    [
+      "C153",
+      "2",
+      "LNA_5V"
+    ],
+    [
+      "C158",
+      "2",
+      "LNA_5V"
+    ],
+    [
+      "C160",
+      "2",
+      "NetC151_2"
+    ],
+    [
+      "C156",
+      "2",
+      "NetC151_2"
+    ],
+    [
+      "C151",
+      "2",
+      "NetC151_2"
+    ],
+    [
+      "C111",
+      "1",
+      "NetC107_1"
+    ],
+    [
+      "C180",
+      "1",
+      "NetC180_1"
+    ],
+    [
+      "C164",
+      "1",
+      "LO_LNA_5V"
+    ],
+    [
+      "C135",
+      "1",
+      "ATTN1_D0"
+    ],
+    [
+      "C137",
+      "2",
+      "ATTN1_D2"
+    ],
+    [
+      "C136",
+      "2",
+      "ATTN1_D1"
+    ],
+    [
+      "C197",
+      "1",
+      "V4"
+    ],
+    [
+      "C193",
+      "1",
+      "NetC193_1"
+    ],
+    [
+      "C193",
+      "2",
+      "NetC193_2"
+    ],
+    [
+      "C185",
+      "1",
+      "VCC_SGM_SPDT"
+    ],
+    [
+      "C115",
+      "2",
+      "LO2"
+    ],
+    [
+      "C115",
+      "1",
+      "NetC115_1"
+    ],
+    [
+      "C113",
+      "2",
+      "NetC107_1"
+    ],
+    [
+      "C110",
+      "2",
+      "NetC107_1"
+    ],
+    [
+      "C112",
+      "2",
+      "NetC107_1"
+    ],
+    [
+      "C124",
+      "1",
+      "NetC119_2"
+    ],
+    [
+      "C109",
+      "2",
+      "NetC104_2"
+    ],
+    [
+      "C120",
+      "1",
+      "NetC119_2"
+    ],
+    [
+      "C120",
+      "2",
+      "NetC120_2"
+    ],
+    [
+      "C119",
+      "2",
+      "NetC119_2"
+    ],
+    [
+      "C119",
+      "1",
+      "NetC119_1"
+    ],
+    [
+      "C127",
+      "2",
+      "NetC119_2"
+    ],
+    [
+      "C176",
+      "2",
+      "ATTN1_D3"
+    ],
+    [
+      "C177",
+      "1",
+      "ATTN1_D4"
+    ],
+    [
+      "C178",
+      "1",
+      "ATTN1_D5"
+    ],
+    [
+      "C175",
+      "2",
+      "ATTN1_D2"
+    ],
+    [
+      "C190",
+      "1",
+      "NetC190_1"
+    ],
+    [
+      "C190",
+      "2",
+      "NetC190_2"
+    ],
+    [
+      "C173",
+      "1",
+      "ATTN1_D0"
+    ],
+    [
+      "C174",
+      "2",
+      "ATTN1_D1"
+    ],
+    [
+      "C73",
+      "2",
+      "NetC70_1"
+    ],
+    [
+      "C82",
+      "2",
+      "NetC82_2"
+    ],
+    [
+      "C75",
+      "2",
+      "NetC70_1"
+    ],
+    [
+      "C76",
+      "1",
+      "NetC70_1"
+    ],
+    [
+      "C74",
+      "2",
+      "NetC70_1"
+    ],
+    [
+      "C152",
+      "2",
+      "NetC152_2"
+    ],
+    [
+      "C157",
+      "2",
+      "NetC152_2"
+    ],
+    [
+      "C161",
+      "2",
+      "NetC152_2"
+    ],
+    [
+      "C146",
+      "1",
+      "ATTN1_D6"
+    ],
+    [
+      "C168",
+      "2",
+      "NetC168_2"
+    ],
+    [
+      "C168",
+      "1",
+      "NetC168_1"
+    ],
+    [
+      "C144",
+      "1",
+      "ATTN1_D5"
+    ],
+    [
+      "C140",
+      "1",
+      "ATTN1_D4"
+    ],
+    [
+      "C138",
+      "2",
+      "ATTN1_D3"
+    ],
+    [
+      "C142",
+      "1",
+      "NetC142_1"
+    ],
+    [
+      "C188",
+      "2",
+      "RX2"
+    ],
+    [
+      "C188",
+      "1",
+      "NetC188_1"
+    ],
+    [
+      "U18",
+      "2",
+      "NetC171_1"
+    ],
+    [
+      "U18",
+      "6",
+      "NetC163_2"
+    ],
+    [
+      "U18",
+      "4",
+      "NetC172_2"
+    ],
+    [
+      "U28",
+      "3",
+      "NetR57_1"
+    ],
+    [
+      "U28",
+      "1",
+      "NetC200_2"
+    ],
+    [
+      "U28",
+      "4",
+      "ADP_IN"
+    ],
+    [
+      "U28",
+      "5",
+      "ADP_IN"
+    ],
+    [
+      "U41",
+      "1",
+      "GD_OSC_IN"
+    ],
+    [
+      "U41",
+      "21",
+      "ATTN1_D5"
+    ],
+    [
+      "U41",
+      "18",
+      "ATTN1_D2"
+    ],
+    [
+      "U41",
+      "22",
+      "ATTN1_D6"
+    ],
+    [
+      "U41",
+      "19",
+      "ATTN1_D3"
+    ],
+    [
+      "U41",
+      "14",
+      "LE_A2"
+    ],
+    [
+      "U41",
+      "15",
+      "ATTN1_D0"
+    ],
+    [
+      "U41",
+      "20",
+      "ATTN1_D4"
+    ],
+    [
+      "U41",
+      "16",
+      "ATTN1_D1"
+    ],
+    [
+      "U41",
+      "2",
+      "GD_OSC_OUT"
+    ],
+    [
+      "U41",
+      "25",
+      "PA15"
+    ],
+    [
+      "U41",
+      "8",
+      "PA2"
+    ],
+    [
+      "U41",
+      "7",
+      "PA1"
+    ],
+    [
+      "U41",
+      "6",
+      "PA0"
+    ],
+    [
+      "U41",
+      "5",
+      "GD32_VDDA"
+    ],
+    [
+      "U41",
+      "4",
+      "GD32_VDDA"
+    ],
+    [
+      "U41",
+      "3",
+      "NRST"
+    ],
+    [
+      "U41",
+      "32",
+      "PB8"
+    ],
+    [
+      "U41",
+      "31",
+      "NetR67_2"
+    ],
+    [
+      "U41",
+      "28",
+      "PB5"
+    ],
+    [
+      "U41",
+      "27",
+      "PB4"
+    ],
+    [
+      "U41",
+      "26",
+      "PB3"
+    ],
+    [
+      "U41",
+      "13",
+      "LE_A1"
+    ],
+    [
+      "U41",
+      "12",
+      "PA6"
+    ],
+    [
+      "U41",
+      "11",
+      "PA5"
+    ],
+    [
+      "U41",
+      "10",
+      "PA4"
+    ],
+    [
+      "U41",
+      "9",
+      "PA3"
+    ],
+    [
+      "U41",
+      "17",
+      "MCU_3V3"
+    ],
+    [
+      "U41",
+      "30",
+      "PB7"
+    ],
+    [
+      "U41",
+      "24",
+      "PA14"
+    ],
+    [
+      "U41",
+      "29",
+      "PB6"
+    ],
+    [
+      "U41",
+      "23",
+      "PA13"
+    ],
+    [
+      "U14",
+      "8",
+      "NetC139_2"
+    ],
+    [
+      "U14",
+      "7",
+      "NoNet"
+    ],
+    [
+      "U14",
+      "4",
+      "NetC150_2"
+    ],
+    [
+      "U14",
+      "2",
+      "NetC139_2"
+    ],
+    [
+      "U14",
+      "1",
+      "NetR45_1"
+    ],
+    [
+      "U14",
+      "3",
+      "PA0"
+    ],
+    [
+      "U14",
+      "6",
+      "PA0"
+    ],
+    [
+      "U15",
+      "5",
+      "NetC147_1"
+    ],
+    [
+      "U15",
+      "6",
+      "V4_INV"
+    ],
+    [
+      "U15",
+      "3",
+      "NetC145_1"
+    ],
+    [
+      "U15",
+      "1",
+      "RF_Ann"
+    ],
+    [
+      "U15",
+      "4",
+      "VCC_SGM_SPDT"
+    ],
+    [
+      "L18",
+      "2",
+      "NetC50_1"
+    ],
+    [
+      "L18",
+      "1",
+      "NetC49_2"
+    ],
+    [
+      "L19",
+      "1",
+      "NetC48_1"
+    ],
+    [
+      "L19",
+      "2",
+      "AMP_QP"
+    ],
+    [
+      "L20",
+      "2",
+      "NetL20_2"
+    ],
+    [
+      "L20",
+      "1",
+      "NetC49_2"
+    ],
+    [
+      "L21",
+      "2",
+      "NetC53_1"
+    ],
+    [
+      "L21",
+      "1",
+      "NetL20_2"
+    ],
+    [
+      "L23",
+      "2",
+      "NetC52_1"
+    ],
+    [
+      "L23",
+      "1",
+      "NetC53_1"
+    ],
+    [
+      "L13",
+      "2",
+      "NetC35_1"
+    ],
+    [
+      "L13",
+      "1",
+      "NetL10_2"
+    ],
+    [
+      "L10",
+      "2",
+      "NetL10_2"
+    ],
+    [
+      "L10",
+      "1",
+      "NetC31_2"
+    ],
+    [
+      "L8",
+      "2",
+      "NetC32_1"
+    ],
+    [
+      "L8",
+      "1",
+      "NetC31_2"
+    ],
+    [
+      "L15",
+      "2",
+      "NetC40_1"
+    ],
+    [
+      "L15",
+      "1",
+      "NetC35_1"
+    ],
+    [
+      "L16",
+      "1",
+      "NetC39_1"
+    ],
+    [
+      "L16",
+      "2",
+      "AMP_IN"
+    ],
+    [
+      "L9",
+      "1",
+      "NetC30_1"
+    ],
+    [
+      "L9",
+      "2",
+      "AMP_IP"
+    ],
+    [
+      "C40",
+      "1",
+      "NetC40_1"
+    ],
+    [
+      "C40",
+      "2",
+      "NetC32_1"
+    ],
+    [
+      "C30",
+      "1",
+      "NetC30_1"
+    ],
+    [
+      "C30",
+      "2",
+      "AMP_IP"
+    ],
+    [
+      "C42",
+      "1",
+      "NetC40_1"
+    ],
+    [
+      "C42",
+      "2",
+      "NetC39_1"
+    ],
+    [
+      "C48",
+      "1",
+      "NetC48_1"
+    ],
+    [
+      "C48",
+      "2",
+      "AMP_QP"
+    ],
+    [
+      "C54",
+      "2",
+      "AMP_QP"
+    ],
+    [
+      "C54",
+      "1",
+      "AMP_QN"
+    ],
+    [
+      "C56",
+      "1",
+      "NetC56_1"
+    ],
+    [
+      "C56",
+      "2",
+      "AMP_QN"
+    ],
+    [
+      "C50",
+      "1",
+      "NetC50_1"
+    ],
+    [
+      "C50",
+      "2",
+      "NetC48_1"
+    ],
+    [
+      "C60",
+      "1",
+      "NetC52_1"
+    ],
+    [
+      "C60",
+      "2",
+      "NetC56_1"
+    ],
+    [
+      "C52",
+      "1",
+      "NetC52_1"
+    ],
+    [
+      "C52",
+      "2",
+      "NetC50_1"
+    ],
+    [
+      "C53",
+      "1",
+      "NetC53_1"
+    ],
+    [
+      "C53",
+      "2",
+      "NetC49_2"
+    ],
+    [
+      "C35",
+      "1",
+      "NetC35_1"
+    ],
+    [
+      "C35",
+      "2",
+      "NetC31_2"
+    ],
+    [
+      "C32",
+      "1",
+      "NetC32_1"
+    ],
+    [
+      "C32",
+      "2",
+      "NetC30_1"
+    ],
+    [
+      "C36",
+      "1",
+      "AMP_IN"
+    ],
+    [
+      "C36",
+      "2",
+      "AMP_IP"
+    ],
+    [
+      "C39",
+      "1",
+      "NetC39_1"
+    ],
+    [
+      "C39",
+      "2",
+      "AMP_IN"
+    ],
+    [
+      "R67",
+      "2",
+      "NetR67_2"
+    ],
+    [
+      "R66",
+      "1",
+      "NRST"
+    ],
+    [
+      "R66",
+      "2",
+      "MCU_3V3"
+    ],
+    [
+      "C205",
+      "1",
+      "ADP_IN"
+    ],
+    [
+      "U38",
+      "4",
+      "NoNet"
+    ],
+    [
+      "U38",
+      "5",
+      "VCC_+1.8 V"
+    ],
+    [
+      "C239",
+      "2",
+      "MCU_3V3"
+    ],
+    [
+      "C238",
+      "2",
+      "MCU_3V3"
+    ],
+    [
+      "C236",
+      "2",
+      "GD32_VDDA"
+    ],
+    [
+      "C237",
+      "2",
+      "GD32_VDDA"
+    ],
+    [
+      "Y3",
+      "1",
+      "GD_OSC_IN"
+    ],
+    [
+      "Y3",
+      "3",
+      "GD_OSC_OUT"
+    ],
+    [
+      "C234",
+      "1",
+      "GD_OSC_OUT"
+    ],
+    [
+      "C235",
+      "2",
+      "GD_OSC_IN"
+    ],
+    [
+      "R36",
+      "2",
+      "NetC107_1"
+    ],
+    [
+      "R36",
+      "1",
+      "ADP_IN"
+    ],
+    [
+      "R1",
+      "2",
+      "PA4"
+    ],
+    [
+      "R1",
+      "1",
+      "NetR1_1"
+    ],
+    [
+      "C167",
+      "2",
+      "NetC166_1"
+    ],
+    [
+      "C167",
+      "1",
+      "NetC167_1"
+    ],
+    [
+      "C172",
+      "1",
+      "RX1"
+    ],
+    [
+      "C172",
+      "2",
+      "NetC172_2"
+    ],
+    [
+      "R57",
+      "1",
+      "NetR57_1"
+    ],
+    [
+      "C155",
+      "1",
+      "V4_INV"
+    ],
+    [
+      "C131",
+      "2",
+      "NetC131_2"
+    ],
+    [
+      "C131",
+      "1",
+      "RF_Ann"
+    ],
+    [
+      "C141",
+      "1",
+      "VCC_SGM_SPDT"
+    ],
+    [
+      "C145",
+      "1",
+      "NetC145_1"
+    ],
+    [
+      "C145",
+      "2",
+      "NetC145_2"
+    ],
+    [
+      "C149",
+      "1",
+      "NetC148_1"
+    ],
+    [
+      "C149",
+      "2",
+      "NetC147_1"
+    ],
+    [
+      "C126",
+      "2",
+      "NetC119_2"
+    ],
+    [
+      "R42",
+      "2",
+      "V4"
+    ],
+    [
+      "R44",
+      "1",
+      "V4_MCU"
+    ],
+    [
+      "R44",
+      "2",
+      "V4"
+    ],
+    [
+      "C49",
+      "2",
+      "NetC49_2"
+    ],
+    [
+      "C49",
+      "1",
+      "MIX_QP"
+    ],
+    [
+      "C192",
+      "1",
+      "NetC192_1"
+    ],
+    [
+      "C192",
+      "2",
+      "NetC192_2"
+    ],
+    [
+      "C41",
+      "2",
+      "NetC35_1"
+    ],
+    [
+      "C41",
+      "1",
+      "MIX_IN"
+    ],
+    [
+      "C31",
+      "2",
+      "NetC31_2"
+    ],
+    [
+      "C31",
+      "1",
+      "MIX_IP"
+    ],
+    [
+      "C59",
+      "2",
+      "NetC53_1"
+    ],
+    [
+      "C59",
+      "1",
+      "MIX_QN"
+    ],
+    [
+      "R2",
+      "2",
+      "NetR2_2"
+    ],
+    [
+      "R2",
+      "1",
+      "PA3"
+    ],
+    [
+      "L49",
+      "2",
+      "GD32_VDDA"
+    ],
+    [
+      "L49",
+      "1",
+      "MCU_3V3"
+    ],
+    [
+      "u9",
+      "1",
+      "NetC100_2"
+    ],
+    [
+      "u9",
+      "2",
+      "NetC117_1"
+    ],
+    [
+      "u9",
+      "7",
+      "NetC118_2"
+    ],
+    [
+      "U11",
+      "1",
+      "NetU11_1"
+    ],
+    [
+      "U11",
+      "5",
+      "NetC116_1"
+    ],
+    [
+      "U11",
+      "6",
+      "V_DPDT"
+    ],
+    [
+      "U11",
+      "4",
+      "VDD_DPDT"
+    ],
+    [
+      "U12",
+      "1",
+      "NetC133_2"
+    ],
+    [
+      "U12",
+      "3",
+      "NetU11_1"
+    ],
+    [
+      "U12",
+      "5",
+      "NetC117_2"
+    ],
+    [
+      "U12",
+      "6",
+      "V1_DPDT"
+    ],
+    [
+      "U12",
+      "4",
+      "VDD_DPDT"
+    ],
+    [
+      "U16",
+      "1",
+      "NoNet"
+    ],
+    [
+      "U16",
+      "4",
+      "V4_MCU_INV"
+    ],
+    [
+      "U16",
+      "5",
+      "VCC_SGM_SPDT"
+    ],
+    [
+      "U16",
+      "2",
+      "V4_MCU"
+    ],
+    [
+      "R65",
+      "1",
+      "PA5"
+    ],
+    [
+      "R65",
+      "2",
+      "PE1"
+    ],
+    [
+      "R41",
+      "2",
+      "V4_INV"
+    ],
+    [
+      "R43",
+      "2",
+      "V4_INV"
+    ],
+    [
+      "R43",
+      "1",
+      "V4_MCU_INV"
+    ],
+    [
+      "C147",
+      "1",
+      "NetC147_1"
+    ],
+    [
+      "C162",
+      "1",
+      "VCC_SGM_SPDT"
+    ],
+    [
+      "C148",
+      "1",
+      "NetC148_1"
+    ],
+    [
+      "D2",
+      "1",
+      "NetD2_1"
+    ],
+    [
+      "P3",
+      "5",
+      "NetC118_1"
+    ],
+    [
+      "P3",
+      "2",
+      "NetC119_1"
+    ],
+    [
+      "U30",
+      "4",
+      "NoNet"
+    ],
+    [
+      "U30",
+      "3",
+      "TX_EN"
+    ],
+    [
+      "U30",
+      "5",
+      "NetC101_2"
+    ],
+    [
+      "C213",
+      "1",
+      "NetC101_2"
+    ],
+    [
+      "L35",
+      "2",
+      "NetC78_2"
+    ],
+    [
+      "L35",
+      "1",
+      "TCXO_VDD"
+    ],
+    [
+      "C81",
+      "2",
+      "NetC78_2"
+    ],
+    [
+      "RF1",
+      "1",
+      "NetRF1_1"
+    ],
+    [
+      "U7",
+      "1",
+      "NoNet"
+    ],
+    [
+      "U7",
+      "4",
+      "NetC78_2"
+    ],
+    [
+      "U7",
+      "3",
+      "TCXO_IN"
+    ],
+    [
+      "C103",
+      "2",
+      "NetC101_2"
+    ],
+    [
+      "C99",
+      "1",
+      "NetC99_1"
+    ],
+    [
+      "R35",
+      "1",
+      "NetC99_1"
+    ],
+    [
+      "R35",
+      "2",
+      "NetC100_2"
+    ],
+    [
+      "C100",
+      "2",
+      "NetC100_2"
+    ],
+    [
+      "R33",
+      "1",
+      "NetC99_1"
+    ],
+    [
+      "R33",
+      "2",
+      "NetC101_2"
+    ],
+    [
+      "C102",
+      "2",
+      "NetC100_2"
+    ],
+    [
+      "C101",
+      "2",
+      "NetC101_2"
+    ],
+    [
+      "C105",
+      "2",
+      "NetC100_2"
+    ],
+    [
+      "R40",
+      "2",
+      "NetC116_2"
+    ],
+    [
+      "R39",
+      "2",
+      "NetR38_1"
+    ],
+    [
+      "L38",
+      "2",
+      "NetC101_2"
+    ],
+    [
+      "L38",
+      "1",
+      "NetC118_2"
+    ],
+    [
+      "C130",
+      "2",
+      "VDD_DPDT"
+    ],
+    [
+      "R38",
+      "2",
+      "NetC116_2"
+    ],
+    [
+      "R38",
+      "1",
+      "NetR38_1"
+    ],
+    [
+      "C116",
+      "2",
+      "NetC116_2"
+    ],
+    [
+      "C116",
+      "1",
+      "NetC116_1"
+    ],
+    [
+      "C118",
+      "2",
+      "NetC118_2"
+    ],
+    [
+      "C118",
+      "1",
+      "NetC118_1"
+    ],
+    [
+      "C117",
+      "2",
+      "NetC117_2"
+    ],
+    [
+      "C117",
+      "1",
+      "NetC117_1"
+    ],
+    [
+      "C79",
+      "2",
+      "NetC78_2"
+    ],
+    [
+      "C80",
+      "2",
+      "NetC78_2"
+    ],
+    [
+      "C78",
+      "2",
+      "NetC78_2"
+    ],
+    [
+      "R56",
+      "1",
+      "NetD2_1"
+    ],
+    [
+      "R56",
+      "2",
+      "MCU_3V3"
+    ],
+    [
+      "C86",
+      "1",
+      "TCXO_IN"
+    ],
+    [
+      "R23",
+      "1",
+      "TCXO_IN"
+    ],
+    [
+      "C94",
+      "2",
+      "NetC92_1"
+    ],
+    [
+      "C94",
+      "1",
+      "TCXO"
+    ],
+    [
+      "C91",
+      "2",
+      "NetC91_2"
+    ],
+    [
+      "C91",
+      "1",
+      "NetC91_1"
+    ],
+    [
+      "R30",
+      "2",
+      "EX_CTL"
+    ],
+    [
+      "C90",
+      "2",
+      "NetC90_2"
+    ],
+    [
+      "L24",
+      "1",
+      "NetC56_1"
+    ],
+    [
+      "L24",
+      "2",
+      "AMP_QN"
+    ],
+    [
+      "R31",
+      "2",
+      "EX_CTL"
+    ],
+    [
+      "R31",
+      "1",
+      "NetR31_1"
+    ],
+    [
+      "R26",
+      "2",
+      "NetR25_2"
+    ],
+    [
+      "R26",
+      "1",
+      "VCC_+3.3 V"
+    ],
+    [
+      "C106",
+      "2",
+      "V_DPDT"
+    ],
+    [
+      "C108",
+      "2",
+      "VDD_DPDT"
+    ],
+    [
+      "R32",
+      "2",
+      "V_DPDT"
+    ],
+    [
+      "C98",
+      "2",
+      "VDD_DPDT"
+    ],
+    [
+      "R34",
+      "1",
+      "NetR34_1"
+    ],
+    [
+      "R34",
+      "2",
+      "V_DPDT"
+    ],
+    [
+      "C134",
+      "2",
+      "VDD_DPDT"
+    ],
+    [
+      "C129",
+      "2",
+      "V1_DPDT"
+    ],
+    [
+      "C92",
+      "1",
+      "NetC92_1"
+    ],
+    [
+      "C93",
+      "2",
+      "NetC93_2"
+    ],
+    [
+      "R27",
+      "1",
+      "EX_CTL"
+    ],
+    [
+      "R27",
+      "2",
+      "NetC93_2"
+    ],
+    [
+      "U27",
+      "4",
+      "NoNet"
+    ],
+    [
+      "LDMOS1",
+      "1",
+      "NetC107_1"
+    ],
+    [
+      "LDMOS1",
+      "2",
+      "NetC120_2"
+    ],
+    [
+      "F1",
+      "2",
+      "ADP_IN"
+    ],
+    [
+      "F1",
+      "1",
+      "NetF1_1"
+    ],
+    [
+      "L48",
+      "2",
+      "NetC209_1"
+    ],
+    [
+      "L2",
+      "2",
+      "VDDA"
+    ],
+    [
+      "L2",
+      "1",
+      "VDD"
+    ],
+    [
+      "L3",
+      "2",
+      "AGND"
+    ],
+    [
+      "L1",
+      "2",
+      "VDD"
+    ],
+    [
+      "L1",
+      "1",
+      "MCU_3V3"
+    ],
+    [
+      "L33",
+      "1",
+      "VCC_+3.3 V"
+    ],
+    [
+      "L33",
+      "2",
+      "NetC82_2"
+    ],
+    [
+      "L36",
+      "1",
+      "VCC_+3.3 V"
+    ],
+    [
+      "L36",
+      "2",
+      "NetC87_2"
+    ],
+    [
+      "L32",
+      "1",
+      "VCC_+3.3 V"
+    ],
+    [
+      "L32",
+      "2",
+      "NetC77_1"
+    ],
+    [
+      "L34",
+      "1",
+      "VCC_+1.8 V"
+    ],
+    [
+      "L34",
+      "2",
+      "NetC85_1"
+    ],
+    [
+      "L22",
+      "1",
+      "VCC_+1.8 V"
+    ],
+    [
+      "L22",
+      "2",
+      "NetC55_2"
+    ],
+    [
+      "C208",
+      "1",
+      "LNA_5V"
+    ],
+    [
+      "C221",
+      "1",
+      "LO_LNA_5V"
+    ],
+    [
+      "L44",
+      "2",
+      "LNA_5V"
+    ],
+    [
+      "L44",
+      "1",
+      "NetC169_2"
+    ],
+    [
+      "L11",
+      "1",
+      "NetC20_1"
+    ],
+    [
+      "L11",
+      "2",
+      "NetC37_2"
+    ],
+    [
+      "L6",
+      "1",
+      "NetC20_1"
+    ],
+    [
+      "L6",
+      "2",
+      "NetC22_2"
+    ],
+    [
+      "C209",
+      "2",
+      "NetC209_2"
+    ],
+    [
+      "C209",
+      "1",
+      "NetC209_1"
+    ],
+    [
+      "C215",
+      "1",
+      "ADP_IN"
+    ],
+    [
+      "C214",
+      "1",
+      "ADP_IN"
+    ],
+    [
+      "C229",
+      "1",
+      "VCC_+1.8 V"
+    ],
+    [
+      "L43",
+      "1",
+      "NetC166_2"
+    ],
+    [
+      "L43",
+      "2",
+      "LNA_5V"
+    ],
+    [
+      "C223",
+      "1",
+      "NetC223_1"
+    ],
+    [
+      "C196",
+      "1",
+      "V4"
+    ],
+    [
+      "C187",
+      "1",
+      "LO_LNA_5V"
+    ],
+    [
+      "C184",
+      "1",
+      "VCC_SGM_SPDT"
+    ],
+    [
+      "L31",
+      "1",
+      "VCC_+1.8 V"
+    ],
+    [
+      "L31",
+      "2",
+      "NetC70_1"
+    ],
+    [
+      "L12",
+      "2",
+      "NetC34_1"
+    ],
+    [
+      "L12",
+      "1",
+      "RD_RX_P"
+    ],
+    [
+      "L7",
+      "2",
+      "NetC34_2"
+    ],
+    [
+      "L7",
+      "1",
+      "RD_RX_N"
+    ],
+    [
+      "L14",
+      "1",
+      "VCC_+3.3 V"
+    ],
+    [
+      "L14",
+      "2",
+      "NetC43_2"
+    ],
+    [
+      "L17",
+      "1",
+      "NetC51_2"
+    ],
+    [
+      "L17",
+      "2",
+      "NetC46_2"
+    ],
+    [
+      "L5",
+      "1",
+      "NetC20_1"
+    ],
+    [
+      "L5",
+      "2",
+      "NetC223_1"
+    ],
+    [
+      "L26",
+      "1",
+      "VCC_+3.3 V"
+    ],
+    [
+      "L26",
+      "2",
+      "NetC62_2"
+    ],
+    [
+      "L30",
+      "2",
+      "NetC70_1"
+    ],
+    [
+      "L30",
+      "1",
+      "NetC69_1"
+    ],
+    [
+      "L29",
+      "2",
+      "NetC70_1"
+    ],
+    [
+      "L29",
+      "1",
+      "NetC67_1"
+    ],
+    [
+      "L27",
+      "2",
+      "NetC67_2"
+    ],
+    [
+      "L27",
+      "1",
+      "NetC68_1"
+    ],
+    [
+      "L28",
+      "2",
+      "NetC69_2"
+    ],
+    [
+      "L28",
+      "1",
+      "NetC68_2"
+    ],
+    [
+      "C191",
+      "1",
+      "NetC191_1"
+    ],
+    [
+      "C191",
+      "2",
+      "NetC191_2"
+    ],
+    [
+      "L25",
+      "1",
+      "VCC_+3.3 V"
+    ],
+    [
+      "L25",
+      "2",
+      "NetC61_2"
+    ],
+    [
+      "C217",
+      "1",
+      "VCC_+3.3 V"
+    ],
+    [
+      "L45",
+      "2",
+      "NetC181_2"
+    ],
+    [
+      "L45",
+      "1",
+      "NetC194_1"
+    ],
+    [
+      "C194",
+      "2",
+      "LO1"
+    ],
+    [
+      "C194",
+      "1",
+      "NetC194_1"
+    ],
+    [
+      "L42",
+      "2",
+      "NetC152_2"
+    ],
+    [
+      "L42",
+      "1",
+      "NetC168_1"
+    ],
+    [
+      "C181",
+      "2",
+      "NetC181_2"
+    ],
+    [
+      "C183",
+      "2",
+      "NetC181_2"
+    ],
+    [
+      "C189",
+      "2",
+      "NetC181_2"
+    ],
+    [
+      "L41",
+      "1",
+      "NetC165_1"
+    ],
+    [
+      "L41",
+      "2",
+      "NetC151_2"
+    ],
+    [
+      "C227",
+      "1",
+      "VCC_SGM_SPDT"
+    ],
+    [
+      "C182",
+      "2",
+      "LNA_5V"
+    ],
+    [
+      "C186",
+      "2",
+      "LNA_5V"
+    ],
+    [
+      "L46",
+      "2",
+      "LNA_5V"
+    ],
+    [
+      "L46",
+      "1",
+      "NetC195_2"
+    ],
+    [
+      "C195",
+      "2",
+      "NetC195_2"
+    ],
+    [
+      "C195",
+      "1",
+      "NetC195_1"
+    ],
+    [
+      "C219",
+      "1",
+      "MCU_3V3"
+    ],
+    [
+      "C225",
+      "1",
+      "NetC104_2"
+    ],
+    [
+      "C179",
+      "1",
+      "ATTN1_D6"
+    ],
+    [
+      "u19",
+      "7",
+      "NetC166_2"
+    ],
+    [
+      "u19",
+      "2",
+      "NetC165_1"
+    ],
+    [
+      "u19",
+      "1",
+      "NetC151_2"
+    ],
+    [
+      "U22",
+      "16",
+      "NetR55_1"
+    ],
+    [
+      "U22",
+      "2",
+      "LO_LNA_5V"
+    ],
+    [
+      "U22",
+      "14",
+      "NetC191_2"
+    ],
+    [
+      "U22",
+      "5",
+      "NetC190_1"
+    ],
+    [
+      "U22",
+      "22",
+      "ATTN1_D3"
+    ],
+    [
+      "U22",
+      "19",
+      "ATTN1_D6"
+    ],
+    [
+      "U22",
+      "23",
+      "ATTN1_D2"
+    ],
+    [
+      "U22",
+      "20",
+      "ATTN1_D5"
+    ],
+    [
+      "U22",
+      "24",
+      "ATTN1_D1"
+    ],
+    [
+      "U22",
+      "21",
+      "ATTN1_D4"
+    ],
+    [
+      "U22",
+      "1",
+      "ATTN1_D0"
+    ],
+    [
+      "U10",
+      "3",
+      "RX2"
+    ],
+    [
+      "U10",
+      "4",
+      "NetC115_1"
+    ],
+    [
+      "U10",
+      "1",
+      "NetC122_2"
+    ],
+    [
+      "U10",
+      "2",
+      "NetC131_2"
+    ],
+    [
+      "U17",
+      "16",
+      "NetR52_1"
+    ],
+    [
+      "U17",
+      "14",
+      "NetC168_2"
+    ],
+    [
+      "U17",
+      "5",
+      "NetC167_1"
+    ],
+    [
+      "U17",
+      "2",
+      "LO_LNA_5V"
+    ],
+    [
+      "U17",
+      "22",
+      "ATTN1_D3"
+    ],
+    [
+      "U17",
+      "19",
+      "ATTN1_D6"
+    ],
+    [
+      "U17",
+      "23",
+      "ATTN1_D2"
+    ],
+    [
+      "U17",
+      "20",
+      "ATTN1_D5"
+    ],
+    [
+      "U17",
+      "24",
+      "ATTN1_D1"
+    ],
+    [
+      "U17",
+      "21",
+      "ATTN1_D4"
+    ],
+    [
+      "U17",
+      "1",
+      "ATTN1_D0"
+    ],
+    [
+      "u20",
+      "1",
+      "NetC152_2"
+    ],
+    [
+      "u20",
+      "2",
+      "NetC168_1"
+    ],
+    [
+      "u20",
+      "7",
+      "NetC169_2"
+    ],
+    [
+      "U5",
+      "49",
+      "TCXO"
+    ],
+    [
+      "U5",
+      "3",
+      "AMP_QP"
+    ],
+    [
+      "U5",
+      "4",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "5",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "6",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "7",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "8",
+      "NetC62_2"
+    ],
+    [
+      "U5",
+      "9",
+      "MIX_IP"
+    ],
+    [
+      "U5",
+      "10",
+      "MIX_IN"
+    ],
+    [
+      "U5",
+      "11",
+      "AMP_IN"
+    ],
+    [
+      "U5",
+      "12",
+      "AMP_IP"
+    ],
+    [
+      "U5",
+      "13",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "14",
+      "NetC67_1"
+    ],
+    [
+      "U5",
+      "15",
+      "NetC69_1"
+    ],
+    [
+      "U5",
+      "16",
+      "NetC70_1"
+    ],
+    [
+      "U5",
+      "17",
+      "NetC70_1"
+    ],
+    [
+      "U5",
+      "18",
+      "NetC82_2"
+    ],
+    [
+      "U5",
+      "19",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "20",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "21",
+      "NetC87_2"
+    ],
+    [
+      "U5",
+      "22",
+      "NetR21_2"
+    ],
+    [
+      "U5",
+      "23",
+      "NetR22_2"
+    ],
+    [
+      "U5",
+      "24",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "25",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "28",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "29",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "30",
+      "NIRQ0"
+    ],
+    [
+      "U5",
+      "31",
+      "NetC85_1"
+    ],
+    [
+      "U5",
+      "32",
+      "NetC77_1"
+    ],
+    [
+      "U5",
+      "33",
+      "NetR20_2"
+    ],
+    [
+      "U5",
+      "34",
+      "NetR19_2"
+    ],
+    [
+      "U5",
+      "35",
+      "NetR18_2"
+    ],
+    [
+      "U5",
+      "36",
+      "NetR17_2"
+    ],
+    [
+      "U5",
+      "37",
+      "NetR16_2"
+    ],
+    [
+      "U5",
+      "38",
+      "NetR15_2"
+    ],
+    [
+      "U5",
+      "39",
+      "NetR14_2"
+    ],
+    [
+      "U5",
+      "40",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "41",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "42",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "43",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "44",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "45",
+      "NetC61_2"
+    ],
+    [
+      "U5",
+      "46",
+      "TCXO_EN"
+    ],
+    [
+      "U5",
+      "47",
+      "TCXO_VDD"
+    ],
+    [
+      "U5",
+      "48",
+      "NetC55_2"
+    ],
+    [
+      "U5",
+      "50",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "51",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "52",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "53",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "54",
+      "NetC37_2"
+    ],
+    [
+      "U5",
+      "55",
+      "NetC27_1"
+    ],
+    [
+      "U5",
+      "56",
+      "NetC26_1"
+    ],
+    [
+      "U5",
+      "57",
+      "NetC22_2"
+    ],
+    [
+      "U5",
+      "58",
+      "LO_N"
+    ],
+    [
+      "U5",
+      "59",
+      "LO_P"
+    ],
+    [
+      "U5",
+      "60",
+      "NetC43_2"
+    ],
+    [
+      "U5",
+      "61",
+      "RD_RX_P"
+    ],
+    [
+      "U5",
+      "62",
+      "RD_RX_N"
+    ],
+    [
+      "U5",
+      "63",
+      "NoNet"
+    ],
+    [
+      "U5",
+      "64",
+      "MIX_QP"
+    ],
+    [
+      "U5",
+      "2",
+      "AMP_QN"
+    ],
+    [
+      "U5",
+      "1",
+      "MIX_QN"
+    ],
+    [
+      "u25",
+      "7",
+      "NetC195_2"
+    ],
+    [
+      "u25",
+      "2",
+      "NetC194_1"
+    ],
+    [
+      "u25",
+      "1",
+      "NetC181_2"
+    ],
+    [
+      "U31",
+      "5",
+      "ADP_IN"
+    ],
+    [
+      "U31",
+      "4",
+      "ADP_IN"
+    ],
+    [
+      "U31",
+      "3",
+      "NetR62_1"
+    ],
+    [
+      "U31",
+      "1",
+      "NetC209_2"
+    ],
+    [
+      "U31",
+      "6",
+      "NetC209_1"
+    ],
+    [
+      "U24",
+      "5",
+      "NetC193_2"
+    ],
+    [
+      "U24",
+      "3",
+      "NetC188_1"
+    ],
+    [
+      "U24",
+      "1",
+      "RX1"
+    ],
+    [
+      "U24",
+      "6",
+      "V4"
+    ],
+    [
+      "U24",
+      "4",
+      "VCC_SGM_SPDT"
+    ],
+    [
+      "U23",
+      "1",
+      "NetC195_1"
+    ],
+    [
+      "U23",
+      "3",
+      "LO2"
+    ],
+    [
+      "U23",
+      "6",
+      "V4"
+    ],
+    [
+      "U23",
+      "4",
+      "VCC_SGM_SPDT"
+    ],
+    [
+      "U23",
+      "5",
+      "NetC190_2"
+    ],
+    [
+      "U1",
+      "18",
+      "NoNet"
+    ],
+    [
+      "U1",
+      "31",
+      "QSPI_SCK"
+    ],
+    [
+      "U1",
+      "32",
+      "QSPI_D0"
+    ],
+    [
+      "U1",
+      "33",
+      "QSPI_D1"
+    ],
+    [
+      "U1",
+      "34",
+      "QSPI_D2"
+    ],
+    [
+      "U1",
+      "35",
+      "QSPI_D3"
+    ],
+    [
+      "U1",
+      "36",
+      "QSPI_SSN"
+    ],
+    [
+      "U1",
+      "37",
+      "NetR1_1"
+    ],
+    [
+      "U1",
+      "38",
+      "NetR20_1"
+    ],
+    [
+      "U1",
+      "30",
+      "VDD"
+    ],
+    [
+      "U1",
+      "21",
+      "VDD"
+    ],
+    [
+      "U1",
+      "11",
+      "AGND"
+    ],
+    [
+      "U1",
+      "12",
+      "VDDA"
+    ],
+    [
+      "U1",
+      "13",
+      "NoNet"
+    ],
+    [
+      "U1",
+      "14",
+      "OSC_IN"
+    ],
+    [
+      "U1",
+      "15",
+      "OSC_OUT"
+    ],
+    [
+      "U1",
+      "16",
+      "VDD"
+    ],
+    [
+      "U1",
+      "17",
+      "NoNet"
+    ],
+    [
+      "U1",
+      "19",
+      "NoNet"
+    ],
+    [
+      "U1",
+      "20",
+      "NoNet"
+    ],
+    [
+      "U1",
+      "10",
+      "NetR2_2"
+    ],
+    [
+      "U1",
+      "9",
+      "NetU1_9"
+    ],
+    [
+      "U1",
+      "6",
+      "TX_EN"
+    ],
+    [
+      "U1",
+      "5",
+      "VDD"
+    ],
+    [
+      "U1",
+      "4",
+      "NetR31_1"
+    ],
+    [
+      "U1",
+      "3",
+      "NetR34_1"
+    ],
+    [
+      "U1",
+      "1",
+      "V4_MCU"
+    ],
+    [
+      "U1",
+      "40",
+      "NIRQ0"
+    ],
+    [
+      "U1",
+      "39",
+      "TCXO_EN"
+    ],
+    [
+      "U1",
+      "28",
+      "SPI_MOSI"
+    ],
+    [
+      "U1",
+      "27",
+      "SPI_MISO"
+    ],
+    [
+      "U1",
+      "29",
+      "SPI_CS"
+    ],
+    [
+      "U1",
+      "26",
+      "SPI_CLK"
+    ],
+    [
+      "U1",
+      "7",
+      "PF0/TX0"
+    ],
+    [
+      "U1",
+      "23",
+      "PE5"
+    ],
+    [
+      "U1",
+      "24",
+      "SWCLK"
+    ],
+    [
+      "U1",
+      "22",
+      "PE1"
+    ],
+    [
+      "U1",
+      "25",
+      "SWDIO"
+    ],
+    [
+      "U1",
+      "8",
+      "PF1/RX0"
+    ],
+    [
+      "U1",
+      "2",
+      "PC7"
+    ],
+    [
+      "R18",
+      "1",
+      "QSPI_D3"
+    ],
+    [
+      "R18",
+      "2",
+      "NetR18_2"
+    ],
+    [
+      "R20",
+      "1",
+      "NetR20_1"
+    ],
+    [
+      "R20",
+      "2",
+      "NetR20_2"
+    ],
+    [
+      "R19",
+      "1",
+      "QSPI_SSN"
+    ],
+    [
+      "R19",
+      "2",
+      "NetR19_2"
+    ],
+    [
+      "R17",
+      "1",
+      "QSPI_D2"
+    ],
+    [
+      "R17",
+      "2",
+      "NetR17_2"
+    ],
+    [
+      "R21",
+      "1",
+      "VCC_+3.3 V"
+    ],
+    [
+      "R21",
+      "2",
+      "NetR21_2"
+    ],
+    [
+      "R22",
+      "1",
+      "VCC_+3.3 V"
+    ],
+    [
+      "R22",
+      "2",
+      "NetR22_2"
+    ],
+    [
+      "R15",
+      "1",
+      "QSPI_D0"
+    ],
+    [
+      "R15",
+      "2",
+      "NetR15_2"
+    ],
+    [
+      "R46",
+      "1",
+      "NetC139_2"
+    ],
+    [
+      "R46",
+      "2",
+      "LO_LNA_5V"
+    ],
+    [
+      "R50",
+      "2",
+      "NetC152_2"
+    ],
+    [
+      "R50",
+      "1",
+      "NetC143_1"
+    ],
+    [
+      "R45",
+      "1",
+      "NetR45_1"
+    ],
+    [
+      "R51",
+      "2",
+      "NetR51_2"
+    ],
+    [
+      "R48",
+      "2",
+      "LNA_5V"
+    ],
+    [
+      "R48",
+      "1",
+      "NetC143_1"
+    ],
+    [
+      "R13",
+      "2",
+      "NetC28_1"
+    ],
+    [
+      "R13",
+      "1",
+      "NetC27_1"
+    ],
+    [
+      "R12",
+      "2",
+      "NetC27_1"
+    ],
+    [
+      "R12",
+      "1",
+      "NetC26_1"
+    ],
+    [
+      "C206",
+      "1",
+      "ADP_IN"
+    ],
+    [
+      "U35",
+      "5",
+      "NetC223_1"
+    ],
+    [
+      "U35",
+      "4",
+      "NoNet"
+    ],
+    [
+      "U36",
+      "4",
+      "NetRX1_1"
+    ],
+    [
+      "U36",
+      "3",
+      "TX_EN"
+    ],
+    [
+      "U36",
+      "5",
+      "NetC104_2"
+    ],
+    [
+      "R60",
+      "2",
+      "NetR57_1"
+    ],
+    [
+      "P5",
+      "5",
+      "NetC193_1"
+    ],
+    [
+      "P5",
+      "2",
+      "NetC192_2"
+    ],
+    [
+      "P2",
+      "2",
+      "NetC47_2"
+    ],
+    [
+      "P2",
+      "5",
+      "NetC191_1"
+    ],
+    [
+      "R47",
+      "1",
+      "NetC142_1"
+    ],
+    [
+      "R47",
+      "2",
+      "LNA_5V"
+    ],
+    [
+      "R49",
+      "1",
+      "NetC142_1"
+    ],
+    [
+      "R49",
+      "2",
+      "NetC151_2"
+    ],
+    [
+      "U37",
+      "4",
+      "NoNet"
+    ],
+    [
+      "U37",
+      "5",
+      "VCC_SGM_SPDT"
+    ],
+    [
+      "R53",
+      "1",
+      "NetC180_1"
+    ],
+    [
+      "R53",
+      "2",
+      "LNA_5V"
+    ],
+    [
+      "U21",
+      "2",
+      "NetR45_1"
+    ],
+    [
+      "U21",
+      "5",
+      "NetR51_2"
+    ],
+    [
+      "U21",
+      "1",
+      "NetC170_1"
+    ],
+    [
+      "U21",
+      "6",
+      "NetC171_2"
+    ],
+    [
+      "U34",
+      "4",
+      "NoNet"
+    ],
+    [
+      "U34",
+      "5",
+      "LO_LNA_5V"
+    ],
+    [
+      "U29",
+      "5",
+      "LNA_5V"
+    ],
+    [
+      "U29",
+      "4",
+      "NoNet"
+    ],
+    [
+      "U29",
+      "3",
+      "NetU1_9"
+    ],
+    [
+      "P4",
+      "5",
+      "RX_in"
+    ],
+    [
+      "P4",
+      "2",
+      "NetC145_2"
+    ],
+    [
+      "Y1",
+      "3",
+      "OSC_OUT"
+    ],
+    [
+      "Y1",
+      "1",
+      "OSC_IN"
+    ],
+    [
+      "U33",
+      "4",
+      "NoNet"
+    ],
+    [
+      "U33",
+      "5",
+      "MCU_3V3"
+    ],
+    [
+      "RX2",
+      "1",
+      "NetRX1_1"
+    ],
+    [
+      "RX1",
+      "1",
+      "NetRX1_1"
+    ],
+    [
+      "RX1",
+      "2",
+      "NetC104_2"
+    ],
+    [
+      "C123",
+      "1",
+      "NetC119_2"
+    ],
+    [
+      "C128",
+      "2",
+      "NetC119_2"
+    ],
+    [
+      "R37",
+      "2",
+      "NetC104_2"
+    ],
+    [
+      "R37",
+      "1",
+      "NetC120_2"
+    ],
+    [
+      "L39",
+      "1",
+      "NetC107_1"
+    ],
+    [
+      "L39",
+      "2",
+      "NetC114_2"
+    ],
+    [
+      "C114",
+      "2",
+      "NetC114_2"
+    ],
+    [
+      "C121",
+      "1",
+      "NetC114_2"
+    ],
+    [
+      "C121",
+      "2",
+      "NetC121_2"
+    ],
+    [
+      "R64",
+      "2",
+      "NetR62_1"
+    ],
+    [
+      "U3",
+      "3",
+      "NetC34_2"
+    ],
+    [
+      "U3",
+      "1",
+      "NetC192_1"
+    ],
+    [
+      "U3",
+      "6",
+      "NoNet"
+    ],
+    [
+      "U3",
+      "4",
+      "NetC34_1"
+    ],
+    [
+      "U4",
+      "3",
+      "NetC46_2"
+    ],
+    [
+      "U4",
+      "1",
+      "NetC47_1"
+    ],
+    [
+      "U4",
+      "6",
+      "NoNet"
+    ],
+    [
+      "U4",
+      "4",
+      "NetC51_2"
+    ],
+    [
+      "U6",
+      "4",
+      "NetC68_1"
+    ],
+    [
+      "U6",
+      "6",
+      "NoNet"
+    ],
+    [
+      "U6",
+      "1",
+      "NetR38_1"
+    ],
+    [
+      "U6",
+      "3",
+      "NetC68_2"
+    ],
+    [
+      "R55",
+      "1",
+      "NetR55_1"
+    ],
+    [
+      "R55",
+      "2",
+      "LE_A2"
+    ],
+    [
+      "R16",
+      "1",
+      "QSPI_D1"
+    ],
+    [
+      "R16",
+      "2",
+      "NetR16_2"
+    ],
+    [
+      "R14",
+      "1",
+      "QSPI_SCK"
+    ],
+    [
+      "R14",
+      "2",
+      "NetR14_2"
+    ],
+    [
+      "L40",
+      "1",
+      "NetC121_2"
+    ],
+    [
+      "L40",
+      "2",
+      "NetC122_1"
+    ],
+    [
+      "C125",
+      "1",
+      "NetC122_1"
+    ],
+    [
+      "C122",
+      "1",
+      "NetC122_1"
+    ],
+    [
+      "C122",
+      "2",
+      "NetC122_2"
+    ],
+    [
+      "U32",
+      "4",
+      "NoNet"
+    ],
+    [
+      "U32",
+      "5",
+      "VCC_+3.3 V"
+    ],
+    [
+      "R62",
+      "1",
+      "NetR62_1"
+    ],
+    [
+      "C163",
+      "2",
+      "NetC163_2"
+    ],
+    [
+      "C163",
+      "1",
+      "LO1"
+    ],
+    [
+      "R52",
+      "1",
+      "NetR52_1"
+    ],
+    [
+      "R52",
+      "2",
+      "LE_A1"
+    ],
+    [
+      "R54",
+      "2",
+      "NetC181_2"
+    ],
+    [
+      "R54",
+      "1",
+      "NetC180_1"
+    ],
+    [
+      "u9",
+      "",
+      "NoNet"
+    ],
+    [
+      "u19",
+      "",
+      "NoNet"
+    ],
+    [
+      "u20",
+      "",
+      "NoNet"
+    ],
+    [
+      "u25",
+      "",
+      "NoNet"
+    ],
+    [
+      "J2",
+      "14",
+      "GND"
+    ],
+    [
+      "J2",
+      "13",
+      "GND"
+    ],
+    [
+      "J2",
+      "14",
+      "GND"
+    ],
+    [
+      "J2",
+      "13",
+      "GND"
+    ],
+    [
+      "J1",
+      "14",
+      "GND"
+    ],
+    [
+      "J1",
+      "13",
+      "GND"
+    ],
+    [
+      "J1",
+      "14",
+      "GND"
+    ],
+    [
+      "J1",
+      "13",
+      "GND"
+    ]
+  ]
+}

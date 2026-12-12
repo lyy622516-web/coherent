@@ -1,0 +1,36 @@
+数字控制与三模式审查正文
+
+一、证据范围与基线
+当前V6 PCB SHA256 4ed0c64c279ffca62417fa7e43a5f6c9df514ffabbd4d1e43762e27d720326da；MCU.SchDoc SHA256 141520b7b2c72423ebe64d0bf5a8b3105314e703d01cd1121286b6307a05d992。源代码仅作为V3控制意图和运行路径证据，不代表该二进制已烧录V6。
+按实际PCB器件身份→对应型号数据手册→源图wire→PCB网络进行核查。W5500实际48脚全部源图直连端点与PCB比较、P1全部31脚及从UART两脚共81项，未发现单页直接连接差异，详见完整检查/新增数字连接专项.txt；它不替代跨图层级编译，也不等于整板全网ECO通过。
+
+二、当前V6控制脚与硬件语义
+PC4/U1.1为收发模式SPDT控制，旧代码注释0=two/1=three；PD3/U1.6是TX_EN，去U30/U36使能，1使能发射供电，0关闭；PF3/U1.9是RX_EN去U29使能，1使能接收LNA供电，0关闭。三种角色不能只看PA_PWREN宏文字决定PD3/PC4，因为各项目宏不同。
+PC8/U1.3→R34→V_DPDT控制外移相双SPDT。MXD8625C手册PDF3：V1=0接ANT-RF1(3)，1接ANT-RF2(1)；U11直接驱动，U12经U13反相。因此PC8=0外接移相链，PC8=1板内直通。R34=1k/R32=2k分压，3.3V GPIO产生约2.2V控制，U13输出按其2.8V供电反相。C132/C133按用户确认100pF装配，不重复列NC故障。RF6→IPEX→RF5按用户明确连接实施。
+PC9/U1.4→R31→EX_CTL→R27→U8.2选择参考。若装ADG918：0选板载U7经U8.5，1选外参考经U8.8；GX替代选装须按对应型号真值表，不能沿用ADG逻辑。PC9与板载TCXO供电使能PC2独立；PC2高使能U5.46，使U5.47向U7供电，低关闭。当前整体顶层连接与PCB明确PC8移相、PC9参考，不能只按子图标签文字判断。
+
+三、V3四工程实际编译与启动证据
+三个主控mdk/mac.uvprojx明确列source/user/appmain.c、source/fm13rd/fm13rd.c、source/system/board/board.c、bsp/uart.c等；BS和Helper另列W5500驱动，Reader无W5500驱动。BS_AGC_GD32 Project/GD32E232K8Q7.uvprojx包含User/main.c与Project/function.c。未见这些文件级IncludeInBuild排除；条件编译/全部任务仍未形式化穷尽。
+Reader：source/user/appmain.c437 module_init，442 Tx_GPIO_Init，444-446写PD3/PF3/PC4=0/0/0。module_init包含FM13RD初始化，fm13rd.c789-797实际配置控制GPIO，794写PC9=1，809关电、814上电；601写PC8=1，623写PC8=0，613/632写PA7高低，611及633-639写PD3。因此main最后的0/0/0不是整个启动和全周期唯一状态，初始化前段已经改动V6外参考/移相/网片片选。
+Receiver(muti_BS)：appmain.c847 module_init，874 Tx_GPIO_Init，878 S2_LP_SPI_Init，888写PC9=1，891-893写PC4/PF3/PD3=1/1/0，907 W5500_SPI_Init。board.h67-68 PA_PWREN宏是PC4而非PD3；fm13rd.c613/638/643相关写已注释，但795配置方向有效。上电601-602/615写已注释，关电625-626/635仍实际清PC7/PC8/PA7。它不是与Reader同一个电源控制版本。
+Helper(MIX_Helper_80kHz)：appmain.c872 module_init，901 Tx_GPIO_Init，905 S2_LP_SPI_Init，915 PC9=1，918-920写PD3/PF3/PC4=1/0/0，925 W5500_SPI_Init。board.h67-68 PA_PWREN=PD3；fm13rd相关PA_PWREN写已注释，区别于Reader有效写。
+
+四、启动后的有效路径，不能以启动常量代替全周期
+Reader source/protocol/inv18k6c.c442调用RxPCEPCCRC16；455-459错误读取分支写LED0=1，472-474成功分支写LED0=0，受hw_ver_flag条件约束。board.h LED0=PC9。rftc_comm.c2658-2671有效STIMER4中断还Toggle PC9。因此旧Reader会将V6参考选择当状态LED切换，必须迁移；PC9没有固定全周期值。
+BS/Helper初始化fm13rd.c799写PC9=1，main又写1，旧LED控制多处已注释；已证明启动值，不宣称全任务形式化证明不变。ADG918选装且未接有效外参考时，这个启动高值会选无源输入，首次QSPI初始化可能先失败，不能在main末尾才补配置。
+BS core/csm.c241-248 NORMAL→LOWPOWER_STANDBY调用FM13RDif.power_off，276-288恢复NORMAL调用power_on；fm13rd.c780-785绑定对应函数。此路径使PC8/PA7关电写在运行期可达。普通idle不等于低功耗待机，不声称每次idle都关电。代码迁移应把旧宏改成V6真实硬件语义并清除LED/电源重复写，不将这些可代码修复项称铜连硬错。
+BS/Helper S2LP/s2lp_spi.c243-295先配置PE5片选、PA4/PA5 GPIO输出、PA6 GPIO输入，PC8/9写是注释；之后W5500_SPI_Init的7-9将PA4/5/6转ALT2，40-55 PA7设GPIO并拉高。最终启动复用回W5500，但后续若调用S2LP旧软件SPI仍可干扰共享引脚，需要按实际功能禁用或适配。
+
+五、从控AGC闭环真实配置
+BS_AGC_GD32 User/main.c8定义IS_BS=0；24 GPIO_Init，30-32设置衰减器2=12、1=30；40的if(IS_BS)包含后续闭环调节，当前配置不执行。不能因报告写AGC闭环就声称此工程已启用。
+main.h11-24定义D0PB1/D1PB2/D2-D6 PA8-PA12，LE1PA7、LE2PB0。function.c13-44先置全部LE低、清共享数据、写码、目标LE高，延时500us后LE低。HGC2005LP4手册PDF4并口LE高透明、低保持，不是上升沿锁存；数据权重0.25/0.5/1/2/4/8/16dB。GD32新增PB6/PB7 UART引至P1.15/16，不能凭名字推主从已硬件UART直连；R1/R2/R65仍为GPIO协同。
+
+六、V6各模式建议硬件状态（待迁移验证，非现固件保证）
+Reader：PC4=0自发自收路径；PD3=1使能发射链；PF3=0停用分布式前置接收增益链。Receiver：PC4=1分布式接收路径；PD3=0；PF3=1。Helper：PC4=0；PD3=1；PF3=0。PC8三个模式均按移相器是否实际接入选择：1板内直通，0完整外接；PC9均按U8型号及内/外时钟来源独立配置，ADG0内部/1外部，板内时钟时PC2必须高。
+注意Reader旧main PD3=0与其后续FM13RD上电写PD3=1并存，所以建议表描述器件工作时所需状态，不等于只改main一个常量即可运行。Receiver/Helper启动静态状态与上述功能吻合仍需查后续功率管理恢复及协议任务。三个模式必须先电源有效、时钟稳定、RD释放复位、QSPI配置完成、增益/选路稳定后开始射频；延时不能编造。
+
+七、供电和接口审查边界
+45个电源/地/电源相关脚清单见完整检查/全器件供电数字专项.txt，包含U1 U5 U41 U2各供电与内部LDO/TCXO输出，不是45个独立电源。GD32 QFN32.4=VREF、5=VDDA，共网不构成接地短路。U1.5 VDDIO、16 VDD_USB、19内部LDO输出、20 VIN/EN选项需完整手册解释，不能凭symbol推成别的芯片脚位。
+W5500六AVDD3.3由U40.5供，28数字VDD经L4同源；R10只接LED，不接另一LDO。U32 RFID3.3及U35PLL支路与其独立，没有发现三LDO并联。W5500TOCAP20需4.7uF、1V2O22需10nF、VBG18悬空，已逐源图端点比PCB；电容实装/近端去耦还需布局与BOM复核。
+RFID核心31为1.8V、IO32为3.3V，QSPI按3.3IO域判断；主从均MCU3V3而非1.8/3.3误接。不同独立LDO上下电仍可能经GPIO/SPI/QSPI/SWD反灌，缺完整FM15/FM13注入规范和动态波形不能签保证。W5500 VIH2.0/VIL0.8、VOH2.4/VOL0.4按PDF59条件；主控完整门限/驱动保证不足，不能只按同名3.3认worst-case通过。
+U2/W5500全部48pin直连一致及P1匹配不等于所有器件原理图与PCB全网一致；整板仍需Altium原生编译ERC、Update PCB ECO差异及DRC闭环。源文件实际器件型号/封装与手册对应、内部LDO供电方案、检波ADC幅值/源阻抗、供电斜率与断电驱动均是明确证据界限。V3已验证只作为控制意图基线，不用于免除V6新增接口核验。

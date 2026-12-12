@@ -1,0 +1,7734 @@
+{
+  "count": 418,
+  "pin_set_difference_count": 4,
+  "differences": [
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "u19",
+      "symbol": "FW1103",
+      "comment": "FW1103",
+      "symbol_pins": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "pcb_pads": [
+        "",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "symbol_only": [],
+      "pcb_only": [
+        ""
+      ]
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "u20",
+      "symbol": "FW1103",
+      "comment": "FW1103",
+      "symbol_pins": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "pcb_pads": [
+        "",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "symbol_only": [],
+      "pcb_only": [
+        ""
+      ]
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "u25",
+      "symbol": "FW1103",
+      "comment": "FW1103",
+      "symbol_pins": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "pcb_pads": [
+        "",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "symbol_only": [],
+      "pcb_only": [
+        ""
+      ]
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "u9",
+      "symbol": "FW1103",
+      "comment": "FW1103",
+      "symbol_pins": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "pcb_pads": [
+        "",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "symbol_only": [],
+      "pcb_only": [
+        ""
+      ]
+    }
+  ],
+  "all": [
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "U5",
+      "symbol": "FM13RD1616",
+      "comment": "FM13RD1616",
+      "symbol_pins": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "4",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "5",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "6",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "7",
+        "8",
+        "9"
+      ],
+      "pcb_pads": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "4",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "5",
+        "50",
+        "51",
+        "52",
+        "53",
+        "54",
+        "55",
+        "56",
+        "57",
+        "58",
+        "59",
+        "6",
+        "60",
+        "61",
+        "62",
+        "63",
+        "64",
+        "65",
+        "7",
+        "8",
+        "9"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C64",
+      "symbol": "Cap",
+      "comment": "10 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C63",
+      "symbol": "Cap",
+      "comment": "68pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C62",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L26",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C69",
+      "symbol": "Cap",
+      "comment": "33 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C67",
+      "symbol": "Cap",
+      "comment": "33 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L28",
+      "symbol": "Inductor",
+      "comment": "1.8nH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L27",
+      "symbol": "Inductor",
+      "comment": "1.8nH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C68",
+      "symbol": "Cap",
+      "comment": "12 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "U6",
+      "symbol": "SLBL18-1R500G  -05-31T",
+      "comment": "SLBL18-1R500G  -05-31T",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L31",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C73",
+      "symbol": "Cap",
+      "comment": "10uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C75",
+      "symbol": "Cap",
+      "comment": "1 nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C74",
+      "symbol": "Cap",
+      "comment": "100 nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C72",
+      "symbol": "Cap",
+      "comment": "33 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C71",
+      "symbol": "Cap",
+      "comment": "33 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L33",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C83",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C82",
+      "symbol": "Cap",
+      "comment": "10uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C84",
+      "symbol": "Cap",
+      "comment": "68 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R21",
+      "symbol": "Res1",
+      "comment": "47k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R22",
+      "symbol": "Res1",
+      "comment": "47k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C55",
+      "symbol": "Cap",
+      "comment": "1 uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L22",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C61",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L25",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C58",
+      "symbol": "Cap",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C57",
+      "symbol": "Cap",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C66",
+      "symbol": "Cap",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C65",
+      "symbol": "Cap",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C76",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L29",
+      "symbol": "IND",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L30",
+      "symbol": "IND",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C70",
+      "symbol": "Cap",
+      "comment": "68pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L36",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C88",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C87",
+      "symbol": "Cap",
+      "comment": "10uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C89",
+      "symbol": "Cap",
+      "comment": "68 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L32",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C77",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L34",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C85",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R20",
+      "symbol": "Res1",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R19",
+      "symbol": "Res1",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R18",
+      "symbol": "Res1",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R17",
+      "symbol": "Res1",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R16",
+      "symbol": "Res1",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R15",
+      "symbol": "Res1",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R14",
+      "symbol": "Res1",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C29",
+      "symbol": "Cap",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L5",
+      "symbol": "INDUCTOR1",
+      "comment": null,
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C20",
+      "symbol": "Cap Pol1",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C21",
+      "symbol": "Cap Pol1",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L11",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C37",
+      "symbol": "Cap",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C38",
+      "symbol": "Cap",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L6",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C28",
+      "symbol": "Cap",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R13",
+      "symbol": "Res1",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C27",
+      "symbol": "Cap",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R12",
+      "symbol": "Res1",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C26",
+      "symbol": "Cap",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C25",
+      "symbol": "Cap",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C24",
+      "symbol": "Cap",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C23",
+      "symbol": "Cap",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C22",
+      "symbol": "Cap",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C45",
+      "symbol": "Cap",
+      "comment": "10 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C44",
+      "symbol": "Cap",
+      "comment": "68pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C43",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L14",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "U3",
+      "symbol": "SLBL18-1R500G  -05-31T",
+      "comment": "SLBL18-1R500G  -05-31T",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C33",
+      "symbol": "Cap",
+      "comment": "1.8pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L7",
+      "symbol": "IND",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L12",
+      "symbol": "IND",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C34",
+      "symbol": "Cap",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L17",
+      "symbol": "Inductor",
+      "comment": "12 nH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C46",
+      "symbol": "Cap",
+      "comment": "1 nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "U4",
+      "symbol": "SLBL18-1R500G  -05-31T",
+      "comment": "SLBL18-1R500G  -05-31T",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C51",
+      "symbol": "Cap",
+      "comment": "1 nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "P2",
+      "symbol": "Header 3X2A",
+      "comment": "SF9078",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C47",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C31",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C41",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C35",
+      "symbol": "Cap",
+      "comment": "75pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L8",
+      "symbol": "470uH大电感",
+      "comment": "270uH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L15",
+      "symbol": "470uH大电感",
+      "comment": "270uH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C40",
+      "symbol": "Cap",
+      "comment": "1nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L9",
+      "symbol": "470uH大电感",
+      "comment": "390uH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L16",
+      "symbol": "470uH大电感",
+      "comment": "390uH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C36",
+      "symbol": "Cap",
+      "comment": "1nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C49",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C59",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C53",
+      "symbol": "Cap",
+      "comment": "75pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L18",
+      "symbol": "470uH大电感",
+      "comment": "270uH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L23",
+      "symbol": "470uH大电感",
+      "comment": "270uH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C52",
+      "symbol": "Cap",
+      "comment": "1nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L19",
+      "symbol": "470uH大电感",
+      "comment": "390uH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L24",
+      "symbol": "470uH大电感",
+      "comment": "390uH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C54",
+      "symbol": "Cap",
+      "comment": "1nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L10",
+      "symbol": "470uH大电感",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L13",
+      "symbol": "470uH大电感",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C32",
+      "symbol": "Cap",
+      "comment": "0R",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C42",
+      "symbol": "Cap",
+      "comment": "0R",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C30",
+      "symbol": "Cap",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C39",
+      "symbol": "Cap",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L20",
+      "symbol": "470uH大电感",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L21",
+      "symbol": "470uH大电感",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C50",
+      "symbol": "Cap",
+      "comment": "0R",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C60",
+      "symbol": "Cap",
+      "comment": "0R",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C48",
+      "symbol": "Cap",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C56",
+      "symbol": "Cap",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "U7",
+      "symbol": "48MHz温补晶振",
+      "comment": "48MHz温补晶振",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "L35",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C78",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C79",
+      "symbol": "Cap",
+      "comment": "1nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C80",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C81",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C86",
+      "symbol": "Cap",
+      "comment": "10pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R23",
+      "symbol": "Res",
+      "comment": "10K",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R31",
+      "symbol": "=Vaule",
+      "comment": "1k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R30",
+      "symbol": "=Vaule",
+      "comment": "2k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "U8",
+      "symbol": "ADG918",
+      "comment": "ADG918",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C91",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C96",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C94",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C90",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R28",
+      "symbol": "=Vaule",
+      "comment": "100",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C93",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R27",
+      "symbol": "=Vaule",
+      "comment": "100",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R29",
+      "symbol": "=Vaule",
+      "comment": "100",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C97",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R24",
+      "symbol": "Res",
+      "comment": "50",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R25",
+      "symbol": "Res3_14",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "R26",
+      "symbol": "Res3_14",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C92",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "C95",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "RF1",
+      "symbol": "SMAMINI",
+      "comment": "SMAMINI",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "RF5",
+      "symbol": "SMAMINI",
+      "comment": "SMAMINI",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "FMRD1616E.SchDoc",
+      "ref": "RF6",
+      "symbol": "SMAMINI",
+      "comment": "SMAMINI",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "L1",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "Y1",
+      "symbol": "XTAL 3225",
+      "comment": "12MHz无源晶振",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C7",
+      "symbol": "CAP",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C5",
+      "symbol": "CAP",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "U1",
+      "symbol": "FM399_QFN40",
+      "comment": "FM15F366",
+      "symbol_pins": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "4",
+        "40",
+        "41",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "pcb_pads": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "4",
+        "40",
+        "41",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C4",
+      "symbol": "CAP",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C2",
+      "symbol": "CAP",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C3",
+      "symbol": "CAP",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C1",
+      "symbol": "CAP",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C6",
+      "symbol": "CAP",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "L2",
+      "symbol": "INDUCTOR1",
+      "comment": "MMZ1608B601C",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "L3",
+      "symbol": "INDUCTOR1",
+      "comment": "MMZ1608B601C",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "R2",
+      "symbol": "Res",
+      "comment": "33R",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "R1",
+      "symbol": "Res",
+      "comment": "33R",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "U2",
+      "symbol": "W5500",
+      "comment": "W5500",
+      "symbol_pins": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "4",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "pcb_pads": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "34",
+        "35",
+        "36",
+        "37",
+        "38",
+        "39",
+        "4",
+        "40",
+        "41",
+        "42",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "Y2",
+      "symbol": "XTAL 3225",
+      "comment": "25MHz",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C14",
+      "symbol": "CAP",
+      "comment": "22pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C19",
+      "symbol": "CAP",
+      "comment": "22pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "R11",
+      "symbol": "Res1_1",
+      "comment": "1M",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "R6",
+      "symbol": "Res1_1",
+      "comment": "10K",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "R7",
+      "symbol": "Res1_1",
+      "comment": "10K",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "R8",
+      "symbol": "Res1_1",
+      "comment": "10K",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "R9",
+      "symbol": "Res1_1",
+      "comment": "12.4K",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C17",
+      "symbol": "CAP",
+      "comment": "4.7uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C18",
+      "symbol": "CAP",
+      "comment": "10nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "R10",
+      "symbol": "Res1_1",
+      "comment": "1K",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "D1",
+      "symbol": "LED0",
+      "comment": "LED0",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C15",
+      "symbol": "CAP",
+      "comment": "4.7uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C16",
+      "symbol": "CAP",
+      "comment": "0.1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "L4",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C9",
+      "symbol": "CAP",
+      "comment": "0.1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C10",
+      "symbol": "CAP",
+      "comment": "0.1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C11",
+      "symbol": "CAP",
+      "comment": "0.1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C12",
+      "symbol": "CAP",
+      "comment": "0.1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C13",
+      "symbol": "CAP",
+      "comment": "0.1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "C8",
+      "symbol": "CAP",
+      "comment": "0.1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "R3",
+      "symbol": "Res1_1",
+      "comment": "10K",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "R4",
+      "symbol": "Res1_1",
+      "comment": "10K",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "R5",
+      "symbol": "Res1_1",
+      "comment": "10K",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU.SchDoc",
+      "ref": "P1",
+      "symbol": "FPC-SMD_AFC01-S30FCA-00",
+      "comment": "P1",
+      "symbol_pins": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "pcb_pads": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU_SLAVE.SchDoc",
+      "ref": "R67",
+      "symbol": "Res1",
+      "comment": "10K",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU_SLAVE.SchDoc",
+      "ref": "R66",
+      "symbol": "Res1",
+      "comment": "4.7K",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU_SLAVE.SchDoc",
+      "ref": "L49",
+      "symbol": "Inductor",
+      "comment": "BEAD",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU_SLAVE.SchDoc",
+      "ref": "C236",
+      "symbol": "Cap",
+      "comment": "10 nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU_SLAVE.SchDoc",
+      "ref": "C237",
+      "symbol": "Cap",
+      "comment": "100 nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU_SLAVE.SchDoc",
+      "ref": "C239",
+      "symbol": "Cap",
+      "comment": "100 nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU_SLAVE.SchDoc",
+      "ref": "C238",
+      "symbol": "Cap",
+      "comment": "4.7 uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU_SLAVE.SchDoc",
+      "ref": "Y3",
+      "symbol": "XTAL 3225",
+      "comment": "48MHz无源晶振",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU_SLAVE.SchDoc",
+      "ref": "C235",
+      "symbol": "CAP",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU_SLAVE.SchDoc",
+      "ref": "C234",
+      "symbol": "CAP",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU_SLAVE.SchDoc",
+      "ref": "U41",
+      "symbol": "GD32E232K8Q7TR",
+      "comment": "GD32E232K8Q7TR",
+      "symbol_pins": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "pcb_pads": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "26",
+        "27",
+        "28",
+        "29",
+        "3",
+        "30",
+        "31",
+        "32",
+        "33",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "MCU_SLAVE.SchDoc",
+      "ref": "R65",
+      "symbol": "Res",
+      "comment": "33R",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "F1",
+      "symbol": "JFC1206-1300FS",
+      "comment": "JFC1206-1300FS",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U31",
+      "symbol": "SY8121BABC",
+      "comment": "SY8121BABC",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C214",
+      "symbol": "Cap",
+      "comment": "4.7uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C215",
+      "symbol": "Cap",
+      "comment": "10uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "L48",
+      "symbol": "Inductor",
+      "comment": "4.7 uH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C209",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "R62",
+      "symbol": "Res1",
+      "comment": "168k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "R64",
+      "symbol": "Res1",
+      "comment": "22k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C211",
+      "symbol": "Cap",
+      "comment": "10uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C210",
+      "symbol": "Cap",
+      "comment": "22uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U33",
+      "symbol": "sgm2036",
+      "comment": "SGM2036-3.3V",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C218",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C219",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U37",
+      "symbol": "sgm2036",
+      "comment": "SGM2036-2.8V",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C226",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C227",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U36",
+      "symbol": "sgm2036",
+      "comment": "SGM2036-ADJ",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C224",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C225",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "RX2",
+      "symbol": "Res1",
+      "comment": "1k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "RX1",
+      "symbol": "Res1",
+      "comment": "2.3k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U38",
+      "symbol": "sgm2036",
+      "comment": "SGM2036-1.8V",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C228",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C229",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U32",
+      "symbol": "sgm2036",
+      "comment": "SGM2036-3.3V",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C216",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C217",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U35",
+      "symbol": "sgm2036",
+      "comment": "SGM2036-3.3V",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C222",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C223",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U34",
+      "symbol": "sgm2036",
+      "comment": "SGM2036-5V",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C220",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C221",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U29",
+      "symbol": "sgm2036",
+      "comment": "SGM2036-5V",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C207",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C208",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U28",
+      "symbol": "SY8121BABC",
+      "comment": "SY8121BABC",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C205",
+      "symbol": "Cap",
+      "comment": "4.7uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C206",
+      "symbol": "Cap",
+      "comment": "10uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "L47",
+      "symbol": "Inductor",
+      "comment": "4.7 uH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C200",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "R57",
+      "symbol": "Res1",
+      "comment": "110k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "R60",
+      "symbol": "Res1",
+      "comment": "22k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C204",
+      "symbol": "Cap",
+      "comment": "10uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C203",
+      "symbol": "Cap",
+      "comment": "22uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "R56",
+      "symbol": "Res3",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "D2",
+      "symbol": "LED0",
+      "comment": "LED0",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U30",
+      "symbol": "sgm2036",
+      "comment": "SGM2036-5V",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C212",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C213",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U39",
+      "symbol": "sgm2036",
+      "comment": "SGM2036-2.8V",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C231",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C232",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U40",
+      "symbol": "sgm2036",
+      "comment": "SGM2036-3.3V",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C230",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C233",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "J1",
+      "symbol": "typec_16pin",
+      "comment": "typec_16pin",
+      "symbol_pins": [
+        "13",
+        "14",
+        "A1B12",
+        "A4B9",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "B1A12",
+        "B4A9",
+        "B5",
+        "B6",
+        "B7",
+        "B8"
+      ],
+      "pcb_pads": [
+        "13",
+        "14",
+        "A1B12",
+        "A4B9",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "B1A12",
+        "B4A9",
+        "B5",
+        "B6",
+        "B7",
+        "B8"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "R59",
+      "symbol": "Res3",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "R58",
+      "symbol": "Res3",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "J2",
+      "symbol": "typec_16pin",
+      "comment": "typec_16pin",
+      "symbol_pins": [
+        "13",
+        "14",
+        "A1B12",
+        "A4B9",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "B1A12",
+        "B4A9",
+        "B5",
+        "B6",
+        "B7",
+        "B8"
+      ],
+      "pcb_pads": [
+        "13",
+        "14",
+        "A1B12",
+        "A4B9",
+        "A5",
+        "A6",
+        "A7",
+        "A8",
+        "B1A12",
+        "B4A9",
+        "B5",
+        "B6",
+        "B7",
+        "B8"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "R63",
+      "symbol": "Res3",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "R61",
+      "symbol": "Res3",
+      "comment": "=Value",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U26",
+      "symbol": "sgm2036",
+      "comment": "SGM2036-5V",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C198",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C199",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "U27",
+      "symbol": "sgm2036",
+      "comment": "SGM2036-5V",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C201",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "Power_Sch.SchDoc",
+      "ref": "C202",
+      "symbol": "Cap",
+      "comment": "1uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "LDMOS1",
+      "symbol": "LDMOS",
+      "comment": "LDMOS",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C119",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C120",
+      "symbol": "Cap",
+      "comment": "47pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R37",
+      "symbol": "Res1",
+      "comment": "11R",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C109",
+      "symbol": "Cap",
+      "comment": "47pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C104",
+      "symbol": "Cap",
+      "comment": "10uF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C111",
+      "symbol": "Cap",
+      "comment": "47pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C107",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "U10",
+      "symbol": "DC0900A10",
+      "comment": "DC0900P10",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "L41",
+      "symbol": "Inductor",
+      "comment": "18nH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C160",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C156",
+      "symbol": "Cap",
+      "comment": "1nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C151",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R49",
+      "symbol": "Res1",
+      "comment": "50",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R47",
+      "symbol": "Res1",
+      "comment": "6.5k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C142",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "L43",
+      "symbol": "Inductor",
+      "comment": "47nH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C158",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C153",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C165",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "u19",
+      "symbol": "FW1103",
+      "comment": "FW1103",
+      "symbol_pins": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "pcb_pads": [
+        "",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "symbol_only": [],
+      "pcb_only": [
+        ""
+      ]
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C166",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C110",
+      "symbol": "Cap",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C112",
+      "symbol": "Cap",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C113",
+      "symbol": "Cap",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C164",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R52",
+      "symbol": "Res1",
+      "comment": "50",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "U17",
+      "symbol": "HGC2005LP4",
+      "comment": "HGC2005LP4",
+      "symbol_pins": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "pcb_pads": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C137",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C138",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C136",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C144",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C140",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C146",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C135",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C115",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R51",
+      "symbol": "Res1",
+      "comment": "50",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "U21",
+      "symbol": "DC09T10",
+      "comment": "DC09T10",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C139",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R46",
+      "symbol": "Res1",
+      "comment": "0R",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C150",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R45",
+      "symbol": "Res1",
+      "comment": "50R",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "U14",
+      "symbol": "MS2351",
+      "comment": "MS2351",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C170",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C171",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "L42",
+      "symbol": "Inductor",
+      "comment": "18nH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C161",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C157",
+      "symbol": "Cap",
+      "comment": "1nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C152",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R50",
+      "symbol": "Res1",
+      "comment": "50",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R48",
+      "symbol": "Res1",
+      "comment": "6.5k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C143",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "L44",
+      "symbol": "Inductor",
+      "comment": "47nH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C159",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C154",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C168",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "u20",
+      "symbol": "FW1103",
+      "comment": "FW1103",
+      "symbol_pins": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "pcb_pads": [
+        "",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "symbol_only": [],
+      "pcb_only": [
+        ""
+      ]
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C169",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "U18",
+      "symbol": "功分器_研通",
+      "comment": "PD0900U03-070",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C188",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "P4",
+      "symbol": "Header 3X2A",
+      "comment": "SF9078",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C193",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "L45",
+      "symbol": "Inductor",
+      "comment": "18nH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C189",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C183",
+      "symbol": "Cap",
+      "comment": "1nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C181",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R54",
+      "symbol": "Res1",
+      "comment": "50",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R53",
+      "symbol": "Res1",
+      "comment": "6.5k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C180",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "L46",
+      "symbol": "Inductor",
+      "comment": "47nH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C186",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C182",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C194",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "u25",
+      "symbol": "FW1103",
+      "comment": "FW1103",
+      "symbol_pins": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "pcb_pads": [
+        "",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "symbol_only": [],
+      "pcb_only": [
+        ""
+      ]
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C195",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C187",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R55",
+      "symbol": "Res1",
+      "comment": "50",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "U22",
+      "symbol": "HGC2005LP4",
+      "comment": "HGC2005LP4",
+      "symbol_pins": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "pcb_pads": [
+        "1",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16",
+        "17",
+        "18",
+        "19",
+        "2",
+        "20",
+        "21",
+        "22",
+        "23",
+        "24",
+        "25",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C175",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C176",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C174",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C178",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C177",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C179",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C173",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C191",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C123",
+      "symbol": "Cap",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C128",
+      "symbol": "Cap",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C114",
+      "symbol": "Cap",
+      "comment": "8.2pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C121",
+      "symbol": "Cap",
+      "comment": "47pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C125",
+      "symbol": "Cap",
+      "comment": "0.9pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C122",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "L39",
+      "symbol": "Inductor",
+      "comment": "4.9nH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "L40",
+      "symbol": "Inductor",
+      "comment": "2.7nH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C163",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C172",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C131",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C167",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C155",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C141",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C149",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "U15",
+      "symbol": "MXD8625C",
+      "comment": "MXD8625C",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R44",
+      "symbol": "=Vaule",
+      "comment": "1k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R42",
+      "symbol": "=Vaule",
+      "comment": "2k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C145",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "RF4",
+      "symbol": "SMAMINI",
+      "comment": "SMAMINI",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C192",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R36",
+      "symbol": "Res1",
+      "comment": "0",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C124",
+      "symbol": "Cap",
+      "comment": "10pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C127",
+      "symbol": "Cap",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "P5",
+      "symbol": "Header 3X2A",
+      "comment": "SF9078",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C190",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C126",
+      "symbol": "Cap",
+      "comment": "5pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C148",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C147",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C197",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C185",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "U24",
+      "symbol": "MXD8625C",
+      "comment": null,
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C196",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C184",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "U23",
+      "symbol": "MXD8625C",
+      "comment": null,
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "U16",
+      "symbol": "反相器",
+      "comment": "AiP74LVC1G14GC.TR",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C162",
+      "symbol": "Cap",
+      "comment": "100pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R43",
+      "symbol": "=Vaule",
+      "comment": "1k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R41",
+      "symbol": "=Vaule",
+      "comment": "2k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "L37",
+      "symbol": "Inductor",
+      "comment": "18nH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C105",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C102",
+      "symbol": "Cap",
+      "comment": "1nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C100",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R35",
+      "symbol": "Res1",
+      "comment": "50",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R33",
+      "symbol": "Res1",
+      "comment": "6.5k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C99",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "L38",
+      "symbol": "Inductor",
+      "comment": "47nH",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C103",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C101",
+      "symbol": "Cap",
+      "comment": "100nF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C117",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "u9",
+      "symbol": "FW1103",
+      "comment": "FW1103",
+      "symbol_pins": [
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "pcb_pads": [
+        "",
+        "0",
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ],
+      "symbol_only": [],
+      "pcb_only": [
+        ""
+      ]
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C118",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "P3",
+      "symbol": "Header 3X2A",
+      "comment": "SF9078",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R38",
+      "symbol": "Res1",
+      "comment": "17R",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R39",
+      "symbol": "Res1",
+      "comment": "292R",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R40",
+      "symbol": "Res1",
+      "comment": "292R",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C132",
+      "symbol": "Cap_NC",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C133",
+      "symbol": "Cap_NC",
+      "comment": "NC",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C98",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R34",
+      "symbol": "=Vaule",
+      "comment": "1k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "R32",
+      "symbol": "=Vaule",
+      "comment": "2k",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C116",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "U12",
+      "symbol": "MXD8625C",
+      "comment": "MXD8625C",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "U11",
+      "symbol": "MXD8625C",
+      "comment": "MXD8625C",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C130",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C108",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C106",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C129",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "U13",
+      "symbol": "反相器",
+      "comment": "AiP74LVC1G14GC.TR",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "C134",
+      "symbol": "Cap",
+      "comment": "100 pF",
+      "symbol_pins": [
+        "1",
+        "2"
+      ],
+      "pcb_pads": [
+        "1",
+        "2"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "RF2",
+      "symbol": "SMAMINI",
+      "comment": "SMAMINI",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    },
+    {
+      "sheet": "RF_circuit.SchDoc",
+      "ref": "RF3",
+      "symbol": "SMAMINI",
+      "comment": "SMAMINI",
+      "symbol_pins": [
+        "1",
+        "2",
+        "3"
+      ],
+      "pcb_pads": [
+        "1",
+        "2",
+        "3"
+      ],
+      "symbol_only": [],
+      "pcb_only": []
+    }
+  ]
+}

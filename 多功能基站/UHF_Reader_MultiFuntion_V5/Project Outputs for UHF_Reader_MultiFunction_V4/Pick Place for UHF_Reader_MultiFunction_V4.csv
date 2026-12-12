@@ -1,0 +1,19 @@
+Altium Designer Pick and Place Locations
+C:\Users\ASUS\Desktop\相干增强\多功能基站\UHF_Reader_MultiFuntion_V4\Project Outputs for UHF_Reader_MultiFunction_V4\Pick Place for UHF_Reader_MultiFunction_V4.csv
+
+========================================================================================================================
+File Design Information:
+
+Date:       16/09/26
+Time:       11:38
+Revision:   7da5ee968a5be1d6dd6dcc99a32dfbc77a70ffc9
+Variant:    No variations
+Units used: mm
+
+"Designator","Comment","Layer","Footprint","Center-X(mm)","Center-Y(mm)","Rotation","Description","Ref-X(mm)","Ref-Y(mm)","Pad-X(mm)","Pad-Y(mm)"
+"RF6","BWIPX-1-001E","TopLayer","IPEX-SMD_BWIPX-1-001E","50.4950mm","30.2098mm","270","","50.5000mm","29.4750mm","50.4950mm","30.9723mm"
+"RF5","BWIPX-1-001E","TopLayer","IPEX-SMD_BWIPX-1-001E","50.5050mm","35.0902mm","90","","50.5000mm","35.8250mm","50.5050mm","34.3277mm"
+"RF4","SMA","TopLayer","SMAmini_-_duplicate","68.3980mm","48.5455mm","180","SMA","68.3980mm","48.5455mm","68.3980mm","48.5455mm"
+"RF3","BWIPX-1-001E","TopLayer","IPEX-SMD_BWIPX-1-001E","2.8374mm","40.8912mm","90","","2.8324mm","41.6260mm","2.8374mm","40.1287mm"
+"RF2","BWIPX-1-001E","TopLayer","IPEX-SMD_BWIPX-1-001E","2.8374mm","37.6608mm","270","","2.8424mm","36.9260mm","2.8374mm","38.4233mm"
+"RF1","BWIPX-1-001E","TopLayer","IPEX-SMD_BWIPX-1-001E","2.6374mm","8.1662mm","90","","2.6324mm","8.9010mm","2.6374mm","7.4037mm"

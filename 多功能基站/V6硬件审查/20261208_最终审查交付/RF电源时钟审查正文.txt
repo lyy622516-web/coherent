@@ -1,0 +1,215 @@
+RF、电源、时钟最终审查正文
+
+一、对象、方法与结论边界
+PCB为2026-12-08 16:54:04，9071104字节，SHA256 4ed0c64c279ffca62417fa7e43a5f6c9df514ffabbd4d1e43762e27d720326da。审查方法是先以器件手册核原理图功能/电源/脚号，再沿实际wire连接检查，最后核PCB pad-net。V3继承只作为连接旁证，不替代手册。未改源工程。
+本专项对11颗新增IC共64脚建立源图局部wire→PCB逐脚交叉，识别的局部连接均一致；对旧电源/RF/时钟核心器件268脚按UID归一后，与V3共同器件邻接集合全部一致。新增器件在继承比较中被排除，不能以268/268覆盖新支路。
+供电/控制详列28颗：U26/27/28/31/29/30/34/32/33/35/36/37/38/39/40、U13/U16、U11/12/15/23/24、U17/U22、U14、U7/U8、LDMOS1；四颗FW另按偏置支路核查。并不代表整板全部器件采购尾缀、封装尺寸和高频寄生均已穷尽。
+在本专项已完成的引脚及连接覆盖中，未确认新的固定铜连错或反相接反。以下明确区分：连接已核、可换料/阻容与代码约束、实测性能尚未证明；没有把资料缺失当作必坏。
+
+二、重要资料纠正
+本轮直接读取指定目录datasheet/FM13RD1616E_ps_chs (1).pdf，13页，FM13RD1616E V1.0。其第7页明确：45 VDD_TCXO=3.3V、46 TCXO_E为高有效供电开关使能、47 TCXO_SUPPLY为供电开关输出、48 VDD_CLKREF=1.8V。此前引用EL版推导E版功能的方式不严谨，本版改以E版直接证明；两版这些脚功能恰好相符，但不能据此将两版全芯片功能等同。
+PCB U5.47→TCXO_VDD→L35.1/2→NetC78_2→U7.4，本振由RFID内部开关受控供电；U7.2地、3输出TCXO_IN、1NC。不是由1.8V时钟输入缓冲电源直接给晶振供电。U7源图仅泛称48MHz温补晶振，未取得完整料号，故其允许供电范围、输出波形/幅度和最大电流属于具体未覆盖项。
+SY8121BABC：网上找到厂家原版AN_SY8121B Rev0.9A，订购表精确SY8121BABC（第三方托管：https://images.tuyacn.com/smart/demo_printer/SY8121BABC.pdf）；厂家官网选型表同时列SY8121BABC，4.35~18V、2A、1.2MHz、0.6V参考、±2%。尚未将第三方托管代替厂家官网的全部测试条件保证，但型号不是B1，不能误用B1的参数。官网表：https://us1.silergy.com/download/downloadfile?ftype=model_selection_guide&id=40700&type=product 。
+MS2351：图和PCB标MS2351，指定目录仅有MS2351M V1.1。官网检索未取得不带M的精确完整手册，不能只按相似名称给额定PASS；已独立确认U14实际供电与EN同网，旧器件全部连接继承。型号后缀影响只局限本器件额定/pinout保证，并不推断已损坏或必改板。
+
+三、可复查的RF选择链
+MXD8625C本地原版第3页：控制0连接ANT5↔RF1脚3，控制1连接ANT5↔RF2脚1。AiP74LVC1G14本地第3页：2脚A、4脚反相Y、3地、5供电、1NC。
+PC8链：U1.3→NetR34_1→R34.1；R34.2/V_DPDT→U11.6与U13.2；U13.4/V1_DPDT→U12.6。PC8=1时U11 5↔1、U12 5↔3；两颗内侧U11.1/U12.3同NetU11_1，因此内通。PC8=0两端分别至RF2/RF3外接路径，不是结论写反。
+RF路径：U6.1→R38→C116→U11.5；内通U11.1→NetU11_1→U12.3→U12.5→C117→u9.2。外接时U11.3→C132→RF2，返回RF3→C133→U12.1→U12.5→C117→u9.2。u9.7→C118→P3滤波器5/2→C119/C120→LDMOS Gate。P3是滤波器，不是待外接跳线。
+PC4链：U1.1/V4_MCU→U16.2；同相信号经R44/R42形成V4→U23.6/U24.6；U16.4经R43/R41形成V4_INV→U15.6。PC4=0 U15 5↔1、U23/U24 5↔3；PC4=1反之。RFID载波与大功率TX_EN独立，辅助/三点可能仍需RFID LO，不能PC4=1一律禁载波。
+
+四、改变类型判断
+固定铜连接：上述新增IC逐脚wire/PCB一致，未确认错连漏连。旧RF开关、FW、HGC、检波、功分/耦合及PA供电旧引脚邻接继承。但继承不证明新输入功率、负载、外设和封装采购都满足条件。
+可由换料/阻容/软件约束解决或调整：LDO压差裕量、控制分压容差、本振具体料号与幅度、栅偏置静态电流、选装路线，均不直接判为固定铜错。用户已明确的U8/C92/C132/C133选装不再重复当问题。
+尚未证实：新TX增益驱动后压缩和U15实际入射功率、全部工况温升、反射负载耐受、时钟端波形；无证据支持仅加小信号增益后就断言必超器件功率。
+几何旁证：LDMOS源极中心2mm内43个GND孔，四FW最近地孔约0.34mm；不能列成裸焊盘悬空/缺地孔。漏极同网有约4.966mm和1.984mm两条0.53mm窄线及其他铜图，不能把去耦同网当RF短路。L5/L4投影交叉需与L6参考面共同判断；L2为负片InternalPlane1，不能用未填充导入图证明完整性。
+
+五、逐器件实际供电和控制（以下是名义设计值与实际网络）
+【U26】
+5V SGM；IN/EN=DC_5V约5.182V；OUT=USB1_5V。每路300mA。USB接口规范本项排除。
+PCB 2=GND; 5=USB1_5V; 1=DC_5V; 4=NC; 3=DC_5V
+
+【U27】
+同U26，OUT=USB2_5V。
+PCB 2=GND; 1=DC_5V; 3=DC_5V; 5=USB2_5V; 4=NC
+
+【U28】
+SY8121BABC Buck；ADP_IN到IN/EN；FB下22k上110k，按0.6V参考输出LDO_PWR=3.6V。已找到精确BABC原版及官网选型表，详见第二节；不以B1版本代替。
+PCB 2=GND; 6=NetC200_1; 3=NetR57_1; 1=NetC200_2; 4=ADP_IN; 5=ADP_IN
+
+【U31】
+Buck；反馈上168k下22k，按0.6V参考DC_5V=5.1818V。
+PCB 2=GND; 5=ADP_IN; 4=ADP_IN; 3=NetR62_1; 1=NetC209_2; 6=NetC209_1
+
+【U29】
+SGM2036-5V；IN约5.182V/EN=PF3；旧三颗FW供LNA_5V。总名义约195mA加偏置网络；是否全条件稳压要按实际电流/压差，不能由165mV典型保证。
+PCB 2=GND; 1=DC_5V; 5=LNA_5V; 4=NC; 3=NetU1_9
+
+【U30】
+SGM2036-5V；IN约5.182V/EN=PD3 TX_EN；新FW u9约65mA。新增约325mW负载，LDO IQ典型20uA不是65mA。
+PCB 2=GND; 1=DC_5V; 4=NC; 3=TX_EN; 5=NetC101_2
+
+【U34】
+SGM2036-5V；IN/EN约5.182V常开；OUT LO_LNA_5V到双HGC及检波，不是把全部FW算在此支。
+PCB 2=GND; 3=DC_5V; 1=DC_5V; 4=NC; 5=LO_LNA_5V
+
+【U32】
+SGM2036-3.3V；IN/EN约3.6V，OUT VCC_+3.3 V；名义0.3V余量，手册最大压差250mV@300mA，但须计入上游/下游容差。
+PCB 2=GND; 3=LDO_PWR; 1=LDO_PWR; 4=NC; 5=VCC_+3.3 V
+
+【U33】
+SGM2036-3.3V；IN/EN约3.6V，OUT MCU_3V3；压差同U32，实际支路电流另核。
+PCB 2=GND; 3=LDO_PWR; 1=LDO_PWR; 4=NC; 5=MCU_3V3
+
+【U35】
+SGM2036-3.3V；IN/EN约3.6V，OUT经L5到RFID支路；压差同U32。
+PCB 2=GND; 1=LDO_PWR; 3=LDO_PWR; 5=NetC223_1; 4=NC
+
+【U36】
+SGM2036-ADJ；IN约3.6V、EN TX_EN；上RX1=2.3k下RX2=1k，0.8V参考得2.64V，经R37=11Ω到LDMOS Gate；不能将2.64V等同已校好IDQ。
+PCB 2=GND; 1=LDO_PWR; 4=NetRX1_1; 3=TX_EN; 5=NetC104_2
+
+【U37】
+SGM2036-2.8V；IN/EN约3.6V，OUT VCC_SGM_SPDT供U15/U23/U24/U16。
+PCB 2=GND; 1=LDO_PWR; 3=LDO_PWR; 4=NC; 5=VCC_SGM_SPDT
+
+【U38】
+SGM2036-1.8V；IN/EN约3.6V，OUT VCC_+1.8 V为RFID相关电源。
+PCB 2=GND; 1=LDO_PWR; 3=LDO_PWR; 4=NC; 5=VCC_+1.8 V
+
+【U39】
+SGM2036-2.8V；IN/EN约3.6V，OUT VDD_DPDT供U11/U12/U13。
+PCB 2=GND; 3=LDO_PWR; 1=LDO_PWR; 4=NC; 5=VDD_DPDT
+
+【U40】
+SGM2036-3.3V；IN/EN约5.182V，OUT AVCC_3.3V供W5500模拟/数字电源系统；压差够，需热耗按实际电流。
+PCB 2=GND; 1=DC_5V; 3=DC_5V; 4=NC; 5=AVCC_3.3V
+
+【U13】
+AiP74LVC1G14：VCC=2.8V；A由PC8经串1k/下2k得2.2V；Y约0/2.8V。手册输入0~5.5V允许；施密特VT+无VCC2.8直接行，VCC3.0行max1.71V；名义差0.49V但不是全容差保证。IOFF有保障，不能泛指掉电反灌。
+PCB 3=GND; 1=NC; 4=V1_DPDT; 2=V_DPDT; 5=VDD_DPDT
+
+【U16】
+AiP反相器VCC=2.8V，A直接MCU3.3V允许（VI推荐0~5.5V独立于VCC）；Y约0/2.8V，经1k/2k输出约1.8667V到U15控制。
+PCB 3=GND; 1=NC; 4=V4_MCU_INV; 5=VCC_SGM_SPDT; 2=V4_MCU
+
+【U11】
+MXD VDD=2.8V；V1名义0/2.2V，在VIL0~0.3/VIH1.6~3.0范围。
+PCB 2=GND; 3=NetC132_2; 1=NetU11_1; 5=NetC116_1; 6=V_DPDT; 4=VDD_DPDT
+
+【U12】
+MXD VDD=2.8V；V1由U13，名义0/2.8V，在控制范围。
+PCB 2=GND; 1=NetC133_2; 3=NetU11_1; 5=NetC117_2; 6=V1_DPDT; 4=VDD_DPDT
+
+【U15】
+MXD VDD=2.8V；V1由U16后分压，名义0/1.8667V，满足名义高>=1.6V；必须用反相器带载VOH和阻容差核保证。
+PCB 2=GND; 5=NetC147_1; 6=V4_INV; 3=NetC145_1; 1=RF_Ann; 4=VCC_SGM_SPDT
+
+【U23】
+MXD VDD2.8V；V1由PC4分压，名义0/2.2V。
+PCB 2=GND; 1=NetC195_1; 3=LO2; 6=V4; 4=VCC_SGM_SPDT; 5=NetC190_2
+
+【U24】
+同U23；共享V4。
+PCB 2=GND; 5=NetC193_2; 3=NetC188_1; 1=RX1; 6=V4; 4=VCC_SGM_SPDT
+
+【U17】
+HGC VDD=LO_LNA_5V约5V，推荐2.5~5V；GPIO3.3V在控制0~VDD内，高门限1.1V；P/S/CLK/SI=GND，LE高透明低保持。
+PCB 3=GND; 25=GND; 25=GND; 4=GND; 18=GND; 17=GND; 15=GND; 6=GND; 12=GND; 11=GND; 13=GND; 8=GND; 7=GND; 10=GND; 9=GND; 16=NetR52_1; 14=NetC168_2; 5=NetC167_1; 2=LO_LNA_5V; 22=ATTN1_D3; 19=ATTN1_D6; 23=ATTN1_D2; 20=ATTN1_D5; 24=ATTN1_D1; 21=ATTN1_D4; 1=ATTN1_D0
+
+【U22】
+同U17，独立LE；共享D0~D6不是电气冲突。
+PCB 3=GND; 4=GND; 6=GND; 9=GND; 7=GND; 8=GND; 25=GND; 25=GND; 18=GND; 17=GND; 10=GND; 11=GND; 13=GND; 15=GND; 12=GND; 16=NetR55_1; 2=LO_LNA_5V; 14=NetC191_2; 5=NetC190_1; 22=ATTN1_D3; 19=ATTN1_D6; 23=ATTN1_D2; 20=ATTN1_D5; 24=ATTN1_D1; 21=ATTN1_D4; 1=ATTN1_D0
+
+【U14】
+PCB/图型号MS2351；本地MS2351M非精确同型号。实际pin8及EN2经R46=0由LO_LNA_5V供，pin3与6同PA0反馈。只确认连网；不能将M版阈值作为当前型号保证。
+PCB 5=GND; 8=NetC139_2; 7=NC; 4=NetC150_2; 2=NetC139_2; 1=NetR45_1; 3=PA0; 6=PA0
+
+【U7】
+本振型号仅48MHz温补晶振，无完整料号。实际4脚VDD经L35取U5.47 TCXO_SUPPLY；U5.45来自3.3V，故是RFID受控约3.3V支路，非任意1.8V。2GND/3输出TCXO_IN/1NC。完整晶振的供电与输出规格仍需料号，不能自行设为CMOS或削顶正弦。
+PCB 2=GND; 1=NC; 4=NetC78_2; 3=TCXO_IN
+
+【U8】
+ADG918；VDD由R25/R26选1.8V或3.3V再R28=100Ω；CTRL由PC9经R31=1k/R30=2k名义2.2V，再R27=100Ω。用户选装路线按既定不列问题；手册VDD1.65~2.75V，CTRL绝对最大VDD+0.3V：若1.8V供电、CTRL2.2V会较名义2.1V上限高0.1V，此为具体选装/电平约束，不可误标整条PASS；用户既定解决方案需明确电阻/IO配置。
+PCB 6=GND; 7=GND; 9=GND; 5=NetC96_1; 8=NetC91_2; 4=NetC95_2; 3=NetC92_1; 2=NetC93_2; 1=NetC90_2
+
+【LDMOS1】
+漏极经R36=0到ADP_IN，不能误说由5V LDO供；栅极来自U36经R37；源极地。手册28V是厂家测试条件，不表示板上一定28V；2.64V栅偏置要按静态电流校准，不由阈值1.3V推断IDQ。
+PCB 3=GND; 1=NetC107_1; 2=NetC120_2
+
+FW四颗实际供电：旧u19/u20/u25由LNA_5V经各偏置6.5k/稳定50Ω与扼流网络，新增u9由U30 OUT供，不能将pin1直接当5V电源输入。推荐5V65mA为外围整支条件，内部Vbias电位不能在无器件模型下直接计算。
+容差说明：电阻精度原图未明示，以下仅示例而非BOM证据：1k/2k各±1%，分压比0.662207~0.671096；3.3V固定输入则2.1853~2.2146V；2.8V固定输入则1.8542~1.8791V。上游GPIO VOH/VDD波动仍需合入，不能用此示例宣称全温保证。SGM固定输出25℃精度±2.5%，2.8V对应2.73~2.87V，不超过MXD 3.0V推荐上限；实际低电平需按VOL而非直接当0。
+依据：SGM2036官方p4/p6/p15；AiP本地p3~7；MXD本地p3~4；HGC本地p1/p4/p6；FW本地p2~3；FM13RD1616E V1.0 p7说明45 VDD_TCXO3.3V、46使能、47TCXO供电开关输出；HTN本地p2~4。
+https://www.sg-micro.com/product/SGM2036
+https://www.analog.com/media/en/technical-documentation/data-sheets/ADG918_919.pdf
+
+六、新增IC逐脚源图与PCB连接证据
+FMRD1616E.SchDoc U7.1(NC)：源wire=无其他局部器件端，按引脚定义检查NC/端口；PCB网=NC；局部端比较=相符。
+FMRD1616E.SchDoc U7.2(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+FMRD1616E.SchDoc U7.3(OUTPUT)：源wire=C86.1,R23.1,C96.2,R24.1；PCB网=TCXO_IN；局部端比较=相符。
+FMRD1616E.SchDoc U7.4(VDD)：源wire=L35.2,C78.2,C79.2,C80.2,C81.2；PCB网=NetC78_2；局部端比较=相符。
+FMRD1616E.SchDoc U8.1(VDD)：源wire=C90.2,R28.2；PCB网=NetC90_2；局部端比较=相符。
+FMRD1616E.SchDoc U8.2(CTRL)：源wire=C93.2,R27.2；PCB网=NetC93_2；局部端比较=相符。
+FMRD1616E.SchDoc U8.3(3)：源wire=C94.2,C92.1；PCB网=NetC92_1；局部端比较=相符。
+FMRD1616E.SchDoc U8.4(4)：源wire=R29.2,C97.2,C95.2；PCB网=NetC95_2；局部端比较=相符。
+FMRD1616E.SchDoc U8.5(RF1)：源wire=C96.1；PCB网=NetC96_1；局部端比较=相符。
+FMRD1616E.SchDoc U8.6(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+FMRD1616E.SchDoc U8.7(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+FMRD1616E.SchDoc U8.8(RF2)：源wire=C91.2；PCB网=NetC91_2；局部端比较=相符。
+FMRD1616E.SchDoc U8.9(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+Power_Sch.SchDoc U30.1(IN)：源wire=L48.1,R62.2,C211.1,C210.1,U34.1,U34.3,C220.1,U29.1,C207.1,C212.1,U40.1,U40.3,C230.1,U26.1,U26.3,C198.1,U27.1,U27.3,C201.1；PCB网=DC_5V；局部端比较=相符。
+Power_Sch.SchDoc U30.2(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+Power_Sch.SchDoc U30.3(EN)：源wire=U36.3；PCB网=TX_EN；局部端比较=相符。
+Power_Sch.SchDoc U30.4(BP/FP)：源wire=无其他局部器件端，按引脚定义检查NC/端口；PCB网=NC；局部端比较=相符。
+Power_Sch.SchDoc U30.5(OUT)：源wire=C213.1；PCB网=NetC101_2；局部端比较=相符。
+Power_Sch.SchDoc U39.1(IN)：源wire=U33.1,U33.3,C218.1,U37.1,U37.3,C226.1,U36.1,C224.1,U38.1,U38.3,C228.1,U32.1,U32.3,C216.1,U35.1,U35.3,C222.1,L47.1,R57.2,C204.1,C203.1,U39.3,C231.1；PCB网=LDO_PWR；局部端比较=相符。
+Power_Sch.SchDoc U39.2(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+Power_Sch.SchDoc U39.3(EN)：源wire=U33.1,U33.3,C218.1,U37.1,U37.3,C226.1,U36.1,C224.1,U38.1,U38.3,C228.1,U32.1,U32.3,C216.1,U35.1,U35.3,C222.1,L47.1,R57.2,C204.1,C203.1,U39.1,C231.1；PCB网=LDO_PWR；局部端比较=相符。
+Power_Sch.SchDoc U39.4(BP/FP)：源wire=无其他局部器件端，按引脚定义检查NC/端口；PCB网=NC；局部端比较=相符。
+Power_Sch.SchDoc U39.5(OUT)：源wire=C232.1；PCB网=VDD_DPDT；局部端比较=相符。
+Power_Sch.SchDoc U40.1(IN)：源wire=L48.1,R62.2,C211.1,C210.1,U34.1,U34.3,C220.1,U29.1,C207.1,U30.1,C212.1,U40.3,C230.1,U26.1,U26.3,C198.1,U27.1,U27.3,C201.1；PCB网=DC_5V；局部端比较=相符。
+Power_Sch.SchDoc U40.2(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+Power_Sch.SchDoc U40.3(EN)：源wire=L48.1,R62.2,C211.1,C210.1,U34.1,U34.3,C220.1,U29.1,C207.1,U30.1,C212.1,U40.1,C230.1,U26.1,U26.3,C198.1,U27.1,U27.3,C201.1；PCB网=DC_5V；局部端比较=相符。
+Power_Sch.SchDoc U40.4(BP/FP)：源wire=无其他局部器件端，按引脚定义检查NC/端口；PCB网=NC；局部端比较=相符。
+Power_Sch.SchDoc U40.5(OUT)：源wire=C233.1；PCB网=AVCC_3.3V；局部端比较=相符。
+Power_Sch.SchDoc U26.1(IN)：源wire=L48.1,R62.2,C211.1,C210.1,U34.1,U34.3,C220.1,U29.1,C207.1,U30.1,C212.1,U40.1,U40.3,C230.1,U26.3,C198.1,U27.1,U27.3,C201.1；PCB网=DC_5V；局部端比较=相符。
+Power_Sch.SchDoc U26.2(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+Power_Sch.SchDoc U26.3(EN)：源wire=L48.1,R62.2,C211.1,C210.1,U34.1,U34.3,C220.1,U29.1,C207.1,U30.1,C212.1,U40.1,U40.3,C230.1,U26.1,C198.1,U27.1,U27.3,C201.1；PCB网=DC_5V；局部端比较=相符。
+Power_Sch.SchDoc U26.4(BP/FP)：源wire=无其他局部器件端，按引脚定义检查NC/端口；PCB网=NC；局部端比较=相符。
+Power_Sch.SchDoc U26.5(OUT)：源wire=J1.A4B9,J1.B4A9,R59.2,R58.2,C199.1；PCB网=USB1_5V；局部端比较=相符。
+Power_Sch.SchDoc U27.1(IN)：源wire=L48.1,R62.2,C211.1,C210.1,U34.1,U34.3,C220.1,U29.1,C207.1,U30.1,C212.1,U40.1,U40.3,C230.1,U26.1,U26.3,C198.1,U27.3,C201.1；PCB网=DC_5V；局部端比较=相符。
+Power_Sch.SchDoc U27.2(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+Power_Sch.SchDoc U27.3(EN)：源wire=L48.1,R62.2,C211.1,C210.1,U34.1,U34.3,C220.1,U29.1,C207.1,U30.1,C212.1,U40.1,U40.3,C230.1,U26.1,U26.3,C198.1,U27.1,C201.1；PCB网=DC_5V；局部端比较=相符。
+Power_Sch.SchDoc U27.4(BP/FP)：源wire=无其他局部器件端，按引脚定义检查NC/端口；PCB网=NC；局部端比较=相符。
+Power_Sch.SchDoc U27.5(OUT)：源wire=J2.A4B9,J2.B4A9,R63.2,R61.2,C202.1；PCB网=USB2_5V；局部端比较=相符。
+RF_circuit.SchDoc u9.1(V_Bias)：源wire=L37.2,C105.2,C102.2,C100.2,R35.2；PCB网=NetC100_2；局部端比较=相符。
+RF_circuit.SchDoc u9.2(RF_IN)：源wire=L37.1,C117.1；PCB网=NetC117_1；局部端比较=相符。
+RF_circuit.SchDoc u9.3(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+RF_circuit.SchDoc u9.4(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+RF_circuit.SchDoc u9.5(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+RF_circuit.SchDoc u9.6(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+RF_circuit.SchDoc u9.7(RF_OUT)：源wire=L38.1,C118.2；PCB网=NetC118_2；局部端比较=相符。
+RF_circuit.SchDoc u9.8(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+RF_circuit.SchDoc u9.0(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+RF_circuit.SchDoc U12.1(RF2)：源wire=无其他局部器件端，按引脚定义检查NC/端口；PCB网=NetC133_2；局部端比较=相符。
+RF_circuit.SchDoc U12.2(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+RF_circuit.SchDoc U12.3(RF1)：源wire=U11.1；PCB网=NetU11_1；局部端比较=相符。
+RF_circuit.SchDoc U12.4(VDD)：源wire=C98.2,U11.4,C130.2,C108.2,U13.5,C134.2；PCB网=VDD_DPDT；局部端比较=相符。
+RF_circuit.SchDoc U12.5(ANT)：源wire=C117.2；PCB网=NetC117_2；局部端比较=相符。
+RF_circuit.SchDoc U12.6(V1)：源wire=C129.2,U13.4；PCB网=V1_DPDT；局部端比较=相符。
+RF_circuit.SchDoc U11.1(RF2)：源wire=U12.3；PCB网=NetU11_1；局部端比较=相符。
+RF_circuit.SchDoc U11.2(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+RF_circuit.SchDoc U11.3(RF1)：源wire=无其他局部器件端，按引脚定义检查NC/端口；PCB网=NetC132_2；局部端比较=相符。
+RF_circuit.SchDoc U11.4(VDD)：源wire=C98.2,U12.4,C130.2,C108.2,U13.5,C134.2；PCB网=VDD_DPDT；局部端比较=相符。
+RF_circuit.SchDoc U11.5(ANT)：源wire=C116.1；PCB网=NetC116_1；局部端比较=相符。
+RF_circuit.SchDoc U11.6(V1)：源wire=R34.2,R32.2,C106.2,U13.2；PCB网=V_DPDT；局部端比较=相符。
+RF_circuit.SchDoc U13.1(N.C.)：源wire=无其他局部器件端，按引脚定义检查NC/端口；PCB网=NC；局部端比较=相符。
+RF_circuit.SchDoc U13.2(A)：源wire=R34.2,R32.2,U11.6,C106.2；PCB网=V_DPDT；局部端比较=相符。
+RF_circuit.SchDoc U13.3(GND)：源wire=本页地节点；PCB网=GND；局部端比较=相符。
+RF_circuit.SchDoc U13.4(Y)：源wire=U12.6,C129.2；PCB网=V1_DPDT；局部端比较=相符。
+RF_circuit.SchDoc U13.5(VCC)：源wire=C98.2,U12.4,U11.4,C130.2,C108.2,C134.2；PCB网=VDD_DPDT；局部端比较=相符。
+
+七、精确SY8121BABC额定增补
+厂家原版AN_SY8121B Rev0.9A p2订购/丝印表明确SY8121BABC，脚1BS、2GND、3FB、4EN、5IN、6LX；原理图与PCB的U28/U31脚号及引导电容/电感连接符合该定义。p4工作输入4.35~18V，Vref=0.588~0.612V。
+精确原版：https://atta.szlcsc.com/upload/public/pdf/source/20220628/778B77D6DFC0D9CB89BA787A0CD3FE92.pdf
+只计参考±2%：110k/22k的LDO_PWR为3.528~3.672V；168k/22k的DC_5V为5.0782~5.2855V。两者上限均小于SGM2036的5.5V工作输入上限。下限DC_5V仅比5V高78mV，说明5V后级满范围稳压不能由名义压差证明。反馈电阻精度原图没有足够证据，本区间不包含电阻误差/负载动态；不能写为实际电源的绝对最坏范围。EN4与IN5同ADP_IN，使用范围需按ADP_IN实际电压核，不把逻辑阈值1.xV误当EN绝对最大。
