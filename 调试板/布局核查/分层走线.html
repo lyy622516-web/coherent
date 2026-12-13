@@ -1,0 +1,25 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>调试板 · 分层走线</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 "Microsoft Yahei",sans-serif;background:#e5edef;color:#102d3f}header,nav{display:flex;gap:8px;align-items:center;flex-wrap:wrap}header{justify-content:space-between;background:white;padding:10px 18px;border-bottom:1px solid #cad8da}b{font-size:18px}button{font:inherit;cursor:pointer;background:#f2f6f7;border:1px solid #d5e1e3;border-radius:6px;color:#16344a;padding:6px 13px}button[aria-pressed=true]{background:#006b69;color:white}button:hover{border-color:#006b69}main{height:calc(100dvh - 100px);overflow:auto}img{display:block;margin:auto;cursor:zoom-in;user-select:none}footer{background:white;text-align:center;color:#395668;font-size:13px;padding:7px}output{min-width:52px;text-align:center}
+</style>
+<header><b>调试板 · 分层走线</b><nav id="layers"><button aria-pressed="true">双层合并</button><button>顶层</button><button>底层含铺铜</button></nav>
+<nav><button id="less" aria-label="缩小">−</button><output id="scale">100%</output><button id="more" aria-label="放大">＋</button><button id="reset">适应窗口</button></nav></header>
+<main><img draggable="false" src="调试板布局.png" alt="调试板布局"></main>
+<footer>点选板上位置放大，按 1、2、3 原位切换图层。底层按元件面透视。红色为两口受控 5 V，粉色为使能和过流反馈，绿色为 GND。</footer>
+<script>
+const el=s=>document.querySelector(s), img=el('img'), view=el('main'), buttons=[...document.querySelectorAll('#layers button')],src=['调试板布局.png','顶层走线.png','底层走线.png'];
+let zoom=1;
+function layer(i){img.src=src[i];img.alt=buttons[i].textContent;buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j==i?'true':'false'))}
+buttons.forEach((b,i)=>b.onclick=()=>layer(i));
+function show(v,px,py){
+ const rr=img.getBoundingClientRect(),vr=view.getBoundingClientRect(),x=px??(vr.x+vr.width/2),y=py??(vr.y+vr.height/2),rx=(x-rr.left)/(rr.width||1),ry=(y-rr.top)/(rr.height||1);
+ zoom=Math.max(1,Math.min(6,v));const w=Math.floor(Math.min(view.clientWidth,view.clientHeight*2184/2338)*zoom);
+ img.style.width=w+'px';img.style.height=Math.floor(w*2338/2184)+'px';el('output').value=Math.round(zoom*100)+'%';
+ view.scrollTo(rx*w-vr.width/2,ry*w*2338/2184-vr.height/2);
+}
+function fit(){view.style.height=Math.max(190,innerHeight-el('header').offsetHeight-el('footer').offsetHeight)+'px';show(1);view.scrollTo(0,0)}
+el('#more').onclick=()=>show(zoom*1.5);el('#less').onclick=()=>show(zoom/1.5);el('#reset').onclick=fit;
+img.onclick=e=>show(zoom>=5?1:zoom*2,e.clientX,e.clientY);
+window.onresize=fit;window.onkeydown=e=>{if(['1','2','3'].includes(e.key))layer(+e.key-1);if(e.key==='Escape')fit()};fit();
+</script></html>

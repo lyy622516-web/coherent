@@ -3,3 +3,4 @@
 /pcb/** -text
 /sch/** -text
 /panel/** -text
+/布局核查/调试板原理图.pdf -filter -diff -merge -text
