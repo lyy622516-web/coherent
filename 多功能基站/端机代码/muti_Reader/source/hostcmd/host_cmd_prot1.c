@@ -240,7 +240,7 @@ void AppCmd1_Data_Init(void)
 *********************************************************************************************************/
 int16_t AppCmd1_DataCheck(uint8_t *idata, uint16_t datalen)
 {
-    uint16_t explen;
+    uint32_t explen;
 
     uint8_t etx;
 
@@ -251,6 +251,9 @@ int16_t AppCmd1_DataCheck(uint8_t *idata, uint16_t datalen)
         return RX_DATA_INCOMPLETE;
 
     explen = idata[3] + ((uint16_t)idata[4]<<8) + 7;		//期望的数据长度
+
+    if (explen < 11U || explen > sizeof(HostCmdData.recv_buf))
+        return RX_DATA_ERROR;
 
     if(datalen >= explen)
     {
@@ -266,10 +269,6 @@ int16_t AppCmd1_DataCheck(uint8_t *idata, uint16_t datalen)
             return HostCmdData.recv_length;
         }
 
-        return RX_DATA_ERROR;
-    }
-    else if(explen > BUF_LENTH)
-    {
         return RX_DATA_ERROR;
     }
 
@@ -289,6 +288,9 @@ uint8_t AppCmd1_Recv_DePacket(uint8_t *data, uint16_t len)
 {
 //STX	SEQn VER LEN(2)	CLA	INS	PID	P0	DATA	BCC	ETX
 //LEN = CLA~DATA
+    if (len < 11U || (uint32_t)data[3] + ((uint32_t)data[4] << 8) + 7U != len)
+        return FM_LEN_ERR;
+
     AppCmd_Packet.seq = data[1];
     AppCmd_Packet.ver = data[2];
     AppCmd_Packet.clen = (data[4]<<8)|data[3];
@@ -302,9 +304,6 @@ uint8_t AppCmd1_Recv_DePacket(uint8_t *data, uint16_t len)
 
 //    if(AppCmd_Packet.ver != FM_CMD_VER)
 //        return FM_CMD_ERR;
-
-    if(AppCmd_Packet.clen < 4)
-        return FM_LEN_ERR;
 
     if(AppCmd_Packet.bcc != CalcBCC(&data[1],(len-3)))
         return FM_BCC_ERR;
@@ -523,10 +522,34 @@ void AppCmd1_Proc(uint8_t *data, uint16_t len)
     uint32_t taddr = 0;
     uint32_t tdata = 0;
 
+    /* 统计读取与盘点共用收包结构，回包后恢复正在执行的盘点帧头。 */
+    const CmdPacket_Def saved_packet = AppCmd_Packet;
+    /* 开始帧先于调度器的模式判断，保护这一小段时间内的盘点帧头。 */
+    const int starting = hostcmd_tagflag_query && hostcmd_macops->csm.state == MACSTATE_EXEC &&
+                         protsched_state.state == PROTSCHED_STATE_IDLE;
+    const int running = starting || (protsched_state.freq_flag & PROTSCHED_FREQFLAG_AUTO_INVENTORY);
     status_h = AppCmd1_Recv_DePacket(data,len);
 
     if(status_h)
         goto CMD_END;
+
+    if (running)
+    {
+        if (AppCmd_Packet.cla == CLA_RF900M && AppCmd_Packet.ins == INS_TAG_QUERY &&
+            (AppCmd_Packet.p == 1 || AppCmd_Packet.p == 2))
+        {
+            handle_tag_end(AppCmd_Packet.p);
+            AppCmd_Packet = saved_packet;
+            return;
+        }
+        /* 运行中只允许读 Host 寄存器和停止，防止重入或中途改写射频配置。 */
+        if (AppCmd_Packet.cla != CLA_RF900M || AppCmd_Packet.ins != INS_REG_READ ||
+            AppCmd_Packet.p != 1 || AppCmd_Packet.dlen != 4)
+        {
+            status_h = FM_P_ERR;
+            goto CMD_END;
+        }
+    }
 
     switch(AppCmd_Packet.cla)
     {
@@ -833,6 +856,8 @@ void AppCmd1_Proc(uint8_t *data, uint16_t len)
 
 CMD_END:
     AppCmd1_Resp_InPacket(status_h,resp_d,resp_l);
+    if (running)
+        AppCmd_Packet = saved_packet;
 }
 
 /*********************************************************************************************************
@@ -1192,7 +1217,11 @@ uint8_t handle_reg_read(uint8_t p, uint32_t addr, uint32_t *data)
     }
     else if(p == 0x01)	//host local
     {
-        retval = hostcmd_macops->hostif.loc_rd_reg((uint16_t)addr, &reg_val);
+        /* 只读扩展，签名 CI。停止后仍可查，避免在盘点数据流中穿插查询。 */
+        if (addr == RESERVED_0x0119)
+            reg_val = 0x43490000U | protsched_state.inventory_status;
+        else
+            retval = hostcmd_macops->hostif.loc_rd_reg((uint16_t)addr, &reg_val);
     }
     else if(p == 0x02)	//oem
     {
@@ -1236,6 +1265,8 @@ uint8_t handle_reg_write(uint8_t p, uint32_t addr, uint32_t data)
     }
     else if(p == 0x01)	//host local
     {
+        if (addr == RESERVED_0x0119)
+            return FM_REG_ERR;
         retval = hostcmd_macops->hostif.loc_wr_reg((uint16_t)addr, data);
 
         if(addr == HST_CMD)	//如果是hstcmd寄存器，需要开启执行
@@ -1738,13 +1769,29 @@ uint8_t handle_get_profiledesc(uint8_t profilenum, uint8_t *descrpt_data, uint16
 *********************************************************************************************************/
 uint8_t handle_set_hopfreq(uint8_t *freq_param, uint16_t param_len)
 {
-    uint8_t region = freq_param[0];
-    uint8_t mode = freq_param[1];
-    uint16_t list_len = param_len-2;
+    uint8_t region, mode;
+    uint16_t list_len;
     uint32_t cfg,freq;
 
-    if( param_len<2 || param_len>52)
+    if (param_len < 2 || param_len > 52)
         return ERR_FM_CMD_ERR;
+    region = freq_param[0];
+    mode = freq_param[1];
+    list_len = param_len - 2;
+    if (region >= NUM_VALID_REGIONS)
+        return ERR_FM_CMD_ERR;
+    if (mode == 0)
+    {
+        /* 在改写频表前检查整个列表，避免无效信道被当作单频使用。 */
+        if (region >= sizeof(FreqCfg_List) / sizeof(FreqCfg_List[0]))
+            return ERR_FM_CMD_ERR;
+        for (uint16_t i = 0; i < list_len; ++i)
+        {
+            uint8_t index = freq_param[2+i];
+            if (index > 50 || (index && !FreqCfg_List[region][index-1]))
+                return ERR_FM_CMD_ERR;
+        }
+    }
 
     hostcmd_macops->oemcfg.local_write(OEMCFGADDR_REGULATORY_REGION, region);	//频率区域
 
@@ -1752,8 +1799,8 @@ uint8_t handle_set_hopfreq(uint8_t *freq_param, uint16_t param_len)
     {
         for(uint8_t i=0; i<50; i++)
         {
-            uint32_t index = freq_param[2+i];
-            if( index==0 || i>=list_len)
+            uint32_t index = i < list_len ? freq_param[2+i] : 0;
+            if (index == 0)
             {
                 cfg = 0x1;
                 freq = 0;
@@ -1791,22 +1838,21 @@ uint8_t handle_set_hopfreq(uint8_t *freq_param, uint16_t param_len)
 *********************************************************************************************************/
 uint8_t handle_set_fixfreq(uint8_t *freq_param, uint16_t param_len)
 {
-    uint8_t region = freq_param[0];
-    uint8_t mode = freq_param[1];
-    uint32_t freq = le32p_to_cpu(&freq_param[2]);
-
-    if(param_len < 2)
+    if (param_len < 2)
         return ERR_FM_CMD_ERR;
 
-    if(mode==0 && param_len <6)
-        return ERR_FM_CMD_ERR;
-
-    if(mode == 0)	//设置固定频率
+    if (freq_param[1] == 0)	//设置固定频率
     {
-        hostcmd_macops->hostif.loc_wr_reg( HST_SET_FREQUENCY_CFG, 0x00000101 );
-        hostcmd_macops->hostif.loc_wr_reg( HST_SET_FREQUENCY_KHZ, (region<<20 | freq) );
-
-        hostcmd_macops->hostif.loc_wr_reg( HST_CMD, CMD_SET_FREQUENCY);
+        uint32_t freq;
+        if (param_len < 6 || freq_param[0] > 3)
+            return ERR_FM_CMD_ERR;
+        freq = le32p_to_cpu(&freq_param[2]);
+        if (!freq || freq > 0xFFFFFU)
+            return ERR_FM_CMD_ERR;
+        if (hostcmd_macops->hostif.loc_wr_reg(HST_SET_FREQUENCY_CFG, 0x00000101) ||
+            hostcmd_macops->hostif.loc_wr_reg(HST_SET_FREQUENCY_KHZ, ((uint32_t)freq_param[0] << 20) | freq) ||
+            hostcmd_macops->hostif.loc_wr_reg(HST_CMD, CMD_SET_FREQUENCY))
+            return FM_REG_ERR;
         hostcmd_macops->csm.state = MACSTATE_EXEC;
         hostcmd_hstcmd_exec = 1;
     }
@@ -2023,6 +2069,8 @@ uint8_t handle_tag_query(uint8_t inv_tid)
 
     cmd_query_sn = AppCmd_Packet.seq;	//记录盘点帧序号
 
+    /* 若调度器启动失败，不得把上一次成功的结果报告给上位机。 */
+    protsched_state.inventory_status = INV_STATUS_FAULT;
     hostcmd_tagflag_query = 1;
 
     return FM_OK;

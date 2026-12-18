@@ -25,7 +25,7 @@
 #define MAC_VERSION_MAJOR_NUMBER         0
 #define MAC_VERSION_MINOR_NUMBER         2
 #define MAC_VERSION_MAINTENANCE_NUMBER   8
-#define MAC_VERSION_RELEASE_NUMBER       26
+#define MAC_VERSION_RELEASE_NUMBER       27
 
 /* MAC Firmware Version formatted as defined for MAC register MAC_VER */
 #define MAC_VERSION   ((MAC_VERSION_MAJOR_NUMBER       << 24)  | \

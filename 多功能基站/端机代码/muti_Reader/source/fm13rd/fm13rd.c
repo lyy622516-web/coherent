@@ -115,6 +115,16 @@ static int FM13RDif_bus_dis(void)
     return 0;
 }
 
+/* 长时间开场时，即使上层忽略返回值也能在下一次调度时停止。 */
+static int inventory_qspi_fault(void)
+{
+    if (!(protsched_state.freq_flag & PROTSCHED_FREQFLAG_AUTO_INVENTORY))
+        return 0;
+    if (!protsched_state.inventory_fault)
+        protsched_state.inventory_fault = RFTC_ERR_XVCR_HEALTH_CHECK_FAIL;
+    return -1;
+}
+
 int FM13RDif_wr_reg(unsigned short addr, unsigned short data)
 {
     int outtime = 10000;
@@ -138,6 +148,8 @@ int FM13RDif_wr_reg(unsigned short addr, unsigned short data)
             __NOP();
             __NOP();
         }
+        if (outtime < 0 && inventory_qspi_fault())
+            return -1;
     }
     else
     {
@@ -192,6 +204,11 @@ int FM13RDif_rd_reg(unsigned short addr, unsigned short *data)
             __NOP();
             __NOP();
             __NOP();
+        }
+        if (outtime < 0 && inventory_qspi_fault())
+        {
+            *data = 0;  // 部分接收流程只检查返回的数据
+            return -1;
         }
         *data = (QSPI->RXFIFOD) << 8;
         *data |= QSPI->RXFIFOD;
@@ -306,6 +323,8 @@ int FM13RDif_wr_regs(unsigned short addr, unsigned short *data, int len)
                 do {
                     fifoUsedCount = (QSPI->TXFIFOS >> 4) & 0x3F;
                 } while((fifoUsedCount >= 24) && (outtime--));
+                if (outtime < 0 && inventory_qspi_fault())
+                    return -1;
                 fifoAvailCount = 32 - fifoUsedCount;
             }
 
@@ -325,6 +344,8 @@ int FM13RDif_wr_regs(unsigned short addr, unsigned short *data, int len)
             __NOP();
             __NOP();
         }
+        if (outtime < 0 && inventory_qspi_fault())
+            return -1;
     }
     else
     {
@@ -429,6 +450,8 @@ int FM13RDif_rd_regs(unsigned short addr, unsigned short *data, int len)
                 if((receivedBytes % 2) == 0) data++;
             }
         }
+        if (outtime < 0 && inventory_qspi_fault())
+            return -1;
     }
     else
     {

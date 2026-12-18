@@ -1208,6 +1208,11 @@ int rftc_cw_on(struct macops* themacops, unsigned int flags)
 
     if(regtemp&0x8000)
     {
+        if (protsched_state.freq_flag & PROTSCHED_FREQFLAG_AUTO_INVENTORY)
+        {
+            protsched_state.inventory_fault = RFTC_ERR_XCVRTEMPTOOHOT;
+            return -1;
+        }
 #if RFTC_DBGCWON
         themacops->dbg.pr_ser("rftc_cw_on(): temp > 70 !!!!!!! regtemp= %x \r\n", regtemp);
 #endif /* if RFTC_DBGCWON */
@@ -1363,7 +1368,10 @@ int rftc_cw_off(struct macops* themacops)
     unsigned int selectTime;
     uint32_t profile_protocol;
 
-    if(protsched_state.state == PROTSCHED_STATE_EXIT)
+    /* 异常退出时不再发 Select，优先关闭射频。 */
+    if(protsched_state.state == PROTSCHED_STATE_EXIT &&
+       !((protsched_state.freq_flag & PROTSCHED_FREQFLAG_AUTO_INVENTORY) &&
+         protsched_state.inventory_fault))
     {
         themacops->hostif.loc_rd_reg(MAC_RFTC_PROF_PROTOCOL, &profile_protocol);
         if(profile_protocol == PROFILE_PROT_6C)
@@ -1378,10 +1386,10 @@ int rftc_cw_off(struct macops* themacops)
     themacops->dbg.pr_ser("rftc_cw_off:\r\n");
 #endif /* if RFTC_DBGCWON */
     retval = themacops->FM13RDif.wr_reg(FM13RD_REG_TEMP_ALARM, 0x80C3);//en temp 70
-    if(retval != 0) return retval;
+    if (retval != 0) goto disable_rf;
 
     retval = themacops->FM13RDif.rd_reg(FM13RD_REG_TEMP_ALARM, &regtemp);//en temp 70
-    if(retval != 0) return retval;
+    if (retval != 0) goto disable_rf;
     if(regtemp&0x8000)
     {
 #if RFTC_DBGCWON
@@ -1391,7 +1399,7 @@ int rftc_cw_off(struct macops* themacops)
     }
 
     retval = themacops->FM13RDif.rd_reg(FM13RD_REG_TX_CFG, &regTxcfg);
-    if(retval != 0) return retval;
+    if (retval != 0) goto disable_rf;
 
     /* disalbe tx rx */
     themacops->FM13RDif.wr_reg(FM13RD_REG_DF_CTL, 0x0);
@@ -1404,8 +1412,10 @@ int rftc_cw_off(struct macops* themacops)
     regTxcfg &= 0x478;
     themacops->FM13RDif.wr_reg(FM13RD_REG_TX_CFG, regTxcfg);
 
-    themacops->FM13RDif.wr_reg(FM13RD_REG_TX_EN, 0);//0x0FD8
-    themacops->FM13RDif.wr_reg(FM13RD_REG_RX_EN, 0);//0x0737
+disable_rf:
+    /* 读温度或斜坡寄存器失败也要尝试关 TX、PA 和 PLL。 */
+    retval |= themacops->FM13RDif.wr_reg(FM13RD_REG_TX_EN, 0);
+    retval |= themacops->FM13RDif.wr_reg(FM13RD_REG_RX_EN, 0);
 
     themacops->cpu.delay_us(50);
 
@@ -1422,10 +1432,9 @@ int rftc_cw_off(struct macops* themacops)
     }
 
     /* pll disable */
-    if((retval = themacops->FM13RDif.wr_reg(FM13RD_REG_PLL_EN, 0x0)) != 0) {
-        return retval;
-    }
-    themacops->rftc.api.carrierWaveIsOn = 0;
+    retval |= themacops->FM13RDif.wr_reg(FM13RD_REG_PLL_EN, 0x0);
+    if (retval == 0)
+        themacops->rftc.api.carrierWaveIsOn = 0;
     return retval;
 }
 

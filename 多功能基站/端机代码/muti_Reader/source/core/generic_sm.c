@@ -52,6 +52,112 @@ int generic_sm_init(struct protsched_state_data* schedstate, struct macops* them
     return retval;
 }
 
+/* 0x5B 显式定频优先。未指定时，0x5A 频表中仅启用一个有效信道也能保持载波。
+ * 频表使用自己的 PLL 分频值，不要求测试频率的 DAC 寄存器有效。 */
+static int inventory_fixed_frequency(void)
+{
+    unsigned int div, dac, saved, cfg;
+    int fixed = 0;
+
+    if (generic_macops->hostif.loc_rd_reg(HST_TEST_FREQUENCY_PLLDIVMULT, &div) ||
+        generic_macops->hostif.loc_rd_reg(HST_TEST_FREQUENCY_PLLDACCTL, &dac))
+        return -1;
+    if (div != 0)
+        return div != PLLDIVMULT_INVALID && dac != 0 && dac != PLLDIVMULT_INVALID &&
+               HST_RFTC_FRQCH_DESC_PLLDIVMULT_GET_DIVRAT(div) &&
+               HST_RFTC_FRQCH_DESC_PLLDIVMULT_GET_MULTRAT(div);
+
+    if (generic_macops->hostif.loc_rd_reg(HST_RFTC_FRQCH_SEL, &saved))
+        return -1;
+    for (unsigned int i = FIRST_CHAN; i <= LAST_CHAN; ++i)
+    {
+        if (generic_macops->hostif.loc_wr_reg(HST_RFTC_FRQCH_SEL, i) ||
+            generic_macops->hostif.loc_rd_reg(HST_RFTC_FRQCH_CFG, &cfg))
+        {
+            fixed = -1;
+            break;
+        }
+        if (!HST_RFTC_FRQCH_CFG_IS_ENABLED(cfg))
+            continue;
+        if (fixed)
+        {
+            fixed = 0;
+            break;
+        }
+        if (generic_macops->hostif.loc_rd_reg(HST_RFTC_FRQCH_DESC_PLLDIVMULT, &div))
+        {
+            fixed = -1;
+            break;
+        }
+        if (div == PLLDIVMULT_INVALID || !HST_RFTC_FRQCH_DESC_PLLDIVMULT_GET_DIVRAT(div) ||
+            !HST_RFTC_FRQCH_DESC_PLLDIVMULT_GET_MULTRAT(div))
+            break;
+        fixed = 1;
+    }
+    if (generic_macops->hostif.loc_wr_reg(HST_RFTC_FRQCH_SEL, saved))
+        return -1;
+    return fixed;
+}
+
+/* 只判断原上位机的普通盘点。逐项记录，方便停机后查明哪项配置未下发。 */
+static int auto_inventory_eligible(void)
+{
+    unsigned int saved, cfg, status = 0;
+    unsigned int enabled = 0;
+    int fixed, failed = 0;
+
+    if (!hostcmd_tagflag_query || HST_INV_CFG_GET_REP(generic_schedstate->prot_inv_cfg) != 0)
+        return 0;
+
+    switch (generic_schedstate->curr_cmd)
+    {
+    case CMD_18K6CINV:
+#ifdef SUPPORT_29K
+    case CMD_29KINV:
+#endif
+#ifdef SUPPORT_6B
+    case CMD_6BINV:
+#endif
+        break;
+    default:
+        return 0;
+    }
+
+    if (generic_schedstate->max_antcycs == HST_ANT_CYCLES_CYCLES_INFINITE)
+        status |= INV_STATUS_INFINITE;
+    fixed = inventory_fixed_frequency();
+    if (fixed < 0)
+        return -1;
+    if (fixed)
+        status |= INV_STATUS_FIXED;
+
+    if (generic_macops->hostif.loc_rd_reg(HST_ANT_DESC_SEL, &saved))
+        return -1;
+    for (unsigned int i = FIRST_ANT_DESC; i <= LAST_ANT_DESC; ++i)
+    {
+        if (generic_macops->hostif.loc_wr_reg(HST_ANT_DESC_SEL, i) ||
+            generic_macops->hostif.loc_rd_reg(HST_ANT_DESC_CFG, &cfg))
+        {
+            failed = 1;
+            break;
+        }
+        if (HST_ANT_DESC_CFG_IS_ENABLED(cfg) && ++enabled > 1)
+            break;
+    }
+    if (generic_macops->hostif.loc_wr_reg(HST_ANT_DESC_SEL, saved) || failed)
+        return -1;
+    if (enabled == 1)
+        status |= INV_STATUS_SINGLE_ANT;
+
+    generic_schedstate->inventory_status = status;
+    if (status != INV_STATUS_REQUIRED)
+    {
+        generic_schedstate->inventory_status |= INV_STATUS_NORMAL;
+        return 0;
+    }
+    return 1;
+}
+
 /*
   generic_idle_state
 
@@ -321,8 +427,18 @@ int generic_idle_state(void)
         goto done_exit;
     }
 
-    /* Configure for continuous TX if enabled */
-    if(HST_TEST_INVENTORY_CFG_IS_CONTINUOUSTX(tmpregval))
+    /* 保留原有 0x0110 手动测试开关。自动模式只在本次调度生效。 */
+    tmpret = auto_inventory_eligible();
+    if (tmpret < 0)
+        return -1;
+    if (tmpret)
+    {
+        generic_schedstate->inventory_fault = MACERR_SUCCESS;
+        generic_schedstate->freq_flag |= PROTSCHED_FREQFLAG_AUTO_INVENTORY;
+        generic_schedstate->last_prot_stat = 0;
+        generic_schedstate->curr_inv_cnt = 0;
+    }
+    if (tmpret || HST_TEST_INVENTORY_CFG_IS_CONTINUOUSTX(tmpregval))
     {
         generic_schedstate->freq_flag |= PROTSCHED_FREQFLAG_CONTINUOUSTX;
     }
@@ -364,10 +480,7 @@ int generic_exit_state(void)
     generic_macops->dbg.pr_ser("+%s\r\n", __FUNCTION__);
 #endif // PROTSCHED_FUNCS    
     /* we always make sure CW is off here*/
-    if(led_on_flag)
-    {
-    }
-    else
+    if (!led_on_flag || (generic_schedstate->freq_flag & PROTSCHED_FREQFLAG_AUTO_INVENTORY))
     {
         tmpret = generic_macops->rftc.api.CarrierWave_Off(generic_macops);
     }
@@ -698,6 +811,9 @@ int generic_cmd_state(int init_flag)
 
             /* CW is on - update flag */
             generic_schedstate->cw_flag |= PROTSCHED_CWFLAG_CWON;
+            if ((generic_schedstate->freq_flag & PROTSCHED_FREQFLAG_AUTO_INVENTORY) &&
+                generic_macops->rftc.api.carrierWaveIsOn)
+                generic_schedstate->inventory_status |= INV_STATUS_FIELD_ON;
 
 #ifdef PROTSCHED_EN_PSINST_CWON
             generic_macops->dbg.pr_ser("GENERIC SM: cwon ms = %d\r\n",

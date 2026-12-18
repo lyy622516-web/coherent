@@ -118,6 +118,19 @@ enum PROTSCHED_STATE_VALS
 #define PROTSCHED_FREQFLAG_START          0x00000001
 #define PROTSCHED_FREQFLAG_UPDTIMER       0x00000002
 #define PROTSCHED_FREQFLAG_CONTINUOUSTX   0x00000004
+#define PROTSCHED_FREQFLAG_AUTO_INVENTORY 0x00000008  /* Scoped to this inventory command. */
+
+/* Bound a stalled transport without requiring PC-side heartbeat frames. */
+#define INVENTORY_TX_WAIT_MS 250U
+
+/* 盘点停止后仍可读取最近一次普通盘点的判定及开场结果。 */
+#define INV_STATUS_INFINITE    0x01U
+#define INV_STATUS_FIXED       0x02U
+#define INV_STATUS_SINGLE_ANT  0x04U
+#define INV_STATUS_FIELD_ON    0x08U
+#define INV_STATUS_FAULT       0x10U
+#define INV_STATUS_NORMAL      0x20U
+#define INV_STATUS_REQUIRED    (INV_STATUS_INFINITE | INV_STATUS_FIXED | INV_STATUS_SINGLE_ANT)
 
 /* misc protocol scheduler mode flags */
 #define PROTSCHED_MODEFLAG_NONE         0x00000000
@@ -225,6 +238,8 @@ struct protsched_state_data
     /* flags that impact freq configuration and control
        see - PROTSCHED_FREQFLAG_xxx defines*/
     unsigned int freq_flag;
+    unsigned int inventory_fault;  /* Latched until the held inventory finishes. */
+    unsigned int inventory_status; /* INV_STATUS_* */
 
     /* frequency configuration values
        - a frequency configuration will occur when current

@@ -220,8 +220,17 @@ int hostuart_rx(unsigned char* buff, unsigned int* bufflen)
 
 int hostuart_tx(unsigned char* buff, unsigned int* bufflen)
 {
+    const int held = (protsched_state.freq_flag & PROTSCHED_FREQFLAG_AUTO_INVENTORY) != 0;
+    const uint32_t start = held ? DELAY_GetRaw() : 0;
     while ((LL_DMA_GetMajorLoopCiter(UART_HOST_TX_DMA_CH)>0) || (LL_UART_GetLengthTxFifo(UART_HOST)>0))
-        ;	//µÈ´ý·¢ËÍFIFO¿Õ
+    {
+        if (held && (protsched_state.inventory_fault || DELAY_DiffmS(start) >= INVENTORY_TX_WAIT_MS))
+        {
+            if (!protsched_state.inventory_fault)
+                protsched_state.inventory_fault = HOSTIF_ERR_TXUNKNOWN;
+            return HOSTIF_IO_CONNERR;
+        }
+    }
 
     tx_data_lenth = *bufflen;
     memcpy(tx_data_buffer,buff,tx_data_lenth);

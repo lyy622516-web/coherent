@@ -155,6 +155,17 @@ void protsched_setNewState(unsigned int newstate)
     protsched_state.state = newstate;
 }
 
+/* 保持本次命令的累计计数，刷新时不清零，也不主动向上位机发包。 */
+static void publish_inventory_stats(void)
+{
+    protcmd_macops->hostif.loc_wr_reg(HST_INV_STATS_QUERY,    getInvAllStat(QUERYS));
+    protcmd_macops->hostif.loc_wr_reg(HST_INV_STATS_RN16RCV,  getInvAllStat(RN16RCV));
+    protcmd_macops->hostif.loc_wr_reg(HST_INV_STATS_RN16TO,   getInvAllStat(RN16TO));
+    protcmd_macops->hostif.loc_wr_reg(HST_INV_STATS_EPCTO,    getInvAllStat(EPCTO));
+    protcmd_macops->hostif.loc_wr_reg(HST_INV_STATS_TAGREADS, getInvAllStat(TAGREADS));
+    protcmd_macops->hostif.loc_wr_reg(HST_INV_STATS_EPCCRC,   getInvAllStat(EPCCRC));
+}
+
 /*
   protocol_scheduler
 
@@ -185,6 +196,7 @@ int protocol_scheduler(struct macops* themacops, int init_flag)
 
     static int protocol_scheduler_step = 0;
     static int proc_state_init_flag = 0;
+    static unsigned int stats_last_ms;
 #ifdef PROTSCHED_FUNCS
     protcmd_macops->dbg.pr_ser("+%s\r\n", __FUNCTION__);
 #endif //PROTSCHED_FUNCS
@@ -253,6 +265,30 @@ int protocol_scheduler(struct macops* themacops, int init_flag)
            PROTSCHED_STATE_IDLE to cause the protocol scheduler to
            exit processing! */
         tmpret = protsched_state.smops.proc_state(proc_state_init_flag);
+
+        /* 连续开场盘点在启动时、每秒及正常退出时刷新。出错由 done_exit 处理。 */
+        if (tmpret == 0 && (protsched_state.freq_flag & PROTSCHED_FREQFLAG_AUTO_INVENTORY))
+        {
+            unsigned int now_ms;
+            protcmd_macops->cpu.get_msctr(&now_ms);
+            if (proc_state_init_flag || protsched_state.state == PROTSCHED_STATE_IDLE ||
+                now_ms - stats_last_ms >= 1000U)
+            {
+                publish_inventory_stats();
+                stats_last_ms = now_ms;
+
+                /* 沿用开场配置，只读片内告警，不触发重调谐或重新开场。 */
+                if (protsched_state.state == PROTSCHED_STATE_CMD &&
+                    protcmd_macops->rftc.api.carrierWaveIsOn && !protsched_state.inventory_fault)
+                {
+                    unsigned short alarm = 0;
+                    if (protcmd_macops->FM13RDif.rd_reg(FM13RD_REG_TEMP_ALARM, &alarm))
+                        protsched_state.inventory_fault = RFTC_ERR_XVCR_HEALTH_CHECK_FAIL;
+                    else if (alarm & 0x8000U)
+                        protsched_state.inventory_fault = RFTC_ERR_XCVRTEMPTOOHOT;
+                }
+            }
+        }
         proc_state_init_flag = 0;
         if(tmpret != 0)
         {
@@ -285,13 +321,7 @@ done_exit:
         protcmd_macops->hostif.pre_cmdresp_tx_task = 0x00000000;
         /* we always set protocol scheduler state back to IDLE before exit*/
         protsched_setNewState(PROTSCHED_STATE_IDLE);
-        /* Write Statistics to MAC Registers */
-        protcmd_macops->hostif.loc_wr_reg(HST_INV_STATS_QUERY,    getInvAllStat(QUERYS));
-        protcmd_macops->hostif.loc_wr_reg(HST_INV_STATS_RN16RCV,  getInvAllStat(RN16RCV));
-        protcmd_macops->hostif.loc_wr_reg(HST_INV_STATS_RN16TO,   getInvAllStat(RN16TO));
-        protcmd_macops->hostif.loc_wr_reg(HST_INV_STATS_EPCTO,    getInvAllStat(EPCTO));
-        protcmd_macops->hostif.loc_wr_reg(HST_INV_STATS_TAGREADS, getInvAllStat(TAGREADS));
-        protcmd_macops->hostif.loc_wr_reg(HST_INV_STATS_EPCCRC,   getInvAllStat(EPCCRC));
+        publish_inventory_stats();
         protcmd_macops->hostif.loc_wr_reg(HST_INV_RSSI_FILTERING_COUNT, protcmd_macops->rssiFilterCount);
 #ifdef PROTSCHED_FUNCS
         protcmd_macops->dbg.pr_ser("-%s\r\n", __FUNCTION__);
@@ -330,6 +360,14 @@ static int generic_proc_state(int init_flag)
 #ifdef PROTSCHED_FUNCS
     protcmd_macops->dbg.pr_ser("+%s\r\n", __FUNCTION__);
 #endif // PROTSCHED_FUNCS
+
+    /* 由调度器统一关场，驱动层不递归发送报文或切换状态。 */
+    if ((protsched_state.freq_flag & PROTSCHED_FREQFLAG_AUTO_INVENTORY) &&
+        protsched_state.inventory_fault)
+    {
+        macerrno = protsched_state.inventory_fault;
+        protsched_setNewState(PROTSCHED_STATE_EXIT);
+    }
 
     /* first service the host if we need to */
     if(protsched_state.smops.is_svc_host())
@@ -432,6 +470,11 @@ done_exit:
 #ifdef PROTSCHED_EXIT_COND
         protcmd_macops->dbg.pr_ser("GENERIC SM: errors occurred forcing EXIT state\r\n");
 #endif //PROTSCHED_EXIT_COND
+        /* 主循环下一次执行前会清 macerrno，保留开场、锁相或对消失败原因。 */
+        if ((protsched_state.freq_flag & PROTSCHED_FREQFLAG_AUTO_INVENTORY) &&
+            !protsched_state.inventory_fault)
+            protsched_state.inventory_fault = macerrno ? macerrno : RFTC_ERR_XVCR_HEALTH_CHECK_FAIL;
+
         /* force exit state for given SM*/
         protsched_setNewState(PROTSCHED_STATE_EXIT);
         generic_exit_state();

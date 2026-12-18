@@ -164,7 +164,18 @@ static uint16_t VCP_DataTx (uint8_t* Buf, uint32_t Len)
 {
     uint32_t i;
 	
-	while(APP_Rx_ptr_in>0);
+    const int held = (protsched_state.freq_flag & PROTSCHED_FREQFLAG_AUTO_INVENTORY) != 0;
+    const uint32_t start = held ? DELAY_GetRaw() : 0;
+    /* 指针由 USB 中断清零，连续盘点不能无限等待主机取走数据。 */
+    while (*(volatile uint32_t *)&APP_Rx_ptr_in != 0)
+    {
+        if (held && (protsched_state.inventory_fault || DELAY_DiffmS(start) >= INVENTORY_TX_WAIT_MS))
+        {
+            if (!protsched_state.inventory_fault)
+                protsched_state.inventory_fault = HOSTIF_ERR_TXUNKNOWN;
+            return USBD_FAIL;
+        }
+    }
 
     for(i=0; i<Len; i++)
     {

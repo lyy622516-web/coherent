@@ -498,6 +498,9 @@ static int post_exec_proc(unsigned int cmd)
     cmdend.cmn.pkt_len = RFID_PACKET_LEN_COMMAND_END;
     cmdend.cmn.res0 = 0;
     execmacops->cpu.get_msctr(&cmdend.ms_ctr);
+    if ((protsched_state.freq_flag & PROTSCHED_FREQFLAG_AUTO_INVENTORY) &&
+        protsched_state.inventory_fault)
+        macerrno = protsched_state.inventory_fault;
     cmdend.status = macerrno;
 
 //    txlen = RFID_PACKET_FULL_BYTE_LEN(RFID_PACKET_LEN_COMMAND_END);
@@ -519,11 +522,24 @@ static int post_exec_proc(unsigned int cmd)
     }
     else
     {
-        hostcmd_ctrl_inpacket(PACKET_TYPE_END,FM_OK,(uint8_t*)&cmdend, txlen);
-        hostcmd_tagflag_query = 0;
+        uint8_t status = ((protsched_state.freq_flag & PROTSCHED_FREQFLAG_AUTO_INVENTORY) &&
+                          protsched_state.inventory_fault) ? FM_DEVDEFINE_FAIL : FM_OK;
+        hostcmd_ctrl_inpacket(PACKET_TYPE_END,status,(uint8_t*)&cmdend, txlen);
     }
 
 done_proc:
+    /* 正常结束、CANCEL 和 ABORT 均清除本次自动开场状态。 */
+    hostcmd_tagflag_query = 0;
+    if (protsched_state.freq_flag & PROTSCHED_FREQFLAG_AUTO_INVENTORY)
+    {
+        if (protsched_state.inventory_fault)
+            protsched_state.inventory_status |= INV_STATUS_FAULT;
+        protsched_state.freq_flag &= ~(PROTSCHED_FREQFLAG_AUTO_INVENTORY |
+                                      PROTSCHED_FREQFLAG_CONTINUOUSTX);
+        protsched_state.cw_flag &= ~PROTSCHED_CWFLAG_CWON;
+        protsched_state.curr_inv_cnt = 0;
+        protsched_state.last_prot_stat = 0;
+    }
     /* reset host command register */
     execmacops->hostif.loc_wr_reg(HST_CMD, CMD_NONE);
 
